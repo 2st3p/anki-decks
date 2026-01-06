@@ -1,0 +1,969 @@
+{
+  "queries": {
+    "Foundations": [
+      "1020811104",
+      "1710009278",
+      "201021040",
+      "30407963"
+    ],
+    "Programming Fundamentals": [
+      "1467076527",
+      "30407963",
+      "790214738",
+      "816018367"
+    ],
+    "JS/TS": [
+      "1467076527",
+      "944729936"
+    ],
+    "Python": [
+      "1474795388",
+      "1617573647"
+    ],
+    "Tooling": [
+      "1107282144",
+      "1891426471",
+      "382357513",
+      "459654739",
+      "47727163",
+      "58632557"
+    ],
+    "Discrete Math": [
+      "2020752249",
+      "232340423",
+      "335947265",
+      "36367387"
+    ],
+    "Data Structures": [
+      "1521919915",
+      "1941530701",
+      "412447472"
+    ],
+    "Algorithms": [
+      "1941530701",
+      "2067609930",
+      "clrs anki deck",
+      "grokking algorithms anki deck",
+      "mit 6.006 anki deck"
+    ],
+    "Operating Systems": [
+      "127297956",
+      "30407963",
+      "333641936",
+      "824098003",
+      "operating system concepts anki deck",
+      "os anki deck computer science"
+    ],
+    "Networking": [
+      "1250774975",
+      "1428853490",
+      "1667201337",
+      "1867834795",
+      "2082017006",
+      "2135537724",
+      "965459107",
+      "computer networks a top-down approach anki deck",
+      "kurose ross anki deck"
+    ],
+    "Web Protocols": [],
+    "Databases": [
+      "1928912393",
+      "53827622"
+    ],
+    "Distributed Systems": [
+      "1132746727",
+      "2050240694",
+      "859034682",
+      "designing data-intensive applications anki deck",
+      "distributed systems anki deck"
+    ],
+    "Security": [
+      "1895114278",
+      "2104123105",
+      "28471173",
+      "481413336",
+      "773862970",
+      "applied cryptography anki deck",
+      "owasp top 10 anki deck"
+    ],
+    "Systems Design": [
+      "1267325437",
+      "516836009"
+    ],
+    "Web Dev": [
+      "1280841250",
+      "1467076527",
+      "161521760",
+      "1856797845",
+      "1934098573",
+      "454139679",
+      "712210246",
+      "eloquent javascript anki deck",
+      "you dont know js anki deck"
+    ],
+    "Backend Web": [
+      "1471627040",
+      "1934098573",
+      "462693308"
+    ],
+    "Web Security": [
+      "1895114278",
+      "2104123105"
+    ],
+    "Automation": [
+      "1467076527",
+      "2021303492",
+      "2142501408",
+      "automate the boring stuff anki deck"
+    ],
+    "Search": [
+      "236513007",
+      "665099607",
+      "information retrieval anki deck",
+      "search engines anki deck"
+    ],
+    "Web Scraping": [],
+    "ML": [
+      "1910511253",
+      "2092706446",
+      "611022655",
+      "andrew ng machine learning anki deck"
+    ],
+    "NLP": [
+      "290385946"
+    ],
+    "LLM": [
+      "1910511253",
+      "2092706446"
+    ],
+    "Stats/Prob": [
+      "160492931",
+      "443054960",
+      "54778688",
+      "734548613",
+      "probability and statistics anki deck"
+    ],
+    "Linear Algebra": [
+      "1039427548",
+      "1428510610",
+      "591260962",
+      "gilbert strang linear algebra anki deck"
+    ],
+    "iOS": [
+      "1036836634",
+      "ios development anki deck",
+      "swiftui anki deck"
+    ],
+    "Crypto": [
+      "blockchain anki deck",
+      "cryptocurrency anki deck"
+    ],
+    "Trading": [
+      "1166184943",
+      "1908234748",
+      "1965182827",
+      "569453989",
+      "683023641",
+      "quant interview anki deck",
+      "trading anki deck"
+    ],
+    "Game Dev": [],
+    "Email": [],
+    "Messaging": [],
+    "Payments": [
+      "1162904507",
+      "1908234748",
+      "payments processing anki deck"
+    ],
+    "System Design": [
+      "1267325437",
+      "516836009",
+      "system design anki deck"
+    ]
+  },
+  "meta": {
+    "1020811104": {
+      "id": 1020811104,
+      "title": "CS50 Harvard Introduction to Computer Science",
+      "description": "Deck on CS50 Harvard University Introduction to Computer Science's lectures. \nEvery question is based both on notes and videos trying to dive into understanding concepts.\n\nFrom week 7 to 9 for now, I'm slowly building it backward.\n\nConcepts:\nSQL, SQLite, HTML, CSS, Javascript, Internet, Web, Flask",
+      "thumbs_up": 7,
+      "thumbs_down": 0,
+      "notes": 169,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTIyOCwianYiOjF9.NB_mcIn7JBGyFiV6W8wWqroBB3zTN5T6B7L4uOE3gJ8"
+    },
+    "1036836634": {
+      "id": 1036836634,
+      "title": "",
+      "description": "",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 0,
+      "download_key": ""
+    },
+    "1039427548": {
+      "id": 1039427548,
+      "title": "Linear Algebra",
+      "description": "I created this anki deck based on my linear algebra notes from college.\n\nSee the original pdf of my notes here (under the math section)\n<a href=\"https://www.engbert.me/notes/\" rel=\"noopener noreferrer\">https://www.engbert.me/notes/</a>\n\nThese notes were based on the textbook:\nLinear Algebra and Its Applications, Fifth Edition, Lay, Lay, &amp; McDonald",
+      "thumbs_up": 2,
+      "thumbs_down": 1,
+      "notes": 150,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTIzMiwianYiOjF9.xKVHFBsghqILkBr1rMb4HYa0_8PWu6Rfu8nsBuEylKM"
+    },
+    "1107282144": {
+      "id": 1107282144,
+      "title": "Linux Shell Commands",
+      "description": "A deck for learning Linux shell commands. This deck compliments Linux Shell Shortcuts. Commands should work for any Linux distro including WSL and some other Unix shells like zsh.",
+      "thumbs_up": 3,
+      "thumbs_down": 1,
+      "notes": 86,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTIzNCwianYiOjF9.6mkjZaNYqDSj1qTqjaoAgok9xHeySBodIhgLhIdfVww"
+    },
+    "1132746727": {
+      "id": 1132746727,
+      "title": "Computer Systems ETH HS 2022 - Distributed Systems",
+      "description": "Distributed Systems part of the lecture Computer Systems in the ETH Computer Science Bachelor.",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 527,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTIzNiwianYiOjF9.VgqZk5--nzI8rYuj1qWfYg5G5w_d7RU6B76v7JiNUe8"
+    },
+    "1250774975": {
+      "id": 1250774975,
+      "title": "Networking",
+      "description": "This deck includes a bunch of things:\nnetwork typologies\nTCP/IP &amp; OSI models\nbunch of different cables\nmany protocols\nterminology\netc...\n(I also make sure to add questions to test your/mine knowledge)\n\nI'm working on this deck right now so please be patient\n\nPlease CONTACT @mutskt ON TELEGRAM IF YOU HAVE ANY SUGGESTIONS (LIKE THINGS THAT I SHOULD ADD/CHANGE)",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 219,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTIzNywianYiOjF9.IhdSv1J-tsFEz27ydTCx6E9JaZjWSUyG-oM_y0c49XE"
+    },
+    "1267325437": {
+      "id": 1267325437,
+      "title": "System design ( Algo expert , GTSI, system primer )",
+      "description": "This anki deck contains system design questions from my learnings from algo expert , system primer and the first 9 problems from gocking the system design interview",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 576,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTIzOSwianYiOjF9.dcFwvsY4jZ5HjjxESA5mWM-XTATun5-CW7khWvc4QNg"
+    },
+    "127297956": {
+      "id": 127297956,
+      "title": "Operating Systems and Networking",
+      "description": "<p>Lectures 1.1-5.1 of module material</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 100,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI0MSwianYiOjF9.FhB8SjO16teUzRDFXTkSKBmoND9BAcxJXutfkHc32Hw"
+    },
+    "1428510610": {
+      "id": 1428510610,
+      "title": "Linear Algebra I (HS22)",
+      "description": "<p>Flashcards (cloze type) for the material covered in the lecture Linear Algebra I (by prof. Manfred Einsiedler &amp; Paul Biran at ETHZ, HS22). The flashcards are mainly based on my own lecture notes. In cases where we didn't do exactly the same thing in the German and English courses, I added a few parts from Professor Biran's notes so that the material from both courses was covered.</p>\n<p>Language: German</p>\n<p>Disclaimer: I cannot guarantee that the deck is complete or without any mistakes, so use at your own risk!</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 126,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI0MywianYiOjF9.pSFwIUOpTy3X4Rahwkud23Zr_9zz1pBkVnG1OVNmajI"
+    },
+    "1428853490": {
+      "id": 1428853490,
+      "title": "Computer Networks ETH",
+      "description": "<p>Complete Anki deck for the contents covered in the lecture Computer Networks at ETH Zurich (version 2022). \nContent includes but is not limited to the 5 network layers. Topics: DNS, Web/HTTP, Transport principles, QUIC, TCP/UDP, Routing, BGP, Link layer protocols, algorithms relevant for networking, CDNs, videos, reliability &amp; security, SCION.</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 1040,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI0NSwianYiOjF9.FyQydV7fcgirjMJw5nWzcjYCERvg5mtFddDMc5Y-B5Y"
+    },
+    "1467076527": {
+      "id": 1467076527,
+      "title": "JavaScript fundamentals",
+      "description": "<p><strong>\u261d\ufe0f What does the deck cover?</strong> JavaScript fundamentals, from <code>console.log(\"hello world\")</code> up, including the DOM. It aims to provide a thorough grounding in core language features, for people who already have some programming experience. The deck helped me learn JavaScript fast. I'm now a professional Python developer (check out my <a href=\"https://ankiweb.net/shared/info/1924308445\" rel=\"noopener noreferrer\">Python fundamentals deck</a>) but continue to use this deck daily to keep my eye in.</p>\n<p><strong>\u270f\ufe0f How to use?</strong> You can't learn programming through Anki alone. But Anki can vastly speed up your learning, used alongside other resources. If you're newish to JavaScript, try reviewing the cards in order of date created, because later cards build on earlier ones. If you're familiar with JavaScript, try reviewing in random order, or filtering by a keyword of interest (say, <code>scope</code> or <code>prototype</code>).</p>\n<p><strong>\ud83d\udd04 Updates?</strong> This deck is on my back burner because I mainly use Python at work. But I do improve and update it from time to time. Redownload for updates. It <a href=\"https://docs.ankiweb.net/contrib.html#sharing-decks-publicly\" rel=\"noopener noreferrer\">won't affect your study progress</a>.</p>\n<p><strong>\ud83d\udea9 Issue?</strong> Please let me know at cosmodgrant[@]gmail.com.</p>\n<p><strong>\ud83d\udc4d Found it useful?</strong> Consider giving a thumbs up.</p>\n<p><strong>\ud83d\ude4c Acknowledgements</strong> The principal sources are the wonderful <a href=\"https://developer.mozilla.org/en-US/\" rel=\"noopener noreferrer\">MDN docs</a>, of course, and <a href=\"https://javascript.info/\" rel=\"noopener noreferrer\">The Modern JavaScript Tutorial</a>. Check them out!</p>",
+      "thumbs_up": 6,
+      "thumbs_down": 0,
+      "notes": 654,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI0NywianYiOjF9.6csxYWETrBB3VcAdzexmW-cRhoWI-SxQCEqv-cv0ISw"
+    },
+    "1471627040": {
+      "id": 1471627040,
+      "title": "NodeJS Javascript",
+      "description": "This deck might be useful for you if you already know (basic) javascript, but aren't really familiar with NodeJS.",
+      "thumbs_up": 6,
+      "thumbs_down": 0,
+      "notes": 215,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI0OCwianYiOjF9.vP8s_-W-F1Tykodqvyd8XcA2HMvdnci2EVsTperK8pc"
+    },
+    "1474795388": {
+      "id": 1474795388,
+      "title": "Python Anki Cards",
+      "description": "<p>The deck contains learning cards for Python Fundamentals and OOP.</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 68,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI1MCwianYiOjF9.8TvOABWtYtRxGj7zKMNQj6fR5JX8Sf_5cZ8c3y08eck"
+    },
+    "1521919915": {
+      "id": 1521919915,
+      "title": "Data Structures & Algorithms",
+      "description": "Data structures and algorithms theory. Includes implementation and properties of basic data structures, and quick solutions to most common programming puzzles.",
+      "thumbs_up": 3,
+      "thumbs_down": 1,
+      "notes": 1397,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI1MiwianYiOjF9.FqIU3YRyR-2JRCAi6U-WVq0MMP-wIHiFbmOqhXX2_s0"
+    },
+    "160492931": {
+      "id": 160492931,
+      "title": "Precalculus, Probability/Statistics Concepts - 2019 UPDATE",
+      "description": "<b>Probability. Statistics. We use it in our everyday life. We talk about data trends. Now you're hooked on reading this description. The probability of studying this deck and getting a good grade on a statistics test depends on the binomial distribution. Want to learn more? Download this deck and get studying!</b>\n\nAuthor's note: In the past few months, this deck got very popular on Anki - I'm impressed! Thank you all for your feedback!\n\n<b>DECK LICENSE</b>: You may share (redistribute) content from this deck under the <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"noopener noreferrer\">CC-BY 4.0 license</a>. Some images have their own credits and licenses - they will be mentioned in the card - make sure to follow the license if you plan to share (redistribute) those images or modify them in your own decks. In those cards, the text I write is licensed under CC-BY 4.0, but the images themselves may have a different license. If you plan to do this, please mention mechanic21 as the author of this deck and include a link back to the deck page.\n\nLatest Update: <b>The Minor Overhaul (7/11/19)</b>: Fixed wording, fixed obvious errors (thanks to an anonymous commenter on this deck!), remade all images - now you get some of them at a higher resolution, enhancing your probability/statistics studying experience!\nPrevious Update: <b>Unit 12 - Precalculus/Limits Preview (3/27/17)</b>: Parent function graphing properties added.\n\n<b>How to use this set</b>\nThis deck goes hand-in-hand with a introductory high-school level combinatorics and probability class. It's also a good way to review concepts before taking an AP Statistics or college-level intro probability/statistics class. <b>No experience with proofs is necessary.</b>\n\nIf you want to learn more, check out these links - this deck works well with these resources:\nKhan Academy on Probability and Statistics - <a href=\"https://www.khanacademy.org/math/statistics-probability\" rel=\"noopener noreferrer\">https://www.khanacademy.org/math/statistics-probability</a>\nBinomial probability problems - <a href=\"https://youtube.com/watch?v=gAkyLGuUbh0\" rel=\"noopener noreferrer\">https://youtube.com/watch?v=gAkyLGuUbh0</a>\nKhan Academy on Probability and Combinatorics - <a href=\"https://www.khanacademy.org/math/precalculus/prob-comb\" rel=\"noopener noreferrer\">https://www.khanacademy.org/math/precalculus/prob-comb</a>\nBasic combinatorics - <a href=\"https://youtube.com/watch?v=3Ry7gl-LSGA\" rel=\"noopener noreferrer\">https://youtube.com/watch?v=3Ry7gl-LSGA</a>\n\nIf you know some combinatorics already, but not probability, this deck is still useful!\n\nI have finished writing content for this deck, so I don't plan to update it often.\n\nNOTE: To edit LaTeX formulas embedded in cards and have them display as images, you will need to install LaTeX. Here is more information on how to install LaTeX to edit these formulas: <a href=\"https://askubuntu.com/questions/668762/using-latex-in-anki/671265#671265\" rel=\"noopener noreferrer\">https://askubuntu.com/questions/668762/using-latex-in-anki/671265#671265</a>\n\nTerminology/Concepts Adapted primarily from The Basic Practice of Statistics (1997) Textbook and supplementary in-class exercises from Khan Academy &amp; worksheets\n(This is my own work, I have put the vocabulary into my own words)\n\nAuthor: <a href=\"https://quizlet.com/mechanic21\" rel=\"noopener noreferrer\">mechanic21 @ Quizlet</a>\n[Tags: math precalculus statistics probability discrete mechanic21]",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 104,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI1NCwianYiOjF9.Y-XFcWYh1ImrRlE7UIRQ_kFN3HhOrRK8nPArapDNtjA"
+    },
+    "1617573647": {
+      "id": 1617573647,
+      "title": "Rai's Python basics deck",
+      "description": "My deck for learning basics of Python, and generally showing how I use Anki to practice programming languages / APIs.",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 8,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI1NiwianYiOjF9.RWQiQ95zdjmIxJo5UG8kS3WTpLCVyIAx1gMdgFQWLUA"
+    },
+    "1667201337": {
+      "id": 1667201337,
+      "title": "CompTIA Network+ N10-009 COMPLETE",
+      "description": "<p>Terms and Definition (ONLY) to reinforce concepts. Combine with practice exam for maximum results. Not everything is covered some minor things may be missing but I don't think they're significant, if you need them you can add to the deck on your own. But this covers most of all the terms, ports, cables and wifi standards, command line commands etc, separated by domains. </p>",
+      "thumbs_up": 2,
+      "thumbs_down": 0,
+      "notes": 422,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI1OCwianYiOjF9.rylH1muO9gkFCDs27uAnwyz3cS7g5_4mfFWV1Z9rV0c"
+    },
+    "1710009278": {
+      "id": 1710009278,
+      "title": "A-Level Computer Science Deck",
+      "description": "Computer Science",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 1394,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI2MCwianYiOjF9.5ib3TfutU1sOVK1-0bln3Zq9Y5a0jK-N85a6fjPHlR4"
+    },
+    "1856797845": {
+      "id": 1856797845,
+      "title": "ReactJS Api",
+      "description": "Anki deck of the ReactJS cheatsheet found here: <a href=\"https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/react.js\" rel=\"noopener noreferrer\">https://github.com/LeCoupa/awesome-cheatsheets/blob/master/frontend/react.js</a>\n\nMissing prototypes and good formatting.",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 25,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI2MSwianYiOjF9.Og-BP9QyXMyuzyUz6S6uDELBvb3bZYqHJTsXq0zeYhM"
+    },
+    "1891426471": {
+      "id": 1891426471,
+      "title": "Git fundamentals",
+      "description": "<p><strong>\u261d\ufe0f What does the deck cover?</strong> Git fundamentals, from <code>git init</code> up. It starts simple but gets advanced. The aim is to learn common commands and, more importantly, to develop a mental model of Git. The cards are mainly drawn from the excellent <a href=\"https://git-scm.com/book/en/v2\" rel=\"noopener noreferrer\">Pro Git</a> and the documentation.</p>\n<p><strong>\u270f\ufe0f How to use?</strong></p>\n<ul>\n<li>Newish to Git? Try reviewing the cards in order of date created, because later cards build on earlier ones, and reading Pro Git alongside.</li>\n<li>Brushing up? Try searching for a topic of interest, e.g. <code>git reset</code>.</li>\n</ul>\n<p><strong>\ud83d\udd04 Updates?</strong> I improve and add to the deck regularly. Redownload for updates. It <a href=\"https://docs.ankiweb.net/contrib.html#sharing-decks-publicly\" rel=\"noopener noreferrer\">won't affect your study progress</a>.</p>\n<p><strong>\ud83d\udea9 Issue?</strong> Please let me know at cosmodgrant[@]gmail.com.</p>\n<p><strong>\ud83d\udc4d Found it useful?</strong> Consider giving a thumbs up.</p>",
+      "thumbs_up": 7,
+      "thumbs_down": 0,
+      "notes": 173,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI2MywianYiOjF9.Gqy7HCgLrLemvcadPxRS3SYWDHH3Nge2yGOThm1O00s"
+    },
+    "1895114278": {
+      "id": 1895114278,
+      "title": "CompTIA Security+ SY0-601",
+      "description": "Welcome to the ultimate Anki deck for CompTIA Security+ SY0-601! This comprehensive flashcard collection is designed to help you ace your Security+ certification exam by mastering key testing concepts, critical definitions, and essential security principles.\n\nInside this Anki deck, you'll find a carefully curated selection of testing questions that cover the broad spectrum of topics from the SY0-601 exam syllabus. Each card is strategically crafted to challenge your knowledge and understanding, aiding in your retention and recall of critical security information.",
+      "thumbs_up": 5,
+      "thumbs_down": 1,
+      "notes": 1006,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI2NSwianYiOjF9.ZBru-UPfxQw2WQIKmhT8PuJgXlJWnn_yn704RND0x5E"
+    },
+    "1908234748": {
+      "id": 1908234748,
+      "title": "finance and banking deck",
+      "description": "<p>blah blah blah</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 29,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI2NywianYiOjF9.bxZzkTeUWF_5DFnzXsvsnsPIa_ckK20M-HvW49nir14"
+    },
+    "1910511253": {
+      "id": 1910511253,
+      "title": "Arthur's DeepCourse: Deep Learning for Computer Vision",
+      "description": "<b>Arthur's DeepCourse Deep Learning for Computer Vision</b>\n\nThis Anki deck is part of my course on Deep Learning for Computer Vision that you can find <a href=\"https://arthurdouillard.com/deepcourse\" rel=\"noopener noreferrer\">here</a>.\n\nIt's advised to do the course (lesson + practice) before doing the Anki cards. You must learn and understand before trying to memorize.\n\nPlease leave me a message here if you have some remarks about those cards.\n\n <img src=\"https://raw.githubusercontent.com/arthurdouillard/deepcourse/master/static/img/deepcourse_prez.png\">",
+      "thumbs_up": 1,
+      "thumbs_down": 1,
+      "notes": 158,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI2OSwianYiOjF9.9raStEPYYgKuaqfOTp3KHGXwqSEC0qSJnttrgUZhVKQ"
+    },
+    "1928912393": {
+      "id": 1928912393,
+      "title": "SQL Basics, Intermediate and Advanced Memory Deck",
+      "description": "<p>Go through Basics sub-deck first by always clicking the sub-deck \nMySQL::Basics\nThen go for intermediate and then advanced. </p>\n<p>Some of the decks are from w3 school and some are self made. </p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 48,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI3MSwianYiOjF9.0CxvAxt4eC9Zi1s8-P3kDsfFTiWNmqDGnGbF825n_Z0"
+    },
+    "1934098573": {
+      "id": 1934098573,
+      "title": "Web development",
+      "description": "<p><strong>\u261d\ufe0f What does the deck cover?</strong> Miscellaneous information about web development and computer networking, from a web developer's point of view. Topics include TCP/IP, HTTP, CIDR notation, hubs and switches, a smattering of internet history, ... It contains helpful basics for the novice web developer. I found it useful when starting web development and maybe others will too.</p>\n<p><strong>\u270f\ufe0f How to use?</strong> Try reviewing the cards in order of date created, because later cards build on earlier ones.</p>\n<p><strong>\ud83d\udd04 Updates?</strong> I still use and add to the deck. Redownload for updates. It <a href=\"https://docs.ankiweb.net/contrib.html#sharing-decks-publicly\" rel=\"noopener noreferrer\">won't affect your study progress</a>.</p>\n<p><strong>\ud83d\udea9 Issue?</strong> Please let me know at cosmodgrant[@]gmail.com.</p>\n<p><strong>\ud83d\udc4d Found it useful?</strong> Consider giving a thumbs up.</p>",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 127,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI3MiwianYiOjF9.dh1ZA_G_OV3GwECW5mzL4E2UCCUJQk1SNCJGg4kQjlE"
+    },
+    "1941530701": {
+      "id": 1941530701,
+      "title": "Data Structures & Algorithms (DSA) - FAANG Prep",
+      "description": "<h3>Introduction</h3>\n<p>Hello, I'm a current FAANG engineer preparing for a new job. I made this flash card deck to make prepping for DSA rounds easier. Currently, the deck contains the <a href=\"https://neetcode.io/\" rel=\"noopener noreferrer\">Neetcode 150</a> and some extra problems based on CLRS. Over time, I plan to add the <a href=\"https://leetcode.com/studyplan/top-interview-150/\" rel=\"noopener noreferrer\">Leetcode 150</a> as well. Please support Leetcode and Neetcode in whatever way you can.</p>\n<h3>Warning</h3>\n<ol>\n<li>This deck is likely not sorted properly.\n<ul>\n<li>Make the sort field 'topic' and then sort the deck in the Anki browser.</li>\n</ul>\n</li>\n<li>This deck will not teach you basic programming.\n<ul>\n<li>Ask ChatGPT free-tier questions when you get stuck.</li>\n</ul>\n</li>\n<li>This deck assumes you are familiar with Python.\n<ul>\n<li><a href=\"https://docs.python.org/3/tutorial/index.html\" rel=\"noopener noreferrer\">Official Python Tutorial</a></li>\n<li><a href=\"https://docs.python.org/3/reference/index.html#reference-index\" rel=\"noopener noreferrer\">Official Python Language Reference</a></li>\n<li><a href=\"https://docs.python.org/3/library/index.html#library-index\" rel=\"noopener noreferrer\">Official Python Standard Library</a></li>\n</ul>\n</li>\n<li>This deck might not cover everything you need to know.\n<ul>\n<li>What you get asked is often up to the interview themself.</li>\n<li>There's a lot of DSA theory not covered in this deck. (Read a book.)</li>\n<li>If you're not applying for a JR role,  learn System Design too.</li>\n</ul>\n</li>\n</ol>\n<h3>Motivation</h3>\n<p>Getting good at DSA is not about having a strong intuition or being good at puzzle solving. If I ask you some dumb math like 2+2, you instantly know the answer is 4. This is because you have spent years and years using and testing your basic arithmetic skills. If you ask a 2 year old what 2 + 2 is, they'll likely tell you their favorite color is yellow. The 2 year old is not dumb, they just don't have enough exposure to arithmetic concepts yet. Learning DSA is similar.</p>\n<p>If it takes you 1 hour to solve an easy, it doesn't mean you're stupid. It means you're wasting your time. Limit how much time you spend with each problem to maximum 5 minutes, before looking at the answer. Then use spaced repetition to revisit problems you've already learned how to solved in the future. If you limit the amount of time you spend on each problem, you will solve 10 times more problems an hour. You will have exposure to all the tools you need to solve almost any problem on leetcode in a month. You will be able to solve most new problems in less than 5 minutes, which gives you plenty of time to solve similar problems in a room full of strangers for 4 hours straight.</p>\n<h3>TLDR - How to Use this Deck</h3>\n<ol>\n<li>Do 5 new cards a day.\n<ol>\n<li>Click the link on the front of the card to open Leetcode (or Neetcode if the problem is paywalled.)</li>\n<li>Time-box attempting each new card to 5 minutes, before revealing the answer and copying it. (don't ctrl +c ctrl + v... actually type it out.)</li>\n<li>Memorize the time and space complexity and think about the time complexity for a brute force alternative. </li>\n<li>Always pass the card on the first attempt, even if you can't finish it in 5 minutes and/or need to copy the back.</li>\n<li>Fail new cards on the second attempt if you can't remember how to solve it.</li>\n<li>Reset the code editor before closing out the window and doing the next problem.</li>\n</ol>\n</li>\n<li>Do all of your reviews every day.\n<ol>\n<li>Time-box each review to 1 minute, before revealing the answer on the back and copying it. (DONT CTRL C CTRL V ACTUALLY TYPE IT OUT)</li>\n<li>Make sure you remember the time and space complexity and can explain a brute force approach.</li>\n<li>Fail cards only if you can't get them to pass. Don't worry too much if you didn't solve it line for line the same way as the back of the card.</li>\n<li>After you review a problem more than once, get curious. How did other people solve the problem in a more optimal way?</li>\n<li>Learn why some times having a worse theoretical time complexity results in a real-world faster solution.</li>\n<li>Reset the code editor before closing out the window and doing the next problem.</li>\n</ol>\n</li>\n</ol>\n<p>Good luck and have fun!</p>",
+      "thumbs_up": 15,
+      "thumbs_down": 1,
+      "notes": 185,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI3NCwianYiOjF9.xe_PgL-uNEhcztIBKBLpby94WBFQ5PF4NBjv6bUujsg"
+    },
+    "201021040": {
+      "id": 201021040,
+      "title": "Introduction to Computer Science",
+      "description": "<p>This is a deck for an introductory course to computer science</p>",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 281,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI3NiwianYiOjF9.UfwIcL8PJYVuowJ6IxhZvSQrmsD1y6Ykgia1NKpRCxM"
+    },
+    "2020752249": {
+      "id": 2020752249,
+      "title": "DISCRETE MATH | AMIR",
+      "description": "Discrete Math. Finals",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 329,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI3OCwianYiOjF9.PWlceaZudTRwhNMDx8S2XQ9a_kM8l8beJq-s1JfYKYU"
+    },
+    "2021303492": {
+      "id": 2021303492,
+      "title": "Deckmaker: An AI that makes a flashcard from any text you select on your screen",
+      "description": "<h1>Deckmaker: Automatic Flashcard Creation for Anki</h1>\n<p>Transform any text on your screen into high-quality Anki flashcards instantly. You shouldn't have to waste time making cards: spaced repetition works! Let Deckmaker make the cards so you can focus on learning. </p>\n<p><b>This product in beta for now, so you can use offer code EMP4AJN to get a free license key on <a href=\"https://deckmaker.gumroad.com/l/kstfgz\" rel=\"noopener noreferrer\">Gumroad</a>.</b></p>\n<p>For questions or problems, email deckmaker.for.anki@gmail.com</p>\n<br>\n<h2>How It Works</h2>\n<ol>\n<li>\n<p>Install the Deckmaker add-on for Anki desktop and <a href=\"https://deckmaker.gumroad.com/l/kstfgz\" rel=\"noopener noreferrer\">purchase a license key</a> (one $2 key buys you 100 cards)</p>\n</li>\n<li>\n<p>Enter your license key in the add-on settings and select the deck you want to add cards to.</p>\n</li>\n</ol>\n<img src=\"https://raw.githubusercontent.com/mattlerner/images/refs/heads/main/settings.png\" alt=\"image\" width=\"400\">\n<br>\n<ol start=\"3\">\n<li>Start creating cards! In the add-ons menu, go to \"Deckmaker\" and click \"Start Monitoring.\" Select (highlight) any text on the screen and use your keyboard shortcut for copying that text. A card will be automatically created using the most evidence-backed formats for maximizing retention. Cards are automatically added to your chosen Anki deck\n<br>\n<img src=\"https://raw.githubusercontent.com/mattlerner/images/refs/heads/main/menu.png\" alt=\"image\" width=\"400\">\n<br>\n<img src=\"https://raw.githubusercontent.com/mattlerner/images/refs/heads/main/arabictext.png\" alt=\"image\" width=\"400\">\n<img src=\"https://raw.githubusercontent.com/mattlerner/images/refs/heads/main/arabiccard.png\" alt=\"image\" width=\"400\">\n<br>\n<img src=\"https://raw.githubusercontent.com/mattlerner/images/refs/heads/main/cardcreated.png\" alt=\"image\" width=\"400\">\n<img src=\"https://raw.githubusercontent.com/mattlerner/images/refs/heads/main/card.png\" alt=\"image\" width=\"400\"></li>\n</ol>",
+      "thumbs_up": 2,
+      "thumbs_down": 0,
+      "notes": 0,
+      "download_key": ""
+    },
+    "2067609930": {
+      "id": 2067609930,
+      "title": "Algorithms ( Algo expert, GTCI, Leet code )",
+      "description": "This anki deck contains questions on Identifying patterns, questions on data structures and common ds and algo techniques .",
+      "thumbs_up": 0,
+      "thumbs_down": 2,
+      "notes": 352,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI4MiwianYiOjF9.ya5rWvK4GKhUJ1gKJDV17a1VrIPM8uhEBK64z3IFq7A"
+    },
+    "2082017006": {
+      "id": 2082017006,
+      "title": "Comptia Network+ (N10-009) 1.0-Networking",
+      "description": "<p>Collection of cards for core concepts of the N10-009 topics from section 1.0-Networking</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 92,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI4MywianYiOjF9.nOC0b-fz64zehVxbwesFEZOIJy09KbWfGi-0Igq-exQ"
+    },
+    "2092706446": {
+      "id": 2092706446,
+      "title": "Deep Learning for Computer Vision: 06 - New Archi & Tricks",
+      "description": "<b>Arthur's DeepCourse: 06 - New Archi &amp; Tricks</b>\n\nThis Anki deck is part of my course on Deep Learning for Computer Vision that you can find <a href=\"https://arthurdouillard.com/deepcourse\" rel=\"noopener noreferrer\">here</a>.\n\nIt's advised to do the course (lesson + practice) before doing the Anki cards. You must learn and understand before trying to memorize.\n\nPlease leave me a message here if you have some remarks about those cards.\n\n <img src=\"https://raw.githubusercontent.com/arthurdouillard/deepcourse/master/static/img/deepcourse_prez.png\">",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 33,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI4NSwianYiOjF9.N37zBZb0RKg2LfvowOWVm9OTY9kOGpzY_qCuJ7LPpA4"
+    },
+    "2104123105": {
+      "id": 2104123105,
+      "title": "CompTIA Security+ 701",
+      "description": "<p>this is mostly a port of the learn.comptia.org flashcards. </p>\n<p>cleaned up a bit, broken down into smaller cards</p>\n<p>added port numbers and example fields.</p>",
+      "thumbs_up": 3,
+      "thumbs_down": 0,
+      "notes": 843,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI4NywianYiOjF9.sVcHsp0EeTeLvYLEqVa3qqNsyNuKrxz0YUanbhGIge8"
+    },
+    "2135537724": {
+      "id": 2135537724,
+      "title": "TCP/IP Ports and Protocols",
+      "description": "Common TCP/IP Ports and Protocols",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 28,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI4OSwianYiOjF9.O7wym8_Cc-mdXFdGmxyOUq2tNeZXprA44GQxby2K-n8"
+    },
+    "232340423": {
+      "id": 232340423,
+      "title": "The University of Copenhagen Discrete Math and Algorithms",
+      "description": "This deck is my own personal active recall questions for the Discrete Math and Algorithms course at The University of Copenhagen. They are not the prettiest and some of the cards may be a tad confusing since they are specific to the books we use (B. Kolby, R.C. Busby, and S.C. Ross\nDiscrete mathematical structures &amp; T. H. Cormen, C. E. Leiserson, R. L. Rivest, and C. Stein\nIntroduction to Algorithms), but they might be useful to some people, so have at it!\n\nEdit 24/9/2022: Changed deck AnkiWeb page. Added Material for week three of the course (KBR 1.1-1.4, and lecture notes). Tried to make cards prettier by having them be all latex if any latex element is used.",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 194,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI5MSwianYiOjF9.lk-Y7xg3U2OOr9sqyStH3oTu1zXs_E6_3zaEK12_DVg"
+    },
+    "28471173": {
+      "id": 28471173,
+      "title": "CISSP Cryptography",
+      "description": "Terms and concepts from the Cryptography CISSP Common Body of Knowledge (CBK)",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 40,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI5MywianYiOjF9.I5IhxHofJ9qjzEFjLSSlFCUvmx7sZw9GMH7WIq2KFmE"
+    },
+    "290385946": {
+      "id": 290385946,
+      "title": "Simple language learning deck generator using free APIs",
+      "description": "<p>A tool to automatically generate Anki decks for language learning, with translations, images, and pronunciations. <em>The tool is in early beta</em></p>\n<blockquote>\n<p><strong>Note:</strong> The Anki addon currently supports only Windows platforms. The standalone tool can be used on any platform.</p>\n</blockquote>\n<h2>Features</h2>\n<ul>\n<li>Automatic translation using Glosbe</li>\n<li>Image search for visual associations</li>\n<li>Audio pronunciation using Google TTS</li>\n<li>Usage examples from Tatoeba</li>\n<li>Two-way cards (source -&gt; target language and vice versa)</li>\n<li>Can be used as both a standalone tool and an Anki addon</li>\n</ul>\n<h2>Supported Languages</h2>\n<p>The following languages are available for both source and target:</p>\n<ul>\n<li>Arabic</li>\n<li>English</li>\n<li>Catalan</li>\n<li>Czech</li>\n<li>Danish</li>\n<li>Dutch</li>\n<li>Finnish</li>\n<li>French</li>\n<li>German</li>\n<li>Greek</li>\n<li>Hebrew</li>\n<li>Italian</li>\n<li>Japanese</li>\n<li>Korean</li>\n<li>Chinese</li>\n<li>Norwegian</li>\n<li>Polish</li>\n<li>Portuguese</li>\n<li>Romanian</li>\n<li>Russian</li>\n<li>Spanish</li>\n<li>Swedish</li>\n<li>Turkish</li>\n</ul>\n<blockquote>\n<p><strong>Note:</strong> For Dutch, additional information (such as article, plural, transcription, part of speech, and images) is fetched from Dutch Wiktionary for richer cards. </p>\n</blockquote>\n<h2>Usage:</h2>\n<ol>\n<li>Open Anki</li>\n<li>Go to Tools -&gt; Generate Language Learning Deck...</li>\n<li>Select source and target languages</li>\n<li>Enter your word list (one word per line)</li>\n<li>Click \"Generate Deck\"</li>\n</ol>",
+      "thumbs_up": 0,
+      "thumbs_down": 1,
+      "notes": 0,
+      "download_key": ""
+    },
+    "30407963": {
+      "id": 30407963,
+      "title": "a meta deck for programming and computer science",
+      "description": "This is a early stage WIP meant to be an exhaustive resource on the topic of programming, all language specific stuff is separated into it's own deck and can easily be removed. if you see something that needs improvement or would like to contribute please head to the support page.",
+      "thumbs_up": 3,
+      "thumbs_down": 1,
+      "notes": 245,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI5NiwianYiOjF9.-JvGqhbEE61YvVLQF9ToDMmIka2S2kHZFH0NgoBt5Pw"
+    },
+    "335947265": {
+      "id": 335947265,
+      "title": "Discrete Math 1 - Combinatorics, Logic, Number/Set Theory",
+      "description": "<b>This deck introduces basic combinatorics, logic, set theory, and number theory. This deck is a supplement for learning introductory Discrete Math from a textbook, and does not teach everything (although I try my best to teach unfamiliar symbols in some of the deck). Using Chapter 4 (everything with a tag discrete1-4-...) of this deck requires some experience with writing simple logic/algebraic proofs.</b> (This is my own work, I have put the terminology into my own words)\n\n<b>DECK LICENSE</b>: You may share (redistribute) content from this deck under the <a href=\"https://creativecommons.org/licenses/by/4.0/\" rel=\"noopener noreferrer\">CC-BY 4.0 license</a>. Some images have their own credits and licenses - they will be mentioned in the card - make sure to follow the license if you plan to share (redistribute) those images or modify them in your own decks. In those cards, the text I write is licensed under CC-BY 4.0, but the images themselves may have a different license. If you plan to redistribute my content, please mention mechanic21 as the author of this deck and include a link back to the deck page.\n\n<b>Additional deck information</b>\nThis deck's terminology is adapted from the book <i>Discrete and Combinatorial Mathematics: An Applied Introduction</i> by Ralph Grimaldi. To buy the edition of the book that I used to learn Discrete Math, click the link here (I am NOT affiliated with Amazon, and this does not have any affiliate links): <a href=\"https://www.amazon.com/Discrete-Combinatorial-Mathematics-Classics-Advanced/dp/0321385020\" rel=\"noopener noreferrer\">https://www.amazon.com/Discrete-Combinatorial-Mathematics-Classics-Advanced/dp/0321385020</a>.\n\nIf you need to learn the basics of Discrete Math, check out these links - this deck works well with these resources:\nTrevTutor on Discrete Math - he explains concepts from the book in a more approachable fashion than the textbook does: <a href=\"https://www.youtube.com/playlist?list=PLDDGPdw7e6Ag1EIznZ-m-qXu4XX3A0cIz\" rel=\"noopener noreferrer\">https://www.youtube.com/playlist?list=PLDDGPdw7e6Ag1EIznZ-m-qXu4XX3A0cIz</a>\nTrefor Bazett - also explains the same concepts in a more approachable way: <a href=\"https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS\" rel=\"noopener noreferrer\">https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS</a>\nThe YouTube channel \"Discrete Math videos\" - talks about how to do \"rules of inference\" problems: <a href=\"https://youtube.com/channel/UC97DBCFNMbc6gi_C8bGTMPA\" rel=\"noopener noreferrer\">https://youtube.com/channel/UC97DBCFNMbc6gi_C8bGTMPA</a>\n\nLatest Update: <b>Initial deck uploaded (7/13/19)</b>.\n\nI have already wrote content for this deck, so I don't plan to update it often.\n\nNOTE: To edit LaTeX formulas embedded in cards and have them display as images, you will need to install LaTeX. Here is more information on how to install LaTeX to edit these formulas: <a href=\"https://askubuntu.com/questions/668762/using-latex-in-anki/671265#671265\" rel=\"noopener noreferrer\">https://askubuntu.com/questions/668762/using-latex-in-anki/671265#671265</a>\n\nAuthor: <a href=\"https://quizlet.com/mechanic21\" rel=\"noopener noreferrer\">mechanic21 @ Quizlet</a>\n[Tags: math discrete combinatorics logic proof counting mechanic21]",
+      "thumbs_up": 3,
+      "thumbs_down": 0,
+      "notes": 44,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTI5OCwianYiOjF9.woqaaWgtzKyqmkrG3_jr-m-H4DzpCQ8EV55ytGM8pAA"
+    },
+    "36367387": {
+      "id": 36367387,
+      "title": "Logic Gates",
+      "description": "Logic gates with diagrams and truth tables.\n\nCreated from <a href=\"http://www.ee.surrey.ac.uk/Projects/CAL/digital-logic/gatesfunc/\" rel=\"noopener noreferrer\">http://www.ee.surrey.ac.uk/Projects/CAL/digital-logic/gatesfunc/</a>",
+      "thumbs_up": 4,
+      "thumbs_down": 0,
+      "notes": 7,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMwMCwianYiOjF9.rH3vcLpmIERYIaq1JrjFhVgFa8boYaea9FupQGnnQB0"
+    },
+    "382357513": {
+      "id": 382357513,
+      "title": "Bash fundamentals",
+      "description": "<p><strong>\u261d\ufe0f What does the deck cover?</strong> Bash fundamentals, from <code>echo hello world</code> up. It starts simple but gets advanced. Topics include:</p>\n<ul>\n<li>common commands and options</li>\n<li>shell features, such as expansions, redirection, variables, job control, signals, permissions, pipes, configuration, ...</li>\n<li>system programming concepts</li>\n</ul>\n<p>Most cards apply also to other popular shells, like zsh.</p>\n<p>The deck helped me learn the shell fast, and I continue to use it daily as a professional programmer.</p>\n<p><strong>\u26a0\ufe0f Operating system?</strong> I've tested every command <strong>on macOS</strong>. Some commands work differently on Linux, so Linux users may need to modify some cards.</p>\n<p><strong>\u270f\ufe0f How to use?</strong></p>\n<ul>\n<li><em>Newish to the shell?</em> Try reviewing the cards in order of date created, because later cards build on earlier ones, and studying another resource alongside, e.g. William Shotts' <a href=\"https://linuxcommand.org/tlcl.php\" rel=\"noopener noreferrer\">The Linux Command Line</a>.</li>\n<li><em>Comfortable with the shell?</em> Try searching for a topic of interest, say <code>expansion</code> or <code>grep</code>.</li>\n</ul>\n<p><strong>\ud83d\udd04 Updates?</strong> I improve and add to the deck regularly. Redownload for updates. It <a href=\"https://docs.ankiweb.net/contrib.html#sharing-decks-publicly\" rel=\"noopener noreferrer\">won't affect your study progress</a>.</p>\n<p><strong>\ud83d\udea9 Issue?</strong> Please let me know at cosmodgrant[@]gmail.com.</p>\n<p><strong>\ud83e\udd1d Collaborate?</strong> I've shared the deck on <a href=\"https://www.ankicollab.com/\" rel=\"noopener noreferrer\">AnkiCollab</a>.</p>\n<p><strong>\ud83d\udc4d Found it useful?</strong> Consider giving a thumbs up.</p>",
+      "thumbs_up": 6,
+      "thumbs_down": 2,
+      "notes": 375,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMwMiwianYiOjF9.SxJDiLXJ2sT8KMKFh4qvxabdmMyrPUuPB-Qps1kurAw"
+    },
+    "412447472": {
+      "id": 412447472,
+      "title": "CS 313 - Data Structure & Algorithm - Exam 1 Review",
+      "description": "<p>CS 313 - Data Structure &amp; Algorithm - Exam 1 Review</p>\n<p>This deck is designed to help you prepare for Exam 1 in CS 313, covering essential topics in Data Structures and Algorithms. It includes key concepts, definitions, and examples with a focus on efficient study through spaced repetition. Topics include:</p>\n<ul>\n<li>Sorting Algorithms: Understanding and analyzing sorting methods like Insertion Sort, Merge Sort, and Quick Sort, along with their time complexities.</li>\n<li>Asymptotic Analysis: Key concepts such as Big-O notation, time and space complexity, and analyzing algorithm efficiency.</li>\n<li>Basic Data Structures: Overview of stacks, queues, linked lists, and binary search trees (BSTs), including operations, properties, and use cases.</li>\n<li>Recursion and Recurrence Relations: Applying recursion trees, divide-and-conquer strategies, and solving recurrences for algorithm analysis.\n-Binary Search Trees (BSTs): Operations such as insertion, deletion, searching, finding minimum/maximum, and understanding successors and predecessors.</li>\n</ul>\n<p>This deck is intended to reinforce understanding through concise flashcards on each concept, ideal for exam review and quick memorization of definitions, code patterns, and algorithm properties.</p>\n<p>Note: all code in these flash cards are pseudo code.</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 78,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMwMywianYiOjF9.WjsQZyhAmS8BDmNDZc10lvuAihNdmVulmZT-oX7oj98"
+    },
+    "443054960": {
+      "id": 443054960,
+      "title": "Practical introduction to basic statistics",
+      "description": "A simple (but incomplete) deck that covers many of the basic (and practical) statistics concepts. \nI created the deck to help student enrolled in an introductory course in quantitative methods, typically taught to psychology and health science students.\nBasic topics that are covered: \nCentral tendency measures (i.e., mean, median, mode)\nNormal/gaussian distribution topics (e.g., skewness, curtosis, Q-Q plots)\nLevels of measurement (i.e., nominal, ordinal, interval and ratio)\nBasic questions about p-values, confidence intervals, standard-error and statistical power.\nSome types of plots (e.g. boxplot, scatterplot)\nSome tips for visualizing data\nA few questions about ANOVA and linear regression are also added, although they should be improved and expanded upon. \n\nThere are also links in the description to useful scientific papers about debated topics, some stories and a few YouTube-videos and helpful visualization websites.\n\nMore cards should be added on the topics of effect-sizes and differences between various concepts to help reduce interference.",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 97,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMwNSwianYiOjF9.ZEBLA_zhF6k8cb6N_MXNmVsdUAKIe6kbwn2jFzBOL44"
+    },
+    "454139679": {
+      "id": 454139679,
+      "title": "React hooks V1",
+      "description": "V1 of react hooks anki deck",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 20,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMwNywianYiOjF9.ZrkuTyLuVvoiSCF06GYEI8yCIc0c_QXVKcu3ttcIpkQ"
+    },
+    "459654739": {
+      "id": 459654739,
+      "title": "LPI Linux Essential",
+      "description": "This is a deck I created when preparing for LPI Linux Essentials Exam (exam version 1.6). The deck was created between September and December 2021. It is mostly based on free study materials provided by Linux Professional Institute. The study materials are available at: <a href=\"https://learning.lpi.org/en/learning-materials/010-160/\" rel=\"noopener noreferrer\">https://learning.lpi.org/en/learning-materials/010-160/</a> The deck covers about 90% to 95% of study materials. \n\nTips for using the deck:\n1. Some cards are easy and obvious for regular Linux users. If a card is obvious there is no need to learning a card. In that case you can suspend or delete the card (e.g. in AnkiDroid while you learn a card to suspend it select three vertical dots and then select proper suspend option). After suspending it the card will not appear again during learning.\n\n2. Please remember that this deck does not cover 100% of the study material, so learning/reading LPI study material is also advisable.",
+      "thumbs_up": 4,
+      "thumbs_down": 1,
+      "notes": 1101,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMwOSwianYiOjF9.x5vTo-UIeyaFvDMBrDizHx7cVpsmKnkMWm5hBpNaIn8"
+    },
+    "462693308": {
+      "id": 462693308,
+      "title": "english-for-developers",
+      "description": "<p>de</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 240,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMxMSwianYiOjF9.cnJuAqOnGvFWSvQg5H3ft7KiDzflaYxoTeLnaxTNV6I"
+    },
+    "47727163": {
+      "id": 47727163,
+      "title": "GIT - Anatomy",
+      "description": "This an anki deck for GIT",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 1366,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMxMywianYiOjF9.VThm1chFfNBundl0GnGZ9-o_6SAQ0dwvRrIE-m6-NVw"
+    },
+    "516836009": {
+      "id": 516836009,
+      "title": "System Design Primer Flashcards",
+      "description": "Deck based on the System Design Primer. The existing deck is way too long for me to review in a flashcard fashion, so I split knowledge into smaller cards. Hope this helps",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 25,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMxNSwianYiOjF9.s7pGdGuwi2TrBSaBavZjOAv8iMAlDX-QwG6QjtBJRZE"
+    },
+    "53827622": {
+      "id": 53827622,
+      "title": "Ultimate SQL",
+      "description": "<p>This is <a href=\"https://pablodavila.eu\" rel=\"noopener noreferrer\">Pablo D\u00e1vila</a>'s deck for SQL language.</p>\n<p><strong>\u2764 Please remember to leave a like and a comment if you find it useful!</strong></p>\n<h2><strong>A few notes</strong></h2>\n<ol>\n<li>This is more than just SELECT queries</li>\n<li>This deck is mainly aimed for MySQL, but it generally includes syntax variants for SQL Server, PostgreSQL, MariaDB...</li>\n</ol>\n<h2><strong>SQL subtopics that might be added in the future</strong></h2>\n<p>More string functions, more date functions, triggers, function definitions, intervals, window functions, pivot tables...</p>\n<h2><strong>Deck structure</strong></h2>\n<pre><code>SQL\nSQL::Common stuff\nSQL::Common stuff::1. Boolean\nSQL::Common stuff::1. Boolean::Operators\nSQL::Common stuff::1. Boolean::Patterns and regex\nSQL::Common stuff::2. Functions\nSQL::Procedures\nSQL::SELECT clauses\nSQL::SELECT clauses::0. Basics\nSQL::SELECT clauses::1. Aggregate functions\nSQL::SELECT clauses::2. JOINs\nSQL::Tables and views\nSQL::Tables and views::0. Basics\nSQL::Tables and views::1. Constraints\nSQL::Tables and views::2. Indexes\nSQL::Tables and views::3. Alter table\n</code></pre>\n<h2><strong>About Pablo</strong></h2>\n<ul>\n<li><a href=\"https://pablodavila.eu\" rel=\"noopener noreferrer\">Website</a></li>\n<li><a href=\"https://github.com/Pablo-Davila\" rel=\"noopener noreferrer\">GitHub</a></li>\n<li><a href=\"https://www.linkedin.com/in/pablo-davila-herrero/\" rel=\"noopener noreferrer\">LinkedIn</a></li>\n<li><a href=\"https://ankiweb.net/shared/by-author/178243733\" rel=\"noopener noreferrer\">More Anki decks</a></li>\n</ul>",
+      "thumbs_up": 7,
+      "thumbs_down": 0,
+      "notes": 113,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMxNiwianYiOjF9.EXrzn5bfDBU6YlHeoCbrAY7tTlpSkYvWDvb9YP_iUX8"
+    },
+    "54778688": {
+      "id": 54778688,
+      "title": "Probability and Statistics (Temple University) Deck",
+      "description": "Made this deck for myself and stuff for Probability and Statistics",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 68,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMxOCwianYiOjF9.-nTezRBMEmDLGd59jPm-9xvUxrWybr-vEt4euPU41R0"
+    },
+    "569453989": {
+      "id": 569453989,
+      "title": "Trading Setups",
+      "description": "Trading Setups Deck",
+      "thumbs_up": 0,
+      "thumbs_down": 2,
+      "notes": 125,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMyMCwianYiOjF9.64Oz8YmgZGIWKUFDJyXPMu_g0-a8S0RukAHjTOWXhdQ"
+    },
+    "58632557": {
+      "id": 58632557,
+      "title": "Learn Git and Github",
+      "description": "A deck to learn hot to use git and github. This deck is primarily focused on beginners.",
+      "thumbs_up": 2,
+      "thumbs_down": 1,
+      "notes": 11,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMyMiwianYiOjF9.IifKU_7gHoe_rTr1QcxaLCafsZU2mttgAjSEw_b0dSM"
+    },
+    "591260962": {
+      "id": 591260962,
+      "title": "Linear Algebra S1",
+      "description": "Math 225 Section 1",
+      "thumbs_up": 3,
+      "thumbs_down": 0,
+      "notes": 120,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMyNCwianYiOjF9.M-HUSdjELW_Co_gwLazIXJj6YFFusLxPfSh44-M5MAU"
+    },
+    "611022655": {
+      "id": 611022655,
+      "title": "Machine Learning AAIC Anki",
+      "description": "Machine Learning Beginner friendly deck made from AAIC (AppliedAICourse)",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 376,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMyNSwianYiOjF9.xqn5CKG1kAsmtn-TuFFH9rpOzMTWUs2PwXxrGl18m70"
+    },
+    "665099607": {
+      "id": 665099607,
+      "title": "Deck List",
+      "description": "<h1>Anki-Deck-List</h1>\n<p>An add-on for the Studying tool \"Anki\". This allows the user to open a Searchable Deck List from either the Decks Menu or the Browser Menu.</p>\n<h2>Info</h2>\n<p>\u2981 This add-on allows you to open a <strong>Searchable &amp; Selectable Deck List</strong> from either the <strong>Decks Menu or the Browser Menu</strong> by triggering a shortcut.<br>\n\u2981 The functionality can be triggered via the <strong>\"Ctrl+Alt+D\"</strong> shortcut<br>\n\u2981 Each instance of the Deck List remains independent so as to allow you to have different deck names handy.<br>\n\u2981 <strong>Minimizing</strong> the Window simply positions it in bottom Left of the Screen, this way multiple deck list searches can be stacked and stored for later.</p>\n<img src=\"https://github.com/user-attachments/assets/b2aa12ae-cc79-4291-9e26-1aeb435a6e34\" height=\"200\">\n<img src=\"https://github.com/user-attachments/assets/93b0d0c5-e3d3-4bde-9d20-caabbf140e61\" height=\"200\">\n<h2>Changing Shortcut</h2>\n<p>\u2981 By default, \"Ctrl+Alt+D\" has been assigned as the shortcut to trigger the Deck List popup from both the Decks Menu and the Browser Menu<br>\n\u2981 The shortcut can be changed by clicking on \"View Files\" below, opening the \"<strong>init</strong>.py\" file and modifying Lines 85 and 93.<br>\n\u2981 Change the \"Ctrl+Alt+D\" from Lines 85 and 93 to a more desirable shortcut.</p>\n<h2>Changing Window Size</h2>\n<p>\u2981 By default, the Minimum Window Size has been set to 1200*900\n\u2981 This can be change by clicking on \"View Files\" below, opening the \"<strong>init</strong>.py\" file and modifying Line 25.<br>\n\u2981 Change the values in window.setMinimumSize(1200, 900) from Line 25 to a more desirable value. </p>\n<h3>Support</h3>\n<p>I have nothing to plug here. Just keep working hard and making progress!</p>\n<img src=\"https://github.com/user-attachments/assets/d19c0b80-c5b3-4180-bdca-cb645edcd1ad\" height=\"80\">",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 0,
+      "download_key": ""
+    },
+    "683023641": {
+      "id": 683023641,
+      "title": "Quant",
+      "description": "<p>quant deck</p>",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 30,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMyOSwianYiOjF9.c0P4x0MeanZjbjc_UNGPQPoN_7u8qUX870BkJ1tk5XI"
+    },
+    "712210246": {
+      "id": 712210246,
+      "title": "HTML and CSS",
+      "description": "A deck containing the basics of HTML and CSS. \n\nCovers different types of HTML5 tags and best practices. Also covers basic CSS properties, as well as flexbox and grid.\n\nAs of now, the deck does <b>not</b> cover CSS transform and animations.",
+      "thumbs_up": 2,
+      "thumbs_down": 0,
+      "notes": 214,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMzMSwianYiOjF9.ixb-iy1UZUh-XcGOZ4OVZJPw_OoiZSB7lChntGRcu20"
+    },
+    "734548613": {
+      "id": 734548613,
+      "title": "STAT0003: Further Probability and Statistics",
+      "description": "<p>random variables, inference, combinatorics and conditional probability</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 283,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMzMywianYiOjF9.1AM099Y3sco017J3Pc9NX8eFsO94yfv7oIzyuojDJ20"
+    },
+    "773862970": {
+      "id": 773862970,
+      "title": "CISSP  - By Josh Madakor",
+      "description": "This deck was created by Josh Madakor\n\nHis YouTube channel is also below - really good stuff.\n\n<a href=\"https://www.youtube.com/@JoshMadakor/videos\" rel=\"noopener noreferrer\">https://www.youtube.com/@JoshMadakor/videos</a>",
+      "thumbs_up": 8,
+      "thumbs_down": 1,
+      "notes": 1043,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMzNSwianYiOjF9.9KX-tSO6p4zqXq-xjl0V7qkd6FwqR8jxNRdJb1aBXPU"
+    },
+    "790214738": {
+      "id": 790214738,
+      "title": "Software Engineering SW",
+      "description": "<p>Software Engineering SW</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 39,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMzNywianYiOjF9.Tg1534lgHXiYtLmOmXaUQxoLSiO7OHDCiTc8O3SvqA0"
+    },
+    "816018367": {
+      "id": 816018367,
+      "title": "\ud83d\udcda Software Engineering Semester Notes \u2013 Computer Science",
+      "description": "<p>This Anki deck contains comprehensive Software Engineering semester notes for Computer Science students, designed by Muhammad Rayyan. It is structured for easy revision and active recall, covering essential topics such as Software Development Life Cycle (SDLC), Agile, Waterfall Model, Design Patterns, Testing Strategies, UML Diagrams, and more.</p>\n<p>\u2705 Structured and concise flashcards\n\u2705 Ideal for semester exams and quick revisions\n\u2705 Based on academic syllabus and industry best practices</p>\n<p>\ud83d\udcbe Designed by Muhammad Rayyan \u2013 Download now and start mastering Software Engineering!</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 178,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTMzOCwianYiOjF9.zUVXini6fB5nn5HrGl_MyqCGiRfVdtIfkbSbgReFC3A"
+    },
+    "824098003": {
+      "id": 824098003,
+      "title": "Operating System Test Prep",
+      "description": "<p>OS</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 118,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTM0MCwianYiOjF9.MMCJx-p9-yfRbPtWeUUYPBTL07p6XNv6-eLBbkz2mkk"
+    },
+    "944729936": {
+      "id": 944729936,
+      "title": "Typescript",
+      "description": "Most of the information comes from <a href=\"http://typescriptlang.org\" rel=\"noopener noreferrer\">typescriptlang.org</a>.\n\nThis deck doesn't really contain cards about javascript itself.\n\nThe order might not be optimal for learning typescript.",
+      "thumbs_up": 1,
+      "thumbs_down": 1,
+      "notes": 57,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTM0MiwianYiOjF9.q-1aTG9TIebwjU5Q_NKQC6IB_hmbhN9W5H_1aHIRstw"
+    },
+    "1162904507": {
+      "id": 1162904507,
+      "title": "Accounting 201: Financial Accounting",
+      "description": "A set of flashcards for Accounting 201: Financial accounting",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 65,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTU2NywianYiOjF9.6c3yXdZBsh9UcaZbFenMrUmeX5VciDNyTaTESQor4qs"
+    },
+    "965459107": {
+      "id": 965459107,
+      "title": "Computer Networking: A Top-Down Approach",
+      "description": "This is a deck to practice computer networking, and it's based on the content in Kurose and Ross' textbook.",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 5,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTU2OSwianYiOjF9.F7rrqnGCgR6BIc8TyJTTxTE6jv2ZZDfAqP7o6dgojFo"
+    },
+    "859034682": {
+      "id": 859034682,
+      "title": "Designing Data Intensive Applications",
+      "description": "Here's a deck I created after reading the book Designing Data Intensive Applications.",
+      "thumbs_up": 2,
+      "thumbs_down": 0,
+      "notes": 267,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTU3MSwianYiOjF9.j21UAq4sP2njsu7za3LeHvQmLHRSg5vG284eCrjcUkQ"
+    },
+    "481413336": {
+      "id": 481413336,
+      "title": "WGU_D334_Intro_to_Cryptography",
+      "description": "<p>Learning support for WGU D334 Intro to Cryptography</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 143,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTU3MywianYiOjF9.LRBU_M9Rxj6UQif6ATBTR2_WYDDyNGd3NaSEiDBuMjI"
+    },
+    "2142501408": {
+      "id": 2142501408,
+      "title": "(Python) Automate the boring stuff",
+      "description": "<p>This is a deck based on notes from the book </p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 161,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTU3NSwianYiOjF9.m-jxuz-ovZ9AgfFPVHP8urQn33EjmvlrlbHS49Zzwyg"
+    },
+    "1867834795": {
+      "id": 1867834795,
+      "title": "Computer Networking (A Top Down Approach)",
+      "description": "<p>Flashcards made from the content of the global edition of the book Computer Networking: A Top-Down Approach, Global Edition (8th)</p>",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 1506,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTU3NywianYiOjF9.J2Uuuiw-yWIGsphxf5sdUq9MGQRx9U8tbr1_2FUMPLY"
+    },
+    "333641936": {
+      "id": 333641936,
+      "title": "Computer science Cambridge IGCSE",
+      "description": "This deck is all you need for computer science. Do the deck at the beginning of the study session because if you leave it till the end, you might not do it.\nMade by\nYassine Nizar",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 687,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTU3OCwianYiOjF9.iYuMTa1Uf3vjZqj3KLSyAOlFxlMyWKXwDpGBHwrnYRA"
+    },
+    "236513007": {
+      "id": 236513007,
+      "title": "QuickSearch Selector - Search selected text with your favorite tools",
+      "description": "<h1>QuickSearch Selector Add-on for Anki</h1>\n<p>This add-on allows you to quickly search selected text using predefined online tools and search engines. It also supports auto-popup functionality that triggers when text is selected.</p>\n<h2>Features</h2>\n<ul>\n<li><strong>Search Selected Text with Your Favorite Tools</strong>: Select any text in Anki and search it using your preferred online tools (e.g., Google, Wiktionary, Oxford Learner's Dictionaries, YouGlish, etc.).</li>\n<li><strong>Customizable Search Tools</strong>: Add, remove, or modify search tools in the config.</li>\n<li><strong>Shortcut Key</strong>: Trigger the popup with a customizable shortcut key.</li>\n<li><strong>Auto-Popup</strong>: Automatically show the popup when text is selected (configurable delay).</li>\n</ul>\n<h2>Screenshots</h2>\n<h3>QuickSearch Selector in Action</h3>\n<img src=\"https://github.com/a733573/quicksearch_selector/blob/main/images/screenshot_1.png?raw=true\" alt=\"in_action\" width=\"700\">\n<h3>QuickSearch Selector Config</h3>\n<img src=\"https://github.com/a733573/quicksearch_selector/blob/main/images/screenshot_2.png?raw=true\" alt=\"config\" width=\"700\">\n<h2>Usage</h2>\n<ol>\n<li>\n<p><strong>Shortcut Key</strong>:</p>\n<ul>\n<li>Select text in Anki.</li>\n<li>Use the configured shortcut key (<code>Ctrl+Shift+S</code> by default) to open the popup.</li>\n<li>Click on a search button to open the selected text in the corresponding tool.</li>\n</ul>\n</li>\n<li>\n<p><strong>Auto-Popup</strong>:</p>\n<ul>\n<li>Select text in Anki.</li>\n<li>After a configurable delay (default: 1000ms), the popup will automatically appear.</li>\n<li>Click on a search button to open the selected text in the corresponding tool.</li>\n</ul>\n</li>\n</ol>\n<h2>Configuration</h2>\n<ul>\n<li>Go to <code>Tools &gt; Add-ons &gt; QuickSearch Selector &gt; Config</code> to customize settings.</li>\n<li>Add or remove search tools, change the shortcut key, and configure auto-popup settings.</li>\n</ul>\n<h2>Troubleshooting</h2>\n<ul>\n<li>If the shortcut key doesn't work, ensure it doesn't conflict with other shortcuts in Anki.</li>\n<li>If the auto-popup doesn't trigger, check the delay setting and ensure it's enabled.</li>\n</ul>\n<h2>Releases</h2>\n<ul>\n<li>The latest version of this add-on can be downloaded from the <a href=\"https://github.com/a733573/quicksearch_selector/releases\" rel=\"noopener noreferrer\">releases page</a>.</li>\n<li>Each release includes a <code>.ankiaddon</code> file for easy installation.</li>\n</ul>",
+      "thumbs_up": 2,
+      "thumbs_down": 0,
+      "notes": 0,
+      "download_key": ""
+    },
+    "1166184943": {
+      "id": 1166184943,
+      "title": "Ak trading",
+      "description": "<p>Ak trading deck </p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 44,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTU4MiwianYiOjF9.SpFfchMsJS3Mq5BP2AEtEhjUymr929FZEdq8OioTKpY"
+    },
+    "1280841250": {
+      "id": 1280841250,
+      "title": "Eloquent JavaScript",
+      "description": "EJS Notes",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 109,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTU4NCwianYiOjF9.nANNmXxuRRyx2UQp0xCapVOyPPiqtlb81ciW06GPXjc"
+    },
+    "2050240694": {
+      "id": 2050240694,
+      "title": "Designing Data Intensive Applications By Martin Kleppmann",
+      "description": "Designing Data Intensive Applications chapter wise question and answer flashcards",
+      "thumbs_up": 2,
+      "thumbs_down": 0,
+      "notes": 364,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTU4NiwianYiOjF9.bkJNUP4_SLNmdPrQIBlE24wyT3Iv5pyyNdkVpIEK1DI"
+    },
+    "1965182827": {
+      "id": 1965182827,
+      "title": "core concepts of Quant for SSC CGL and other comp. exams",
+      "description": "This deck is an excellent compilation of Key concepts of Arithmetic and Advanced Maths.\nAll the cards in the deck are very well made using \"cloze\" type flash cards. \nWords are multi coloured to appeal to the learner. \nImages have been attached to the notes, to better understand the concepts and formulas.",
+      "thumbs_up": 2,
+      "thumbs_down": 0,
+      "notes": 336,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTU4OCwianYiOjF9.PhMxVP1sR83Lvv6mUnqtGr7wrVW3LcleTVdCpqKXo8Y"
+    },
+    "161521760": {
+      "id": 161521760,
+      "title": "Javascript anki deck",
+      "description": "Javascript anki deck",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 438,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTU4OSwianYiOjF9.NNOt7nnc-vVDqca_l11OWR_EgKwXapXf8ptNIO9h0g8"
+    },
+    "1760020495": {
+      "id": 1760020495,
+      "title": "OWASP Top 10 Security Vulnerabilities",
+      "description": "OWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASPOWASP",
+      "thumbs_up": 0,
+      "thumbs_down": 1,
+      "notes": 9,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTkwMiwianYiOjF9.haJxFIJcW43q3Q80kp-7FmclxSu_-ZRYJOfU2SE-Xl4"
+    },
+    "2114580232": {
+      "id": 2114580232,
+      "title": "Cybersecurity Interview Questions Deck",
+      "description": "<p>This deck contains a series of basic questions commonly asked during cybersecurity interviews. It covers topics such as information security, penetration testing, encryption types, vulnerability assessment, the OWASP Top 10, testing methodologies, the CIA triad, security roles, and well-known vulnerabilities.</p>",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 55,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTkwMywianYiOjF9.JSN6N-QHsN76_-ayUVxviClsw3HTXH2Ic7WdPOtowNI"
+    },
+    "1389326137": {
+      "id": 1389326137,
+      "title": "Cyber Security Fundamentals",
+      "description": "CSF",
+      "thumbs_up": 3,
+      "thumbs_down": 0,
+      "notes": 196,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTkwNCwianYiOjF9.X8Ngf5GyxCUONAs8JxI0iseC3h0iN8l2T_KjRYQ8o68"
+    },
+    "1644481277": {
+      "id": 1644481277,
+      "title": "CISSP 10k",
+      "description": "CISSP deck consisting ~10k cards from AIO and OSG",
+      "thumbs_up": 3,
+      "thumbs_down": 0,
+      "notes": 9103,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTkwNiwianYiOjF9.RTkgxZ2DZ37NZMr7BuF4MO9tYbVssbpzh1o3mbt57W8"
+    },
+    "1713368629": {
+      "id": 1713368629,
+      "title": "Information Security ETH",
+      "description": "<p>Anki Deck for the lecture Information Security offered as a core subject in the Computer Science Bachelor at ETH Zurich.</p>",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 729,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTkwNywianYiOjF9.0DuSfBf_OAg9IGkNP_x8HEoDTW_tBXQySGtqMrhR764"
+    },
+    "1828717846": {
+      "id": 1828717846,
+      "title": "Security Plus Flash Cards",
+      "description": "It's a combination of security+ info from books, Prof Messer, and CBT Nuggets",
+      "thumbs_up": 1,
+      "thumbs_down": 0,
+      "notes": 514,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTkwOCwianYiOjF9.-yr_VIwgJQhTIAuPWKhIhV6GjBFtl3e_pWNSaLhiEgg"
+    },
+    "2145089484": {
+      "id": 2145089484,
+      "title": "Master Sec+ Deck, ~860 cards",
+      "description": "This is my main deck. It is culled from a few sources: Gibson's Sec+ book, Messer's videos, TestOut practice questions, examcompass questions, and others. On TestOut and Examcompass, I made cards for questions I missed or about material that seemed confusing. \n\nSome of these cards will not make sense. These cards were made to suit my needs. Some of them rely on contextual information, which generally exists in my head. (As an example, I know one cards asks what TLS can encrypt, and the answer is HTTP. This is true, but TLS can be used for a lot more than that. This particular card was geared towards a passage from Gibson's book.) Other cards won't make sense because the information is wrong or truncated. Sometimes information is added, sometimes it is omitted. Also, there are typos. Lots of typos. \n\nWhat I'm trying to say is this: use these cards with caution. Don't rely on them exclusively for your studies. If one of my card is at odds with something you know, please discard it.",
+      "thumbs_up": 5,
+      "thumbs_down": 1,
+      "notes": 839,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTkxMCwianYiOjF9.mR_Hk6PBnnS9Ht3mJ_awODT2tvSALnC-MQJVmlwzhlY"
+    },
+    "837027284": {
+      "id": 837027284,
+      "title": "CISSP Flash cards",
+      "description": "These are cards that helped me pass the CISSP. This might be a good starting point, but it contains less than half of the flash cards I used. Also use the Wiley flash cards that come with the buying the OSG, and memorize common ports if you haven't already.",
+      "thumbs_up": 0,
+      "thumbs_down": 0,
+      "notes": 624,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTkxMSwianYiOjF9.ymIyXQFIOa70ISoPJhK0nidRc4iE9pLjLu2njrfpNYg"
+    },
+    "1394749108": {
+      "id": 1394749108,
+      "title": "Operating System Concepts",
+      "description": "This is a work-in-progress deck for materials covered in <a href=\"https://isbnsearch.org/isbn/0471694665\" rel=\"noopener noreferrer\"><i>Operating System Concepts, 7th Edition</i></a> (Silberschatz, 2005) (ISBN 0-471-69466-5). This deck should be an excellent supplementary resource for anyone using the book to understand operating systems and computers. I am building this deck for my own self-directed study. It will be updated in the future to include materials from additional chapters.\n\nMaterials currently covered:\n\n\u2022 Chapter 2: Operating-System Structures\n\u2022 Chapter 3: Processes\n\u2022 Chapter 4: Threads\n\u2022 Chapter 5: CPU Scheduling\n\u2022 Chapter 6: Process Synchronization\n\u2022 Chapter 7: Deadlocks\n\u2022 Chapter 8: Main Memory\n\u2022 Chapter 9: Virtual Memory\n\u2022 Chapter 10: File System Interface\n\u2022 Chapter 11: File System Implementation\n\u2022 Chapter 12: Mass Storage Structure\n\u2022 Chapter 13: I/O Systems\n\nI do not plan to cover all of this book's materials in the final deck. I will exclude materials from Part 7 (\"Special-Purpose Systems\") and Part 8 (\"Case Studies\"). The deck may occasionally skip over certain platform-specific examples, although some technical details related to Unix, Linux, Win32, and Java APIs are included occasionally.\n\nIf you find this deck useful\u2014or not useful\u2014let me know by leaving your rating and comments below. The current deck has over 1000 flashcards, so if you find errors, typos, and/or  that are too large (and should be split up), I encourage you to report these mistakes here so that I can make amends.\n\nHappy studying!\n\nZ",
+      "thumbs_up": 21,
+      "thumbs_down": 1,
+      "notes": 1007,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTk1MSwianYiOjF9.2jJH2_NB_7tr2JrUDTbnUJt0_qfK4pcc9UpmjjUbQow"
+    },
+    "1198757921": {
+      "id": 1198757921,
+      "title": "\ud83c\udf52 MIT 6.1210[6.006] Intro to Algorithms",
+      "description": "<p>\ud83c\udf52 Hi I'm Cherry! \ud83d\udc4b</p>\n<p>This is the ultimate deck on Data Structures and Algorithms and contains literally everything taught in the lecture/recitation materials of the free <a href=\"https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/syllabus/\" rel=\"noopener noreferrer\"><strong>MIT OCW 6.006 Intro to Algorithms</strong></a> course [now renumbered <strong>6.1210</strong>] taught by Prof. Erik Demaine, Dr. Jason Ku, &amp; Prof. Justin Solomon in Spring 2020. I highly recommend you to go through and solve the problem sets/problem sessions as well to practice more advanced problem solving using algorithms</p>\n<h3>Necessary Add-on:</h3>\n<p>The cards of this deck currently requires the <a href=\"https://ankiweb.net/shared/info/1415523481\" rel=\"noopener noreferrer\">Code Highlight</a> addon to be installed to render code blocks using <a href=\"https://highlightjs.org/\" rel=\"noopener noreferrer\">highlight.js</a>, and that add-on also only works on mobile. Unfortunately, other solutions that also work on mobile or don't require this add-on cause unbearable flickering whenever the flashcards are flipped. This deck includes a card that gives you instructions on how to install the Code Highlight add-on in case you don't know how to.</p>\n<h2>\ud83d\udcd6 <strong>Contents</strong> of the deck, organized by <em>tags</em> \ud83d\udcd6:</h2>\n<p><img src=\"https://i.ibb.co/XrkMbqDT/Screenshot-2025-08-04-at-2-35-22-PM.png\" alt=\"contents\"></p>\n<h2>\u2b50\ufe0f Features \u2b50\ufe0f:</h2>\n<ul>\n<li>Cards in the deck contain plentiful <strong>explanations</strong>, <strong>references</strong>, <strong>images</strong>, and <strong>context</strong> on the back to facilitate a deep understanding of concepts and strongly connected memories</li>\n<li>Every card is <strong>color-coded</strong>, math is written in <strong>MathJax</strong>, and code blocks can be formatted so they can be beautifully rendered with the <strong>highlight.js</strong> syntax highlighter</li>\n<li>Every card <strong>embeds</strong> to the lecture/recitation notes &amp;/or lecture videos of the <a href=\"https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/syllabus/\" rel=\"noopener noreferrer\"><strong>MIT OCW 6.006 Intro to Algorithms</strong></a> course on the back</li>\n<li>Every card is <strong>tagged</strong> by their lecture # and topic in the  <a href=\"https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/syllabus/\" rel=\"noopener noreferrer\"><strong>MIT OCW 6.006 Intro to Algorithms</strong></a> course.<br>\nThe cards in this deck work with the <a href=\"https://ankiweb.net/shared/info/1739176371\" rel=\"noopener noreferrer\">Clickable Tags</a> addon, which I highly recommend.</li>\n<li>All cards are <strong>ordered</strong> so that material that comes earlier in the course shows up as new cards before material that comes later</li>\n<li><strong>Example practice problem</strong> cards and <strong>code reading exerices</strong> so you practice solving problems and also understand how the code works (highly effective; will require pen &amp; paper and more time than you may be used to)</li>\n</ul>\n<h3>\u270f\ufe0f Prerequisites for the course and deck \ud83d\udcad:</h3>\n<ul>\n<li>Python (<a href=\"https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/\" rel=\"noopener noreferrer\">6.0001</a>)\n<ul>\n<li>This algorithms course uses Python code to exemplify algorithm concepts, so a good understanding of Python and Python syntax is necessary</li>\n</ul>\n</li>\n<li><a href=\"https://ankiweb.net/shared/info/857020437\" rel=\"noopener noreferrer\">Discrete Math</a> (recommend <a href=\"https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/\" rel=\"noopener noreferrer\">6.042J Mathematics for Computer Science</a> as well)\n<ul>\n<li>Induction, modulus, combinatorics, series/sequences, graph theory, sets</li>\n</ul>\n</li>\n</ul>\n<h3>\u2764\ufe0f Support \ud83d\ude0a:</h3>\n<p>Has my deck really helped you out? If so, please give it a <strong><a href=\"https://ankiweb.net/shared/review/1198757921\" rel=\"noopener noreferrer\"><img src=\"https://glutanimate.com/logos/rate.svg\" alt=\"thumbs up\"> thumbs up</a></strong>!</p>\n<p><a href=\"https://ankiweb.net/shared/review/1198757921\" rel=\"noopener noreferrer\"><img src=\"https://i.ibb.co/jR0T49G/positive-rating-downsized.gif\" alt=\"thumbs up\"></a></p>\n<p>Please check out my other \u2728<a href=\"https://tinyurl.com/cherrydecks\" rel=\"noopener noreferrer\"><strong>shared decks</strong></a>\u2728.<br>\nTo learn how to create amazing cards like I do, check out my <a href=\"https://ko-fi.com/s/7ff7f4205c\" rel=\"noopener noreferrer\"><strong>\ud83c\udf52 3 Rules of Card Creation</strong></a></p>\n<p><a href=\"https://ko-fi.com/cherry_berry\" rel=\"noopener noreferrer\"><img src=\"https://i.ibb.co/TRQnRyq/kofi-support.gif\" alt=\"&quot;Buy Me A Coffee&quot;\"></a></p>",
+      "thumbs_up": 5,
+      "thumbs_down": 0,
+      "notes": 194,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTk1MiwianYiOjF9.T7Kg3DkL0sUXPW1CJ0y2wXRe6gG6Kb5koIX6wQUvrDs"
+    },
+    "1912549694": {
+      "id": 1912549694,
+      "title": "Logic Gates Improved",
+      "description": "Improvement of <a href=\"https://ankiweb.net/shared/info/36367387\" rel=\"noopener noreferrer\">https://ankiweb.net/shared/info/36367387</a>, which itself derives from wikipedia and the University of Surrey.\n\nMy improvements: \n\n- Added \"Algebra\" field, to represent the boolean algebra notation\n- Removed fields with excessive content",
+      "thumbs_up": 5,
+      "thumbs_down": 0,
+      "notes": 7,
+      "download_key": "eyJvcCI6InNkZCIsImlhdCI6MTc2Njk4NTk1MywianYiOjF9.QORML8ra-6MDGRQcpeYogMTXRD8UBxp3g6MqIx6gNMM"
+    }
+  }
+}

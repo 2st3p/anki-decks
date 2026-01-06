@@ -1,0 +1,15 @@
+{{c1::robots.txt}} lists crawl permissions.	Ethics.	web_scraping::101 web_scraping::cloze
+{{c1::Crawl politeness}} means spacing requests per host.	Ethics.	web_scraping::101 web_scraping::cloze
+{{c1::User-Agent}} identifies the client.	HTTP.	web_scraping::101 web_scraping::cloze
+{{c1::CSS selectors}} pick elements from the DOM.	Parsing.	web_scraping::101 web_scraping::cloze
+{{c1::XPath}} is a query language for HTML/XML.	Parsing.	web_scraping::101 web_scraping::cloze
+{{c1::Headless browsers}} render JavaScript.	Dynamic sites.	web_scraping::101 web_scraping::cloze
+HTTP {{c1::429}} means rate limit exceeded.	Errors.	web_scraping::101 web_scraping::cloze
+{{c1::Deduplication}} removes repeated records.	Data quality.	web_scraping::101 web_scraping::cloze
+{{c1::Canonical URLs}} reduce duplicates.	Data quality.	web_scraping::101 web_scraping::cloze
+{{c1::CAPTCHA}} challenges bots.	Anti-bot.	web_scraping::101 web_scraping::cloze
+{{c1::Fingerprinting}} identifies clients beyond IP.	Anti-bot.	web_scraping::101 web_scraping::cloze
+A {{c1::scraper pipeline}} is fetch, parse, normalize, store.	Pipeline.	web_scraping::101 web_scraping::cloze
+{{c1::Sitemaps}} list URLs for discovery.	Discovery.	web_scraping::101 web_scraping::cloze
+{{c1::IP rotation}} spreads requests across IPs.	Ops.	web_scraping::101 web_scraping::cloze
+{{c1::Structured data}} uses schema.org markup.	Parsing.	web_scraping::101 web_scraping::cloze

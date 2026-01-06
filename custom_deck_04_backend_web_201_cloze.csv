@@ -1,0 +1,17 @@
+{{c1::Authentication}} verifies identity; {{c2::authorization}} checks permissions.	Auth basics.	backend_web::201 backend_web::cloze
+{{c1::RBAC}} uses roles; {{c2::ABAC}} uses attributes.	Access control.	backend_web::201 backend_web::cloze
+{{c1::JWT}} is a signed token containing claims.	Auth tokens.	backend_web::201 backend_web::cloze
+{{c1::Parameterized queries}} prevent SQL injection.	Security.	backend_web::201 backend_web::cloze
+{{c1::ACID}} = Atomicity, Consistency, Isolation, Durability.	Transactions.	backend_web::201 backend_web::cloze
+{{c1::Connection pooling}} reuses DB connections.	DB performance.	backend_web::201 backend_web::cloze
+{{c1::N+1}} queries cause many small DB calls.	DB performance.	backend_web::201 backend_web::cloze
+{{c1::Cursor pagination}} is stable under inserts.	Pagination.	backend_web::201 backend_web::cloze
+{{c1::Read-through cache}} fills cache on miss.	Caching.	backend_web::201 backend_web::cloze
+{{c1::Write-through cache}} writes to cache and DB.	Caching.	backend_web::201 backend_web::cloze
+{{c1::429}} indicates rate limit exceeded.	HTTP.	backend_web::201 backend_web::cloze
+{{c1::SLO}} is a target; {{c2::SLI}} is the measured metric.	Reliability.	backend_web::201 backend_web::cloze
+{{c1::Blue-green}} switches between two environments.	Deployments.	backend_web::201 backend_web::cloze
+{{c1::Canary}} rollout uses a small subset of traffic.	Deployments.	backend_web::201 backend_web::cloze
+A {{c1::feature flag}} toggles features at runtime.	Operations.	backend_web::201 backend_web::cloze
+{{c1::Health checks}} report liveness and readiness.	Operations.	backend_web::201 backend_web::cloze
+{{c1::Cache stampede}} happens when many requests miss at once.	Caching.	backend_web::201 backend_web::cloze

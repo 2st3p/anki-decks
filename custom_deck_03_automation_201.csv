@@ -1,0 +1,55 @@
+What is idempotency in automation?	Running the same job twice has the same effect as once.	automation::201
+Why are idempotency keys used?	To prevent duplicate processing on retries.	automation::201
+What is a webhook?	An HTTP callback sent when an event occurs.	automation::201
+What is a webhook signature?	A cryptographic signature to verify sender authenticity.	automation::201
+Why do webhooks need retries?	Receivers may be temporarily unavailable or slow.	automation::201
+What is exponential backoff?	Increasing retry delays after each failure.	automation::201
+What is a retry storm?	Many clients retry simultaneously, overloading a system.	automation::201
+What is jitter used for in retries?	Random delay to avoid synchronized retries.	automation::201
+What is at-least-once delivery?	Messages may be delivered more than once.	automation::201
+What is at-most-once delivery?	Messages may be lost but never duplicated.	automation::201
+What is exactly-once delivery?	Each message is processed once; hard to guarantee.	automation::201
+What is a dead-letter queue (DLQ)?	A queue for messages that repeatedly fail.	automation::201
+What is a job queue used for?	Decouple work from request handling and smooth spikes.	automation::201
+What is a worker?	A process that pulls tasks from a queue and executes them.	automation::201
+What is rate limiting?	Restricting request or job rate to protect systems.	automation::201
+What is a token bucket?	Rate limiting algorithm that allows bursts up to a limit.	automation::201
+What is a leaky bucket?	Rate limiting algorithm that smooths traffic at a fixed rate.	automation::201
+Why use circuit breakers?	Prevent repeated calls to failing services.	automation::201
+What is a bulkhead pattern?	Isolating resources to contain failures.	automation::201
+What is a timeout?	A maximum time to wait for a response.	automation::201
+Why are timeouts essential?	They prevent stuck requests and resource exhaustion.	automation::201
+What is a saga?	A sequence of steps with compensating actions on failure.	automation::201
+What is a compensating transaction?	An action that semantically undoes a prior step.	automation::201
+What is a cron job?	A time-based scheduled task.	automation::201
+When should you use event-driven automation?	When actions should trigger immediately on events.	automation::201
+What is a webhook delivery status store?	A log of attempts and outcomes for each event.	automation::201
+Why store idempotency keys with a TTL?	Avoid unbounded growth while preventing duplicates.	automation::201
+What is API pagination used for?	Fetching large datasets in chunks.	automation::201
+What is cursor-based pagination?	Use a stable cursor to fetch next page reliably.	automation::201
+What is rate limit backoff?	Reducing request rate after receiving 429.	automation::201
+What is a replay queue?	A queue for reprocessing events after fixes.	automation::201
+What is observability in automation?	Logs, metrics, and traces to understand behavior.	automation::201
+What is a job idempotency check?	Skip work if a job with same key already completed.	automation::201
+What is a distributed lock used for?	Prevent multiple workers from processing the same item.	automation::201
+What is the outbox pattern?	Write DB changes and events in one transaction.	automation::201
+What is a webhook challenge?	Initial verification step to confirm the endpoint.	automation::201
+Why use signed webhooks?	Ensure integrity and prevent spoofing.	automation::201
+What is an integration test for automation?	End-to-end test against real API behavior.	automation::201
+What is a runbook?	Documented steps for handling failures.	automation::201
+What is a retry budget?	Limit on total retries to avoid overload.	automation::201
+What is a poison message?	A message that always fails processing.	automation::201
+What is a fallback?	A simpler or cached response when a dependency fails.	automation::201
+What is idempotent webhook handling?	Ignore duplicate events based on event ID.	automation::201
+Why include request IDs in logs?	Correlate events across services.	automation::201
+What is eventual consistency?	State converges over time after updates.	automation::201
+What is a webhook replay attack?	Re-sending old events to trigger actions again.	automation::201
+How to defend against webhook replay?	Use signatures + timestamps + nonce or event ID.	automation::201
+What is OAuth used for in integrations?	Delegated authorization to access APIs.	automation::201
+What is token refresh?	Exchanging a refresh token for a new access token.	automation::201
+What is a rate limit header?	Response headers showing remaining quota and reset time.	automation::201
+Why use sandbox environments?	Test integrations without impacting production data.	automation::201
+What is a webhook fanout?	Delivering one event to multiple subscribers.	automation::201
+What is backpressure?	Slowing producers when consumers are overloaded.	automation::201
+What is a workflow engine?	System that orchestrates steps and retries.	automation::201
+What is idempotent upsert?	Insert or update without duplicating records.	automation::201

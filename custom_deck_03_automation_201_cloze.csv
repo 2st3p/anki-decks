@@ -1,0 +1,20 @@
+{{c1::Idempotency}} means repeated execution has the same effect.	Core reliability.	automation::201 automation::cloze
+A {{c1::webhook}} is an HTTP callback on events.	Integration.	automation::201 automation::cloze
+Use {{c1::signatures}} to verify webhook authenticity.	Security.	automation::201 automation::cloze
+Exponential {{c1::backoff}} increases retry delay.	Retries.	automation::201 automation::cloze
+Add {{c1::jitter}} to avoid synchronized retries.	Retries.	automation::201 automation::cloze
+{{c1::At-least-once}} delivery can produce duplicates.	Delivery semantics.	automation::201 automation::cloze
+{{c1::DLQ}} stores messages that repeatedly fail.	Queues.	automation::201 automation::cloze
+{{c1::Token bucket}} allows bursts up to a limit.	Rate limiting.	automation::201 automation::cloze
+{{c1::Circuit breaker}} stops calls to a failing service.	Resilience.	automation::201 automation::cloze
+{{c1::Timeouts}} prevent resources from being tied up.	Resilience.	automation::201 automation::cloze
+{{c1::Saga}} pattern uses compensating actions on failure.	Distributed transactions.	automation::201 automation::cloze
+{{c1::Outbox}} pattern writes state and events in one transaction.	Reliability.	automation::201 automation::cloze
+{{c1::Cursor}} pagination is stable under inserts.	APIs.	automation::201 automation::cloze
+{{c1::Request IDs}} correlate logs across services.	Observability.	automation::201 automation::cloze
+{{c1::Backpressure}} slows producers when consumers lag.	Load control.	automation::201 automation::cloze
+{{c1::OAuth}} enables delegated authorization.	Auth.	automation::201 automation::cloze
+Use {{c1::idempotency keys}} to dedupe retries.	Idempotency.	automation::201 automation::cloze
+{{c1::Workflow engine}} orchestrates steps and retries.	Orchestration.	automation::201 automation::cloze
+{{c1::Poison message}} always fails processing.	Queues.	automation::201 automation::cloze
+{{c1::Retry budget}} limits total retries to protect systems.	Reliability.	automation::201 automation::cloze

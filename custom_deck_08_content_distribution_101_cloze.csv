@@ -1,0 +1,14 @@
+{{c1::CDN}} caches content near users.	CDN basics.	content_dist::101 content_dist::cloze
+{{c1::Origin}} is the source server.	CDN basics.	content_dist::101 content_dist::cloze
+{{c1::TTL}} sets cache lifetime.	Caching.	content_dist::101 content_dist::cloze
+{{c1::Cache key}} identifies a cached item.	Caching.	content_dist::101 content_dist::cloze
+{{c1::Cache invalidation}} removes stale content.	Caching.	content_dist::101 content_dist::cloze
+{{c1::HLS}} and {{c2::DASH}} are adaptive streaming protocols.	Streaming.	content_dist::101 content_dist::cloze
+{{c1::Adaptive bitrate}} changes quality based on bandwidth.	Streaming.	content_dist::101 content_dist::cloze
+{{c1::Segments}} are small media chunks.	Streaming.	content_dist::101 content_dist::cloze
+{{c1::Fanout on write}} precomputes feeds; {{c2::fanout on read}} computes on demand.	Feeds.	content_dist::101 content_dist::cloze
+{{c1::Range requests}} use the Range header.	HTTP.	content_dist::101 content_dist::cloze
+{{c1::206 Partial Content}} is returned for range requests.	HTTP.	content_dist::101 content_dist::cloze
+{{c1::Signed URLs}} restrict access to private content.	Security.	content_dist::101 content_dist::cloze
+{{c1::Edge compute}} runs code at CDN edge nodes.	Edge.	content_dist::101 content_dist::cloze
+{{c1::Cache hit ratio}} = hits / total requests.	Metrics.	content_dist::101 content_dist::cloze

@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@ankimcp/anki-mcp-server": "^0.9.0"
+  }
+}

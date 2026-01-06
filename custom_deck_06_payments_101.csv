@@ -1,0 +1,48 @@
+What is a payment gateway?	Software that routes payment data to processors.	payments::101
+What is a payment processor?	Connects merchants to card networks and banks.	payments::101
+What is an acquirer?	The merchant's bank that accepts card payments.	payments::101
+What is an issuer?	The cardholder's bank that authorizes payments.	payments::101
+What is a card network?	Visa, Mastercard, Amex, etc., that route transactions.	payments::101
+What is authorization?	Issuer approves and holds funds for a transaction.	payments::101
+What is capture?	Finalizing a payment to move funds.	payments::101
+What is settlement?	Transfer of funds to the merchant after capture.	payments::101
+What is a refund?	Returning funds to the cardholder.	payments::101
+What is a chargeback?	A dispute initiated by the cardholder.	payments::101
+What is a dispute?	The process of contesting a chargeback.	payments::101
+What is fraud?	Unauthorized or deceptive use of payment methods.	payments::101
+What is PCI DSS?	Security standard for handling card data.	payments::101
+Why use tokenization?	Replace card data with tokens to reduce risk.	payments::101
+What is PAN?	Primary Account Number (the card number).	payments::101
+What is CVV/CVC?	Card verification code.	payments::101
+What is 3D Secure (3DS)?	Extra authentication step for card payments.	payments::101
+What is SCA?	Strong Customer Authentication requirement in EU.	payments::101
+What is a payment intent?	An object representing the lifecycle of a payment.	payments::101
+What is an idempotency key in payments?	Prevents double charges on retries.	payments::101
+What is a webhook in payments?	Event notification for payment status changes.	payments::101
+Why use webhooks for payments?	Payment processing is asynchronous.	payments::101
+What is an ACH transfer?	Bank-to-bank transfer in the US.	payments::101
+What is SEPA?	Euro bank transfer system in Europe.	payments::101
+What is a payout?	Sending funds to a user or bank account.	payments::101
+What is a merchant account?	Account that allows a business to accept cards.	payments::101
+What is interchange fee?	Fee paid to the issuer per transaction.	payments::101
+What is a chargeback reason code?	Code indicating why a chargeback occurred.	payments::101
+What is friendly fraud?	Chargeback by a customer who actually made the purchase.	payments::101
+What is card present vs card not present?	In-person vs online payments; CNP has higher fraud risk.	payments::101
+What is recurring billing?	Charging a customer on a schedule.	payments::101
+What is a subscription trial?	A free period before billing starts.	payments::101
+What is a proration?	Adjusting charges for mid-cycle changes.	payments::101
+What is a payment method token?	A stored reference to a payment method.	payments::101
+What is KYC?	Know Your Customer identity verification.	payments::101
+What is AML?	Anti-Money Laundering compliance.	payments::101
+What is a BIN?	First digits of card number identifying issuer.	payments::101
+What is AVS?	Address Verification System for fraud checks.	payments::101
+What is a decline?	Issuer rejects authorization.	payments::101
+What is a soft decline?	Temporary decline that may succeed on retry.	payments::101
+What is a hard decline?	Permanent decline that should not be retried.	payments::101
+What is payment orchestration?	Routing payments across multiple processors.	payments::101
+Why store payment logs?	Auditability and dispute handling.	payments::101
+What is a merchant descriptor?	Text shown on cardholder statements.	payments::101
+Why are statement descriptors important?	Reduce chargebacks by helping users recognize charges.	payments::101
+What is a payment retry schedule?	Planned attempts to re-collect failed payments.	payments::101
+What is a risk score?	A fraud likelihood score for a transaction.	payments::101
+What is a charge capture window?	Time after auth when capture is allowed.	payments::101

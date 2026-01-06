@@ -1,0 +1,44 @@
+What is SMTP?	Simple Mail Transfer Protocol for sending email.	messaging::101
+What is IMAP?	Internet Message Access Protocol for reading email.	messaging::101
+What is POP3?	Post Office Protocol for downloading email.	messaging::101
+What is an email MTA?	Mail Transfer Agent that relays email.	messaging::101
+What is an email MUA?	Mail User Agent, the email client.	messaging::101
+What is MIME?	Format for email body and attachments.	messaging::101
+What is an email header?	Metadata fields like From, To, Subject.	messaging::101
+What is SPF?	DNS record specifying authorized sending servers.	messaging::101
+What is DKIM?	Cryptographic signature for email authenticity.	messaging::101
+What is DMARC?	Policy that aligns SPF/DKIM and handles failures.	messaging::101
+What is a bounce?	An email delivery failure notification.	messaging::101
+What is a hard bounce?	Permanent failure (invalid address).	messaging::101
+What is a soft bounce?	Temporary failure (mailbox full).	messaging::101
+What is deliverability?	Likelihood that email reaches inbox.	messaging::101
+What is a suppression list?	List of addresses you should not send to.	messaging::101
+Why track opens and clicks?	Measure engagement and deliverability.	messaging::101
+What is a webhook for messaging?	Event callback for delivery or engagement.	messaging::101
+What is SMS?	Short Message Service for text messages.	messaging::101
+What is MMS?	Multimedia Messaging Service for media content.	messaging::101
+What is push notification?	Message delivered to devices via OS services.	messaging::101
+What is an in-app notification?	Message shown inside the app UI.	messaging::101
+What is a message queue?	A buffer that stores messages for processing.	messaging::101
+What is pub/sub?	Publish-subscribe pattern for broadcasting messages.	messaging::101
+What is fanout?	Sending one message to many recipients.	messaging::101
+What is ordering guarantee?	Messages are delivered in the order sent.	messaging::101
+Why is idempotency needed in messaging?	Avoid duplicate processing from retries.	messaging::101
+What is a DLQ in messaging?	Queue for messages that fail repeatedly.	messaging::101
+What is rate limiting in messaging?	Limits on message throughput to avoid spam.	messaging::101
+What is opt-in?	User consent to receive messages.	messaging::101
+What is opt-out?	User request to stop receiving messages.	messaging::101
+Why do messaging systems need retries?	Networks are unreliable and transient failures occur.	messaging::101
+What is message deduplication?	Detecting and discarding duplicates.	messaging::101
+What is delivery receipt?	Acknowledgment that a message was delivered.	messaging::101
+What is a read receipt?	Acknowledgment that a message was read.	messaging::101
+Why separate transactional vs marketing email?	Different deliverability rules and compliance.	messaging::101
+What is a shared IP reputation?	Deliverability impact from other senders.	messaging::101
+What is a dedicated IP?	Exclusive sending IP to control reputation.	messaging::101
+What is throttling in email?	Limiting send rate to improve deliverability.	messaging::101
+What is content filtering?	ISP spam filters that classify messages.	messaging::101
+What is a feedback loop?	Spam complaint reporting from inbox providers.	messaging::101
+What is unsubscribe handling?	Processing opt-out requests reliably.	messaging::101
+Why store message IDs?	Track delivery, retries, and dedupe.	messaging::101
+What is message TTL?	Time-to-live before a message expires.	messaging::101
+What is a delivery window?	Allowed time range for sending messages.	messaging::101

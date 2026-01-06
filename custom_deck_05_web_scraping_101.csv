@@ -1,0 +1,48 @@
+What is web scraping?	Programmatically extracting data from web pages.	web_scraping::101
+When is scraping appropriate?	When data is public and terms allow it.	web_scraping::101
+What is robots.txt?	A file that specifies crawl permissions for bots.	web_scraping::101
+Why follow robots.txt?	Respect site rules and reduce legal/ethical risk.	web_scraping::101
+What is crawl politeness?	Rate limiting and spacing requests per host.	web_scraping::101
+What is a user-agent?	Header identifying the client making requests.	web_scraping::101
+Why set a realistic user-agent?	Some sites block unknown or blank agents.	web_scraping::101
+What is an HTTP client?	Software that makes HTTP requests.	web_scraping::101
+What is HTML parsing?	Converting HTML into a tree structure (DOM).	web_scraping::101
+What is a CSS selector?	A pattern to select elements from the DOM.	web_scraping::101
+What is XPath?	A query language for selecting nodes in XML/HTML.	web_scraping::101
+What is a sitemap?	A list of URLs a site wants indexed.	web_scraping::101
+What is pagination?	Multiple pages used to show a long list.	web_scraping::101
+What is infinite scroll?	Content loads dynamically as you scroll.	web_scraping::101
+How to scrape infinite scroll?	Use API calls or a headless browser.	web_scraping::101
+What is a headless browser?	A browser without UI used for automation.	web_scraping::101
+When use a headless browser?	When content is rendered by JavaScript.	web_scraping::101
+What is a session cookie?	Cookie that persists only for the browser session.	web_scraping::101
+What is a persistent cookie?	Cookie stored with expiration date.	web_scraping::101
+Why store cookies in scraping?	Maintain session state across requests.	web_scraping::101
+What is throttling?	Limiting request rate to reduce load and blocks.	web_scraping::101
+What is exponential backoff in scraping?	Increasing delays after errors to be polite.	web_scraping::101
+What is a 429 response?	Rate limit exceeded; slow down.	web_scraping::101
+What is data normalization?	Standardizing scraped fields for consistency.	web_scraping::101
+What is deduplication?	Removing duplicate records.	web_scraping::101
+Why store raw HTML?	Allows re-parsing without re-scraping.	web_scraping::101
+What is content extraction?	Isolating the main text from boilerplate.	web_scraping::101
+What is a canonical URL?	The preferred URL for a page to avoid duplicates.	web_scraping::101
+Why obey Terms of Service?	Avoid legal risk and access bans.	web_scraping::101
+What is an API alternative?	Using official APIs instead of scraping HTML.	web_scraping::101
+What is rate limiting by host?	Limiting concurrent requests to a single domain.	web_scraping::101
+What is a retry policy?	Rules for when and how to retry failed requests.	web_scraping::101
+What is structured data (schema.org)?	Machine-readable metadata in HTML.	web_scraping::101
+What is a CAPTCHA?	A challenge to distinguish bots from humans.	web_scraping::101
+Why avoid aggressive scraping?	It can harm sites and get you blocked.	web_scraping::101
+What is a proxy in scraping?	An intermediate IP to route requests.	web_scraping::101
+What is IP rotation?	Using multiple IPs to distribute requests.	web_scraping::101
+What is fingerprinting?	Techniques to identify clients beyond IP.	web_scraping::101
+What is a scraper pipeline?	Fetch, parse, normalize, store.	web_scraping::101
+What is a data quality check?	Validation to detect missing or malformed fields.	web_scraping::101
+Why log request metadata?	Debug issues and measure coverage.	web_scraping::101
+What is a crawl frontier?	Queue of URLs to fetch.	web_scraping::101
+What is canonicalization?	Normalizing URLs to avoid duplicates.	web_scraping::101
+What is an HTML boilerplate?	Navigation or ads that are not main content.	web_scraping::101
+What is robots meta tag?	Page-level directives like noindex or nofollow.	web_scraping::101
+What is a 403 response?	Forbidden; access blocked or denied.	web_scraping::101
+What is a 404 response?	Not found; URL does not exist.	web_scraping::101
+What is structured logging for scrapers?	Record URL, status, latency, and errors.	web_scraping::101

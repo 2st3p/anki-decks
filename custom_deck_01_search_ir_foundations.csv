@@ -1,0 +1,116 @@
+What problem does information retrieval (IR) solve?	Finding relevant documents for a query in a large unstructured corpus.	search_ir::foundations
+How is IR different from database (DB) querying?	IR returns ranked, approximate relevance; DB returns exact matches to structured queries.	search_ir::foundations
+What is a corpus in IR?	The collection of documents to search over.	search_ir::foundations
+What is a document in IR?	The unit of retrieval (page, article, email, etc).	search_ir::foundations
+What is tokenization?	Splitting text into tokens (words, subwords, or symbols).	search_ir::foundations
+What is normalization (case folding)?	Standardizing text (e.g., lowercasing, removing punctuation) before indexing.	search_ir::foundations
+What is a stopword?	A very common word often removed to reduce noise (e.g., "the", "and").	search_ir::foundations
+What is stemming?	Heuristic suffix stripping to reduce words to a stem (e.g., "running" -> "run").	search_ir::foundations
+What is lemmatization?	Using vocabulary and morphology to reduce a word to its base form.	search_ir::foundations
+What is a common tradeoff of stemming/lemmatization?	Reduces sparsity but can merge distinct meanings or lose nuance.	search_ir::foundations
+What is the bag-of-words assumption?	Word order is ignored; only token counts matter.	search_ir::foundations
+What is an n-gram?	A contiguous sequence of n tokens (e.g., bigram = 2 tokens).	search_ir::foundations
+When are n-gram indexes especially useful?	Phrase search, autocomplete, and partial matches.	search_ir::foundations
+What is an inverted index?	A mapping from term to a postings list of documents containing that term.	search_ir::foundations
+What is in a postings list?	Document IDs and often term frequencies or positions.	search_ir::foundations
+What is a positional index used for?	Phrase queries and proximity search.	search_ir::foundations
+What is Boolean retrieval?	Set operations (AND/OR/NOT) over term postings to filter documents.	search_ir::foundations
+What is term frequency (TF)?	How often a term appears in a document (sometimes normalized).	search_ir::foundations
+What is document frequency (DF)?	How many documents contain a term.	search_ir::foundations
+What is the intuition behind IDF?	Rare terms are more discriminative than common ones.	search_ir::foundations
+What is TF-IDF?	A term weight computed as TF multiplied by IDF.	search_ir::foundations
+What is the vector space model?	Represent documents and queries as weighted term vectors.	search_ir::foundations
+What does cosine similarity measure?	The angle between normalized vectors; a relevance score.	search_ir::foundations
+Why normalize for document length?	To keep long documents from dominating scores just because they are long.	search_ir::foundations
+What is BM25 used for?	A ranking function that models TF saturation and length normalization.	search_ir::foundations
+What are key BM25 components?	TF saturation, IDF weighting, and document length normalization.	search_ir::foundations
+Why is BM25 often better than TF-IDF?	It handles TF saturation and length effects more robustly.	search_ir::foundations
+What is the query likelihood model?	Ranks documents by the probability that a document language model generates the query.	search_ir::foundations
+Why is smoothing used in language models?	To avoid zero probability for unseen terms.	search_ir::foundations
+What is fielded search?	Searching weighted fields like title, body, and anchor text.	search_ir::foundations
+What are the main stages of an indexing pipeline?	Ingest/crawl -> parse -> tokenize/normalize -> index -> rank.	search_ir::foundations
+What is crawling?	Fetching pages from the web to build a corpus.	search_ir::foundations
+What does robots.txt specify?	Site crawling rules and disallowed paths.	search_ir::foundations
+What is crawl politeness?	Rate limiting per host to avoid overloading servers.	search_ir::foundations
+What is a URL frontier?	The scheduler/queue of URLs to be fetched.	search_ir::foundations
+Why canonicalize URLs?	To avoid indexing duplicates of the same content.	search_ir::foundations
+What is near-duplicate detection?	Identifying documents that are almost identical.	search_ir::foundations
+What is shingling?	Representing docs as sets of k-gram tokens for similarity checks.	search_ir::foundations
+What is Jaccard similarity?	Intersection size divided by union size of two sets.	search_ir::foundations
+What is MinHash?	A compact signature that approximates Jaccard similarity.	search_ir::foundations
+What does PageRank measure?	Link-based authority from incoming links and their quality.	search_ir::foundations
+What is the PageRank damping factor?	Probability of a random jump instead of following a link.	search_ir::foundations
+What does the HITS algorithm compute?	Hub and authority scores for pages in a link graph.	search_ir::foundations
+What are common web spam signals?	Link spam, keyword stuffing, cloaking, and doorway pages.	search_ir::foundations
+What is query expansion?	Adding related terms to improve recall.	search_ir::foundations
+What is relevance feedback?	Using judged documents to refine a query.	search_ir::foundations
+Define precision.	Relevant retrieved / total retrieved.	search_ir::foundations
+Define recall.	Relevant retrieved / total relevant in corpus.	search_ir::foundations
+What is F1 score?	Harmonic mean of precision and recall.	search_ir::foundations
+What is MAP (mean average precision)?	Average precision per query, averaged across queries.	search_ir::foundations
+What is MRR (mean reciprocal rank)?	Average of 1/rank of the first relevant result.	search_ir::foundations
+What is NDCG?	A graded relevance metric with rank discounting.	search_ir::foundations
+What is offline evaluation?	Testing with a fixed collection and relevance judgments.	search_ir::foundations
+What is online evaluation?	Measuring user behavior in production (clicks, success).	search_ir::foundations
+What are click models used for?	Inferring relevance from clicks while modeling bias.	search_ir::foundations
+What is position bias?	Higher-ranked results get more clicks regardless of relevance.	search_ir::foundations
+What is freshness vs relevance tradeoff?	Balancing recency with topical relevance for certain queries.	search_ir::foundations
+What are the main query intent types?	Navigational, informational, and transactional.	search_ir::foundations
+What is learning to rank?	Using ML models to order search results based on features.	search_ir::foundations
+Name common learning-to-rank features.	Text relevance, link signals, freshness, personalization, and behavior.	search_ir::foundations
+What is a search vertical?	A specialized index for a content type (news, images, videos).	search_ir::foundations
+Why use index compression?	Reduce storage and speed up disk I/O.	search_ir::foundations
+What is gap encoding?	Storing differences between sorted doc IDs to reduce size.	search_ir::foundations
+What is variable-byte encoding?	Encoding integers with variable-length bytes for compression.	search_ir::foundations
+Why use query/result caches?	Reduce latency and compute for frequent queries.	search_ir::foundations
+What is two-stage retrieval?	Candidate generation then re-ranking for top results.	search_ir::foundations
+What is ANN (approximate nearest neighbor) search?	Fast vector similarity search with controlled accuracy loss.	search_ir::foundations
+What is hybrid search?	Combining lexical (e.g., BM25) and vector similarity signals.	search_ir::foundations
+What is query rewriting?	Normalizing or expanding queries (synonyms, reformulations).	search_ir::foundations
+How is spelling correction often done in search?	Generate edit-distance candidates and rank by likelihood.	search_ir::foundations
+Name common online search metrics.	CTR, long clicks, success rate, and time to result.	search_ir::foundations
+What is the main goal of candidate generation in a two-stage ranker?	High recall (get all likely relevant docs) with cheap scoring.	search_ir::foundations
+What is the main goal of re-ranking in a two-stage ranker?	Improve precision with expensive features on a small candidate set.	search_ir::foundations
+What is the difference between index-time and query-time processing?	Index-time happens once during ingest; query-time happens per query and must be fast.	search_ir::foundations
+Why can stopword removal hurt some queries?	It can remove critical words for phrase or exact match queries.	search_ir::foundations
+What is a query operator example that needs positions?	Phrase search like "new york" or proximity queries.	search_ir::foundations
+What is a proximity query?	A query that matches terms within a certain distance in the document.	search_ir::foundations
+What is a skip pointer used for?	Speeding up postings list intersections by skipping ahead.	search_ir::foundations
+What is a champion list?	A precomputed list of top documents for a term to speed scoring.	search_ir::foundations
+Why use field weighting?	Matches in important fields (title, headers) should count more than body.	search_ir::foundations
+What is an example of a fielded query?	"title:python" to search only in document titles.	search_ir::foundations
+What is the tradeoff between precision and recall?	Improving one can reduce the other, depending on query strictness.	search_ir::foundations
+Example: If 8 docs are retrieved and 5 are relevant, what is precision?	5/8 = 0.625.	search_ir::foundations search_ir::example
+Example: If 5 relevant docs are retrieved out of 20 total relevant, what is recall?	5/20 = 0.25.	search_ir::foundations search_ir::example
+Example: If precision is 0.5 and recall is 0.25, what is F1?	2*0.5*0.25/(0.5+0.25) = 0.33.	search_ir::foundations search_ir::example
+What is term frequency saturation in BM25?	The score gain for additional term occurrences diminishes after a point.	search_ir::foundations
+What is the effect of increasing document frequency on IDF?	IDF decreases as DF increases.	search_ir::foundations
+What is query expansion useful for?	Improving recall by adding synonyms or related terms.	search_ir::foundations
+What is a risk of query expansion?	Query drift: added terms change the query meaning.	search_ir::foundations
+What is diversification in search results?	Returning varied results to cover multiple possible intents.	search_ir::foundations
+What is freshness ranking?	Boosting newer documents for time-sensitive queries.	search_ir::foundations
+What is personalization in search?	Re-ranking results based on user history or profile.	search_ir::foundations
+What is a synonym map used for?	Expanding or normalizing queries and documents to match terms.	search_ir::foundations
+What is an example of query rewriting?	"nyc" -> "new york city" or adding spelling corrections.	search_ir::foundations
+What is the purpose of an index segment merge?	Combine smaller index segments into larger ones for efficiency.	search_ir::foundations
+What is doc length normalization trying to fix?	Long documents can get higher raw TF scores just because they are long.	search_ir::foundations
+What is the role of anchor text in web search?	It provides external descriptions of a page and can boost relevance.	search_ir::foundations
+What is a search vertical example?	Images, news, videos, or shopping results.	search_ir::foundations
+What is a blended search result?	A page that mixes multiple verticals (e.g., web + news + images).	search_ir::foundations
+What is click-through rate (CTR)?	Clicks divided by impressions for a result or query.	search_ir::foundations
+Why is CTR not a perfect relevance signal?	Position bias and presentation effects distort clicks.	search_ir::foundations
+What is a long click?	A click followed by a long dwell time, often indicating success.	search_ir::foundations
+What is pogo-sticking?	Users quickly return to results, suggesting poor relevance.	search_ir::foundations
+What is query latency budget?	The time limit to return results; drives caching and fast retrieval.	search_ir::foundations
+What is a query cache?	Stores results for frequent queries to reduce latency.	search_ir::foundations
+What is result caching?	Caching ranked result pages or top-k results for reuse.	search_ir::foundations
+What is a content cache?	Caching document content for fast snippet generation.	search_ir::foundations
+What is snippet generation?	Selecting text passages that match the query for display.	search_ir::foundations
+What is a pseudo-relevance feedback (PRF)?	Assuming top results are relevant to expand the query.	search_ir::foundations
+What is the purpose of a spelling correction model?	Suggest likely intended queries to improve retrieval.	search_ir::foundations
+What is edit distance used for?	Measuring how many edits transform one term to another.	search_ir::foundations
+What is a trie used for in search?	Autocomplete or prefix search for fast lookup.	search_ir::foundations
+What is the difference between lexical and semantic search?	Lexical matches exact terms; semantic matches meaning (vectors).	search_ir::foundations
+What is vector search used for?	Finding semantically similar documents via embeddings.	search_ir::foundations
+What is a common ANN structure?	HNSW (Hierarchical Navigable Small World).	search_ir::foundations
+What is a recall@k metric?	Fraction of relevant items found in the top k results.	search_ir::foundations

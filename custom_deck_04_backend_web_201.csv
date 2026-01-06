@@ -1,0 +1,55 @@
+What is middleware?	Code that runs between request and handler to add behavior.	backend_web::201
+What is request validation?	Ensuring inputs meet schema and constraints.	backend_web::201
+Why validate at the boundary?	Prevent invalid data from entering the system.	backend_web::201
+What is authentication?	Verifying who a user is.	backend_web::201
+What is authorization?	Determining what a user can access.	backend_web::201
+What is RBAC?	Role-based access control.	backend_web::201
+What is ABAC?	Attribute-based access control.	backend_web::201
+What is a session store?	Persistent store for session data (e.g., Redis).	backend_web::201
+What is stateless auth?	Auth based on tokens without server-side session.	backend_web::201
+What is a JWT?	A signed token carrying claims.	backend_web::201
+Why keep JWTs short-lived?	Reduce risk if stolen.	backend_web::201
+What is CSRF protection?	Tokens or SameSite cookies to prevent cross-site requests.	backend_web::201
+What is input sanitization?	Cleaning/encoding inputs to prevent injection.	backend_web::201
+What is SQL injection?	Injecting SQL via user input to change queries.	backend_web::201
+Primary defense against SQL injection?	Parameterized queries or ORM bindings.	backend_web::201
+What is N+1 query problem?	Many small queries instead of one join or batch.	backend_web::201
+How to mitigate N+1?	Use joins, eager loading, or batching.	backend_web::201
+What is connection pooling?	Reusing DB connections to reduce overhead.	backend_web::201
+What is a database transaction?	A set of operations that commit atomically.	backend_web::201
+What does ACID stand for?	Atomicity, Consistency, Isolation, Durability.	backend_web::201
+What is isolation level?	Controls how transactions interact and see data.	backend_web::201
+What is optimistic concurrency control?	Detect conflicts at commit using version checks.	backend_web::201
+What is a migration?	A versioned schema change.	backend_web::201
+Why use migrations?	Track and apply schema changes consistently.	backend_web::201
+What is pagination used for?	Limit result size and improve performance.	backend_web::201
+What is cursor pagination?	Use a stable cursor for consistent paging.	backend_web::201
+What is caching used for?	Reduce latency and load by reusing data.	backend_web::201
+What is cache invalidation?	Updating or evicting stale cached data.	backend_web::201
+What is a write-through cache?	Writes go to cache and backing store.	backend_web::201
+What is a read-through cache?	Cache is filled automatically on read miss.	backend_web::201
+What is a background job?	Async work outside the request-response path.	backend_web::201
+Why use background jobs?	Improve latency and handle long-running tasks.	backend_web::201
+What is rate limiting in an API?	Restrict requests per user or key.	backend_web::201
+What is a 429 response used for?	Signal rate limit exceeded.	backend_web::201
+What is a request timeout?	Maximum duration before the server stops processing.	backend_web::201
+What is structured logging?	Logs with consistent fields for querying.	backend_web::201
+What is a correlation ID?	ID used to trace a request across services.	backend_web::201
+What is metrics instrumentation?	Recording counters, gauges, and histograms.	backend_web::201
+What is a health check endpoint?	An endpoint to verify service liveness.	backend_web::201
+What is a readiness check?	Indicates if service can accept traffic.	backend_web::201
+What is blue-green deployment?	Two environments; switch traffic between them.	backend_web::201
+What is a canary deployment?	Gradually roll out to a subset of users.	backend_web::201
+What is API versioning?	Maintaining multiple API versions for compatibility.	backend_web::201
+What is a 409 conflict used for?	Indicates a resource state conflict.	backend_web::201
+What is content negotiation?	Serving different formats based on Accept headers.	backend_web::201
+What is serialization?	Converting objects into JSON or other formats.	backend_web::201
+Why avoid large payloads?	They increase latency and costs.	backend_web::201
+What is a service-level objective (SLO)?	A target for reliability or latency.	backend_web::201
+What is a service-level indicator (SLI)?	A measured metric like latency or error rate.	backend_web::201
+What is a service-level agreement (SLA)?	A contractual reliability commitment.	backend_web::201
+What is graceful degradation?	Reducing features to keep service usable under load.	backend_web::201
+What is dependency timeout tuning?	Setting timeouts per downstream service.	backend_web::201
+What is a cache stampede?	Many requests miss cache simultaneously.	backend_web::201
+How to prevent cache stampede?	Use request coalescing or locks.	backend_web::201
+What is a feature flag?	Toggle features at runtime without deploy.	backend_web::201
