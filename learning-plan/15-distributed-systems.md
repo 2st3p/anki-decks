@@ -1,0 +1,62 @@
+# 15 Distributed Systems
+
+- Front: What is a distributed system? | Back: A system with multiple nodes that coordinate to appear as one. It improves scale and availability but adds complexity.
+- Front: What is a network partition? | Back: A split where nodes cannot reach each other. Partitions force tradeoffs between consistency and availability.
+- Front: What is the CAP theorem? | Back: A system cannot provide Consistency, Availability, and Partition tolerance simultaneously. Under partition, you must choose between C and A.
+- Front: What is consistency? | Back: All nodes see the same data at the same time. Strong consistency simplifies reasoning but can reduce availability.
+- Front: What is eventual consistency? | Back: Updates propagate over time and converge. It improves availability but can show stale data temporarily.
+- Front: What is linearizability? | Back: Operations appear to happen in a single global order. It is a strong consistency model.
+- Front: What is a quorum? | Back: A minimum number of nodes required for a read or write. Quorums balance availability and consistency.
+- Front: What is replication? | Back: Keeping multiple copies of data for redundancy. Replication improves availability but adds synchronization work.
+- Front: Leader-follower replication? | Back: One leader handles writes and followers replicate. It simplifies consistency but adds write bottlenecks.
+- Front: What is multi-leader replication? | Back: Multiple nodes accept writes. It improves availability but increases conflict resolution complexity.
+- Front: What is conflict resolution? | Back: Reconciling divergent updates after replication. Techniques include last-write-wins or application-defined merges.
+- Front: What is consensus? | Back: Agreement among nodes on a single value. It is essential for leader election and replicated logs.
+- Front: What is Raft? | Back: A consensus algorithm designed for understandability. It uses leader election and log replication.
+- Front: What is Paxos? | Back: A family of consensus algorithms. It is more complex but foundational in distributed systems.
+- Front: What is leader election? | Back: Choosing one node to coordinate actions. It prevents split-brain and conflicting writes.
+- Front: What is a replicated log? | Back: A sequence of operations agreed by consensus. It ensures all nodes apply changes in order.
+- Front: What is sharding? | Back: Splitting data across nodes by key. It scales storage and throughput but complicates queries.
+- Front: What is partitioning strategy? | Back: The rule that decides which shard holds a key. Good strategies avoid hotspots and rebalancing pain.
+- Front: What is consistent hashing? | Back: A hashing scheme that minimizes data movement when nodes change. It improves scalability and resilience.
+- Front: What is a distributed transaction? | Back: A transaction across multiple nodes. It requires coordination to maintain atomicity.
+- Front: What is two-phase commit (2PC)? | Back: A protocol for distributed transactions with prepare and commit phases. It can block if a coordinator fails.
+- Front: What is saga pattern? | Back: A sequence of local transactions with compensating actions. It avoids 2PC at the cost of eventual consistency.
+- Front: What is idempotency? | Back: Repeating an operation yields the same result. It is critical for safe retries.
+- Front: What is a retry storm? | Back: Many clients retry at once, overwhelming a system. Exponential backoff reduces this risk.
+- Front: What is backpressure? | Back: A mechanism to slow producers when consumers are overloaded. It prevents system collapse.
+- Front: What is load shedding? | Back: Dropping work to keep a system responsive under heavy load. It is a last-resort protection.
+- Front: What is a timeout? | Back: A limit on how long to wait for a response. Timeouts prevent resources from being tied up indefinitely.
+- Front: What is a circuit breaker? | Back: A pattern that stops requests to failing services. It gives systems time to recover.
+- Front: What is service discovery? | Back: Finding service instances dynamically. It is needed when services scale or move.
+- Front: What is a heartbeat? | Back: A periodic signal to indicate liveness. Missing heartbeats trigger failover.
+- Front: What is failover? | Back: Switching to a backup node after failure. It improves availability but must be coordinated.
+- Front: What is split-brain? | Back: Two nodes believe they are leader. It can corrupt data; consensus prevents it.
+- Front: What is data locality? | Back: Keeping data close to where it is used. Locality reduces latency and cost.
+- Front: What is geo-replication? | Back: Replicating data across regions. It improves resilience but increases latency and consistency challenges.
+- Front: What is clock drift? | Back: Differences in system clocks across nodes. It complicates ordering and consistency.
+- Front: What is an NTP? | Back: Network Time Protocol synchronizes clocks. It reduces but does not eliminate drift.
+- Front: What is a logical clock? | Back: A counter that orders events without real time. It helps track causality.
+- Front: What is vector clock? | Back: A structure that captures partial order of events across nodes. It detects concurrency and conflicts.
+- Front: What is a distributed lock? | Back: A lock coordinated across nodes, often via consensus or leases. It protects shared resources but must handle failures.
+- Front: What is a lease? | Back: A time-bound lock. It avoids deadlocks but requires clock assumptions.
+- Front: What is an RPC? | Back: Remote Procedure Call to invoke code on another machine. It hides network complexity but can obscure failure modes.
+- Front: What is a message queue? | Back: A system that buffers messages between producers and consumers. It decouples and smooths load.
+- Front: What is at-least-once delivery? | Back: Messages are delivered one or more times. Consumers must be idempotent.
+- Front: What is at-most-once delivery? | Back: Messages are delivered zero or one time. It avoids duplicates but can lose data.
+- Front: What is exactly-once delivery? | Back: Messages are delivered once in effect. It is hard to implement in distributed systems.
+- Front: What is eventual consistency tradeoff? | Back: It improves availability and performance but exposes stale reads. Applications must tolerate or reconcile.
+- Front: What is strong consistency tradeoff? | Back: It simplifies reasoning but adds latency and reduces availability under partitions.
+- Front: What is read repair? | Back: Fixing stale replicas during reads. It improves consistency over time.
+- Front: What is anti-entropy? | Back: Background synchronization between replicas. It reduces divergence but uses bandwidth.
+- Front: What is a gossip protocol? | Back: Nodes periodically exchange state with peers. It scales well for membership and health.
+- Front: What is a checksum? | Back: A hash used to detect data corruption. It verifies integrity across networks and disks.
+- Front: What is a distributed cache? | Back: A cache spread across nodes, often with sharding and replication. It reduces database load.
+- Front: What is a write-through cache? | Back: Writes go to cache and backing store together. It simplifies consistency but adds latency.
+- Front: What is a write-back cache? | Back: Writes go to cache first and are flushed later. It improves speed but risks data loss.
+- Front: What is a consistent read? | Back: A read that reflects a defined point in time. It depends on the system's consistency model.
+- Front: What is a data skew? | Back: Uneven distribution of load or data across nodes. It creates hotspots and bottlenecks.
+- Front: What is a hot shard? | Back: A partition that receives disproportionate traffic. It limits scalability unless mitigated.
+- Front: What is a fanout? | Back: Sending a request to many downstream services. It can cause cascading latency and failures.
+- Front: What is tail amplification? | Back: Latency increases because the slowest of many parallel calls dominates. Fanout makes tail latency worse.
+- Front: What is eventual convergence? | Back: The guarantee that replicas will become consistent if no new updates occur. It underpins eventual consistency.

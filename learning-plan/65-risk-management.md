@@ -1,0 +1,69 @@
+# 65 Risk Management
+
+- Front: What is risk management? | Back: Identifying, measuring, and controlling potential losses. It keeps strategies from blowing up.
+- Front: What is risk appetite? | Back: The level of loss an organization is willing to accept. It shapes limits and position sizing.
+- Front: What is exposure? | Back: The amount of risk tied to a position. Higher exposure means bigger potential swings.
+- Front: What is position sizing? | Back: Choosing trade sizes to control risk. It is often more important than entry timing.
+- Front: What is leverage risk? | Back: Borrowed capital amplifies gains and losses. Small moves can trigger large losses.
+- Front: What is concentration risk? | Back: Too much exposure to a single asset or sector. Diversification reduces it.
+- Front: What is diversification? | Back: Spreading risk across uncorrelated assets. It reduces volatility and drawdowns.
+- Front: What is correlation risk? | Back: Assets that appear diversified can move together in crises. Correlations change under stress.
+- Front: What is tail risk? | Back: The risk of rare but extreme losses. Traditional models often underestimate it.
+- Front: What is Value at Risk (VaR)? | Back: An estimate of maximum loss over a time period at a given confidence level. It is widely used but imperfect.
+- Front: What is Conditional VaR (CVaR)? | Back: The average loss beyond the VaR threshold. It captures tail risk better.
+- Front: What is stress testing? | Back: Simulating extreme scenarios to see losses. It reveals weaknesses not seen in normal data.
+- Front: What is scenario analysis? | Back: Modeling specific events like rate spikes or crashes. It complements statistical risk metrics.
+- Front: What is max drawdown? | Back: The worst peak-to-trough decline. It indicates how painful a strategy can be.
+- Front: What is drawdown duration? | Back: How long it takes to recover from a drawdown. Long durations can be as damaging as size.
+- Front: What is stop-loss? | Back: A rule to exit after a loss hits a threshold. It limits downside but can cause whipsaw.
+- Front: What is take-profit? | Back: A rule to exit after a gain reaches a target. It locks in wins but can cap upside.
+- Front: What is risk-reward ratio? | Back: The expected gain relative to expected loss. Trades should have positive expected value.
+- Front: What is expected value? | Back: The average outcome over many trades. A positive expected value strategy can still have losses.
+- Front: What is a risk limit? | Back: A hard cap on exposure or loss. Breaching limits should trigger a stop.
+- Front: What is a circuit breaker? | Back: A trading halt after extreme losses or volatility. It prevents cascading failures.
+- Front: What is a kill switch? | Back: An emergency stop for trading systems. It is used when behavior is abnormal.
+- Front: What is liquidity risk? | Back: The risk you cannot exit without moving the price. Illiquid assets can trap capital.
+- Front: What is funding risk? | Back: The cost of borrowing or maintaining positions. Rising funding rates can erode returns.
+- Front: What is margin call risk? | Back: A broker demands more collateral when losses grow. Failure to meet it forces liquidation.
+- Front: What is gap risk? | Back: Prices jump over stop levels, causing bigger losses. Overnight gaps are common.
+- Front: What is volatility risk? | Back: Higher volatility increases potential loss. Position sizes should adjust with volatility.
+- Front: What is beta exposure? | Back: Sensitivity to the overall market. High beta means large moves with market swings.
+- Front: What is hedging? | Back: Using offsetting positions to reduce risk. Examples include options or futures hedges.
+- Front: What is delta hedging? | Back: Adjusting positions to keep small price moves neutral. It is common in options trading.
+- Front: What is gamma risk? | Back: The risk that delta changes rapidly. It matters for options and fast markets.
+- Front: What is vega risk? | Back: Sensitivity to changes in implied volatility. Options portfolios often have vega exposure.
+- Front: What is basis risk? | Back: A hedge does not move perfectly with the exposure. It leaves residual risk.
+- Front: What is model risk? | Back: The model is wrong or misused. Validation and monitoring reduce this risk.
+- Front: What is operational risk? | Back: Losses from system failures or human errors. Strong processes and controls help.
+- Front: What is execution risk? | Back: Orders fill at worse prices than expected. Slippage and latency contribute.
+- Front: What is settlement risk? | Back: A trade fails to settle. Clearing houses reduce this risk.
+- Front: What is counterparty risk? | Back: The other party defaults. Collateral and clearing reduce exposure.
+- Front: What is regulatory risk? | Back: Rules change or enforcement increases. It can impact strategy viability.
+- Front: What is reputation risk? | Back: Negative perception from losses or failures. It affects trust and capital.
+- Front: What is portfolio VAR? | Back: VaR measured at the portfolio level. It accounts for correlations across assets.
+- Front: What is a risk budget? | Back: The amount of risk allocated to strategies or desks. It ensures risk is intentional.
+- Front: What is position limit? | Back: A cap on the size of a single position. It prevents concentration.
+- Front: What is drawdown control? | Back: Reducing risk after losses. It helps avoid compounding drawdowns.
+- Front: What is volatility targeting? | Back: Adjusting exposure to keep portfolio volatility steady. It stabilizes risk.
+- Front: What is risk parity? | Back: Allocating capital so each asset contributes equal risk. It avoids over-weighting volatile assets.
+- Front: What is tail hedging? | Back: Buying protection against extreme events. It is costly but can save a portfolio.
+- Front: What is stress VaR? | Back: VaR computed using stressed historical periods. It captures crisis-like behavior.
+- Front: What is backtest risk? | Back: Historical performance may not repeat. Use conservative assumptions.
+- Front: What is survivorship bias in risk? | Back: Ignoring failed strategies skews risk estimates. Include dead assets and strategies.
+- Front: What is liquidity stress testing? | Back: Simulating exits under poor liquidity. It reveals potential losses.
+- Front: What is a stop-out level? | Back: A rule to close all positions after large losses. It prevents account wipeout.
+- Front: What is risk reporting? | Back: Regular summaries of exposures and limits. It keeps stakeholders informed.
+- Front: What is escalation in risk? | Back: Alerts and procedures when limits are breached. It ensures quick response.
+- Front: What is a risk committee? | Back: A group that reviews exposures and policies. It enforces discipline.
+- Front: What is stress scenario design? | Back: Creating plausible extreme events. It should include both historical and hypothetical shocks.
+- Front: What is a risk factor? | Back: A variable that drives returns and risk. Common factors include rates, credit, and equity.
+- Front: What is hedging cost? | Back: The drag on returns from protective positions. It is the price of safety.
+- Front: What is maximum loss tolerance? | Back: A predefined loss threshold. Strategies should stop before exceeding it.
+- Front: What is a risk register? | Back: A list of known risks and mitigations. It helps track ongoing risk work.
+- Front: What is recovery plan? | Back: Steps to restore systems after a failure. It includes backups and communication.
+- Front: What is limit utilization? | Back: The percent of a risk limit currently used. High utilization reduces flexibility.
+- Front: What is liquidity-adjusted VaR? | Back: VaR that includes liquidation time and market impact. It is more realistic for large positions.
+- Front: What is a stress hedge? | Back: A hedge designed for crisis scenarios. It may not help in normal times.
+- Front: What is scenario PnL? | Back: Estimated PnL under a specific scenario. It helps evaluate worst-case outcomes.
+- Front: What is a risk dashboard? | Back: A visual summary of key risk metrics. It supports quick decision-making.
+- Front: What is governance in risk? | Back: Rules for who can take risk and how. It prevents ad-hoc decisions.

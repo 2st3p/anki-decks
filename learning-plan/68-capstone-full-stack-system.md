@@ -1,0 +1,69 @@
+# 68 Capstone: Full-Stack System
+
+- Front: What is the goal of this capstone? | Back: Build a full-stack product end-to-end. It integrates frontend, backend, database, and deployment.
+- Front: What is the first step in a capstone build? | Back: Define the user and the core problem. Clear requirements prevent wasted engineering.
+- Front: What is a product brief? | Back: A short doc describing the user need, success metrics, and scope. It guides trade-offs.
+- Front: What is a critical user flow? | Back: The main path a user takes to achieve value. Design and test it first.
+- Front: What is a feature scope boundary? | Back: Explicitly stating what you will not build. It keeps the project achievable.
+- Front: What is an architecture diagram? | Back: A map of components and data flow. It clarifies dependencies and interfaces.
+- Front: What is a frontend stack decision? | Back: Choosing framework and tooling, like React or Vue. Match it to team skills and constraints.
+- Front: What is component hierarchy? | Back: The structure of UI components from parent to child. It affects state flow and reuse.
+- Front: What is state management in frontend? | Back: How you store and update UI state. Simpler solutions often beat complex stores early.
+- Front: What is a backend API? | Back: The server interface the frontend uses. It defines requests, responses, and errors.
+- Front: What is REST vs GraphQL? | Back: REST uses multiple endpoints; GraphQL uses a single query endpoint. Pick based on data needs.
+- Front: What is API versioning? | Back: A strategy to change APIs without breaking clients. Use versioned paths or headers.
+- Front: What is a database schema? | Back: The structure of tables and relationships. It should align with core queries.
+- Front: What is a primary key? | Back: A unique identifier for a record. It enables fast lookups and relationships.
+- Front: What is an index? | Back: A data structure that speeds up queries. Indexes improve reads but slow writes.
+- Front: What is a query plan? | Back: The database's execution strategy for a query. It reveals performance bottlenecks.
+- Front: What is data normalization? | Back: Organizing data to reduce duplication. It improves integrity but can add joins.
+- Front: What is denormalization? | Back: Duplicating data for faster reads. Use it when performance requires it.
+- Front: What is authentication? | Back: Verifying a user's identity. Common methods include email/password or OAuth.
+- Front: What is authorization? | Back: Determining what a user can access. It is enforced at every sensitive endpoint.
+- Front: What is session management? | Back: Tracking logged-in users with cookies or tokens. Sessions enable persistent login.
+- Front: What is JWT? | Back: A signed token containing user claims. It is common for stateless auth.
+- Front: What is CSRF protection? | Back: Preventing cross-site request forgery. Use same-site cookies or CSRF tokens.
+- Front: What is input validation? | Back: Ensuring incoming data is safe and correct. Validate both client-side and server-side.
+- Front: What is error handling for APIs? | Back: Consistent error responses with codes and messages. It makes debugging and UX clearer.
+- Front: What is pagination? | Back: Returning data in chunks. It prevents slow responses for large datasets.
+- Front: What is caching? | Back: Storing results to avoid repeated work. Use in-memory or CDN caches for speed.
+- Front: What is cache invalidation? | Back: Keeping cached data fresh. It is one of the hardest problems in systems.
+- Front: What is background processing? | Back: Offloading slow tasks to workers. It keeps API responses fast.
+- Front: What is a job queue? | Back: A system that stores tasks for workers. It enables retries and scheduling.
+- Front: What is idempotency? | Back: An operation that can be safely repeated. It is critical for retries and reliability.
+- Front: What is a search feature? | Back: The ability to find content via queries. It may use a search index for speed and relevance.
+- Front: What is full-text search? | Back: Searching text fields with ranking and relevance. It goes beyond simple SQL LIKE.
+- Front: What is a file upload pipeline? | Back: Validating, storing, and serving user files. Use object storage for large files.
+- Front: What is a CDN? | Back: A content delivery network that caches assets near users. It improves load time.
+- Front: What is a build pipeline? | Back: Automated steps to compile and test code. It reduces manual errors.
+- Front: What is CI/CD? | Back: Continuous integration and deployment. It enables fast, safe releases.
+- Front: What is environment configuration? | Back: Separate settings for dev, staging, and prod. It prevents accidental production issues.
+- Front: What is secrets management? | Back: Storing credentials securely. Avoid hardcoding secrets in code.
+- Front: What is logging? | Back: Recording events for debugging and audits. Use structured logs for searchability.
+- Front: What is monitoring? | Back: Tracking system health metrics like latency and error rate. Alerts should be actionable.
+- Front: What is tracing? | Back: Following a request across services. It helps debug latency and failures.
+- Front: What is an SLO? | Back: A service level objective that defines reliability targets. It guides engineering priorities.
+- Front: What is a load test? | Back: Simulating high traffic to find bottlenecks. Do it before launch.
+- Front: What is a security review? | Back: Checking for common vulnerabilities. It should include auth, input validation, and secrets.
+- Front: What is a data migration? | Back: Changing schema while preserving data. Plan migrations before shipping changes.
+- Front: What is a rollback plan? | Back: Steps to revert a deployment if something breaks. It is essential for safe releases.
+- Front: What is feature flagging? | Back: Turning features on/off without redeploying. It allows safer rollouts.
+- Front: What is analytics instrumentation? | Back: Logging user actions and funnel steps. It validates product outcomes.
+- Front: What is A/B testing in a product? | Back: Comparing variants to measure impact. It requires good metrics and randomization.
+- Front: What is accessibility in UI? | Back: Designing for users with disabilities. It includes keyboard navigation and screen readers.
+- Front: What is responsive design? | Back: Layouts that adapt to different screens. Use flexible grids and media queries.
+- Front: What is API documentation? | Back: Clear docs for endpoints, inputs, and outputs. It reduces integration errors.
+- Front: What is a staging environment? | Back: A pre-production environment for testing. It should mirror production closely.
+- Front: What is data privacy? | Back: Protecting user data and following regulations. It affects logging and storage choices.
+- Front: What is a backup strategy? | Back: Regularly saving data to recover from loss. Test restores, not just backups.
+- Front: What is a disaster recovery plan? | Back: Steps to recover after major outages. It includes time and data recovery targets.
+- Front: What is a deployment checklist? | Back: A list of pre-launch tasks like tests and migrations. It prevents missed steps.
+- Front: What is a post-launch review? | Back: Reviewing metrics and issues after release. It helps improve the next iteration.
+- Front: What is technical debt? | Back: Shortcuts that slow future work. Track it and pay it down intentionally.
+- Front: What is a product metric? | Back: A measurable outcome like activation or retention. Build instrumentation to track it.
+- Front: What is an onboarding flow? | Back: The first-time user experience. It should quickly show value and reduce friction.
+- Front: What is an error budget? | Back: The allowed level of unreliability. It balances feature velocity with stability.
+- Front: What is a canary release? | Back: Releasing to a small user subset first. It limits blast radius for bugs.
+- Front: What is a schema contract? | Back: An agreed data format between services. Breaking it causes integration failures.
+- Front: What is data quality monitoring? | Back: Checking for missing or incorrect data. It is vital for analytics and ML.
+- Front: What is a product debrief? | Back: A structured reflection on what worked and what didn't. It informs the next build.

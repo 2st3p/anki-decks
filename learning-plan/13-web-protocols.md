@@ -1,0 +1,61 @@
+# 13 Web Protocols
+
+- Front: What is HTTP? | Back: A stateless request-response protocol for the web. It uses methods, headers, and status codes to communicate.
+- Front: What is an HTTP request? | Back: A message with method, URL, headers, and optional body. It asks a server to perform an action.
+- Front: What is an HTTP response? | Back: A message with status code, headers, and body. It conveys the result of a request.
+- Front: What is a URL? | Back: A locator for a resource, including scheme, host, path, and query. It identifies what the client wants.
+- Front: What is a query string? | Back: The portion after `?` with key-value pairs. It is used for filtering and pagination.
+- Front: What are HTTP methods? | Back: Actions like GET, POST, PUT, PATCH, DELETE. Method choice affects caching and idempotency.
+- Front: What is GET? | Back: Retrieve data without changing server state. It is safe and cacheable.
+- Front: What is POST? | Back: Submit data to create or trigger actions. It is not idempotent and usually not cacheable.
+- Front: What is PUT? | Back: Replace a resource with the provided representation. It is idempotent by design.
+- Front: What is PATCH? | Back: Partially update a resource. It is often used for small changes.
+- Front: What is DELETE? | Back: Remove a resource. It is idempotent but not always safe if side effects exist.
+- Front: What does idempotent mean in HTTP? | Back: Repeating the request has the same effect. It helps with retries and error handling.
+- Front: What does safe mean in HTTP? | Back: The method does not change server state. GET and HEAD are safe.
+- Front: What is a status code? | Back: A numeric code indicating the outcome. 2xx success, 3xx redirect, 4xx client error, 5xx server error.
+- Front: What is 200 OK? | Back: The request succeeded and the response body contains the result. It is the common success code.
+- Front: What is 201 Created? | Back: A resource was created successfully. The response often includes the new resource location.
+- Front: What is 204 No Content? | Back: The request succeeded but there is no body. It is common for delete or update endpoints.
+- Front: What is 301 vs 302? | Back: 301 is permanent redirect; 302 is temporary. Caching behavior differs.
+- Front: What is 400 Bad Request? | Back: The client sent invalid data. It indicates a request format or validation error.
+- Front: What is 401 vs 403? | Back: 401 means unauthenticated; 403 means authenticated but not authorized. Clear distinction improves security.
+- Front: What is 404 Not Found? | Back: The resource does not exist. It can also hide existence for security.
+- Front: What is 429 Too Many Requests? | Back: The client is rate-limited. It should include retry information.
+- Front: What is 500 Internal Server Error? | Back: The server failed unexpectedly. It should be logged for investigation.
+- Front: What is a header? | Back: Metadata in a request or response. Headers control caching, auth, content type, and more.
+- Front: What is Content-Type? | Back: A header that describes the body format, like application/json. It tells the receiver how to parse.
+- Front: What is Accept? | Back: A request header that indicates preferred response formats. It enables content negotiation.
+- Front: What is User-Agent? | Back: A header identifying the client. It is often used for analytics or compatibility.
+- Front: What is Authorization? | Back: A header that carries credentials, like Bearer tokens. It is used for authenticated requests.
+- Front: What is a cookie? | Back: Small data stored in the browser and sent with requests. Cookies enable sessions and personalization.
+- Front: What is a session? | Back: Server-side state tied to a session ID, usually in a cookie. It keeps user state across requests.
+- Front: What is SameSite? | Back: A cookie attribute controlling cross-site sending. It mitigates CSRF.
+- Front: What is HttpOnly? | Back: A cookie attribute that prevents JavaScript access. It reduces XSS risk.
+- Front: What is Secure cookie? | Back: A cookie attribute that only sends over HTTPS. It prevents exposure on insecure connections.
+- Front: What is CORS? | Back: Cross-Origin Resource Sharing controls which domains can access resources. It protects browsers from cross-site requests.
+- Front: What is a preflight request? | Back: An OPTIONS request that checks CORS permissions. It occurs for non-simple requests.
+- Front: What is caching in HTTP? | Back: Clients or proxies store responses for reuse. It improves latency and reduces server load.
+- Front: What is Cache-Control? | Back: A header that specifies caching rules like max-age. It is the primary cache directive.
+- Front: What is ETag? | Back: A validator for resource versions. Clients can use If-None-Match to avoid re-downloading unchanged data.
+- Front: What is Last-Modified? | Back: A timestamp for resource updates. Clients can use If-Modified-Since to check freshness.
+- Front: What is conditional request? | Back: A request that only transfers data if it changed. It reduces bandwidth with ETag or Last-Modified.
+- Front: What is a CDN in HTTP context? | Back: A cache layer that serves static content from edge nodes. It uses caching headers to manage freshness.
+- Front: What is chunked transfer encoding? | Back: A way to send a response in pieces without knowing the full size. It enables streaming.
+- Front: What is gzip or compression? | Back: A response body compression to reduce size. It improves performance at the cost of CPU.
+- Front: What is a redirect loop? | Back: A sequence of redirects that never ends. It often comes from misconfigured URL rules.
+- Front: What is a proxy in HTTP? | Back: An intermediary that forwards requests. Proxies can cache, filter, or log traffic.
+- Front: What is TLS? | Back: Encryption and authentication for HTTP connections. HTTPS relies on TLS to secure data.
+- Front: What is HSTS? | Back: HTTP Strict Transport Security forces browsers to use HTTPS. It reduces downgrade attacks.
+- Front: What is content negotiation? | Back: Selecting response format based on Accept headers. It supports JSON, HTML, or other formats.
+- Front: What is REST? | Back: An API style using resources, HTTP methods, and statelessness. It emphasizes clear semantics.
+- Front: What is a REST resource? | Back: A named entity identified by a URL. Resources are manipulated with HTTP methods.
+- Front: What is pagination? | Back: Splitting large responses into pages. It uses query params like limit and cursor.
+- Front: What is rate limiting? | Back: Restricting request volume to protect services. It usually returns 429 with retry info.
+- Front: What is idempotency key? | Back: A client-provided key to avoid duplicate processing on retries. It is common for payments APIs.
+- Front: What is an API versioning strategy? | Back: A method to evolve APIs without breaking clients. It can be done via URLs or headers.
+- Front: What is HTTP caching vs application caching? | Back: HTTP caching uses headers and proxies; application caching is implemented in code. Both can be combined.
+- Front: What is request validation? | Back: Checking headers and body against expected schema. It prevents malformed or unsafe inputs.
+- Front: What is content-length? | Back: A header specifying body size in bytes. It helps receivers allocate and validate data.
+- Front: What is OPTIONS method? | Back: A method to describe communication options or for CORS preflight. It is not a data request.
+- Front: What is HEAD method? | Back: Like GET but without a body. It is useful for checking metadata and caching.

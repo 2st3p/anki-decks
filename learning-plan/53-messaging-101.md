@@ -1,0 +1,52 @@
+# 53 Messaging 101
+
+- Front: What is messaging? | Back: Sending data between services asynchronously. It decouples producers and consumers.
+- Front: What is a message queue? | Back: A buffer that stores messages until processed. It smooths bursts and improves reliability.
+- Front: What is pub/sub? | Back: A pattern where publishers send messages to topics and subscribers receive them. It enables fanout to many consumers.
+- Front: What is a topic? | Back: A named channel for messages. Producers write to topics; consumers read from them.
+- Front: What is a consumer group? | Back: A set of consumers that share work. Each message is processed by one consumer in the group.
+- Front: What is a message broker? | Back: The system that routes and stores messages. Examples include Kafka, RabbitMQ, and SNS/SQS.
+- Front: What is at-least-once delivery? | Back: Messages may be delivered multiple times. Consumers must be idempotent.
+- Front: What is at-most-once delivery? | Back: Messages are delivered zero or one time. It avoids duplicates but can lose data.
+- Front: What is exactly-once delivery? | Back: Each message is processed once in effect. It is hard and requires careful design.
+- Front: What is a dead letter queue? | Back: A queue for messages that failed processing. It enables inspection and recovery.
+- Front: What is message ordering? | Back: Preserving the sequence of messages. Some systems guarantee ordering within a partition.
+- Front: What is partitioning? | Back: Splitting a topic into partitions for scalability. Ordering is preserved within a partition.
+- Front: What is a message offset? | Back: A position within a partition. Consumers track offsets to know what they have processed.
+- Front: What is a consumer lag? | Back: How far behind consumers are from the latest messages. It indicates backlog and throughput issues.
+- Front: What is message retention? | Back: How long messages are stored. Longer retention helps reprocessing but costs more.
+- Front: What is message TTL? | Back: Time-to-live for a message before expiration. It prevents stale processing.
+- Front: What is backpressure in messaging? | Back: Slowing producers when consumers are overwhelmed. It prevents queue growth and failures.
+- Front: What is a retry strategy for messages? | Back: Retrying failed processing with backoff. It avoids immediate re-failures.
+- Front: What is idempotent consumer? | Back: A consumer that can handle duplicate messages safely. It is required for at-least-once delivery.
+- Front: What is a message schema? | Back: The defined structure of message payloads. Schemas prevent breaking changes.
+- Front: What is a schema registry? | Back: A service that stores and validates schemas. It enforces compatibility rules.
+- Front: What is fanout? | Back: Sending one message to many consumers. Pub/sub is a typical fanout pattern.
+- Front: What is point-to-point messaging? | Back: Each message is processed by a single consumer. Queues provide this pattern.
+- Front: What is message acknowledgment? | Back: A signal that processing succeeded. Brokers use acks to decide whether to redeliver.
+- Front: What is a nack? | Back: A negative acknowledgment indicating failure. It triggers retry or dead letter routing.
+- Front: What is message replay? | Back: Reprocessing past messages from storage. It supports recovery and new consumers.
+- Front: What is a streaming platform? | Back: A system like Kafka for continuous data flows. It supports high throughput and retention.
+- Front: What is a queue vs stream? | Back: Queues delete messages after processing; streams retain messages for replay. Choose based on needs.
+- Front: What is a consumer offset commit? | Back: Recording progress so consumers can resume after failure. Offsets ensure at-least-once processing.
+- Front: What is a poison message? | Back: A message that always fails processing. It should be routed to a dead letter queue.
+- Front: What is message size limit? | Back: Brokers limit message size for performance. Large payloads should go to object storage.
+- Front: What is a payload vs metadata? | Back: Payload is the data; metadata includes headers and keys. Metadata aids routing and debugging.
+- Front: What is message key? | Back: A value used for partitioning and ordering. It ensures related messages go to the same partition.
+- Front: What is consumer scaling? | Back: Adding consumers to increase throughput. Scaling is limited by partition count.
+- Front: What is producer batching? | Back: Grouping messages to reduce overhead. It improves throughput but adds latency.
+- Front: What is delivery latency? | Back: Time from send to processing. It depends on broker load and consumer speed.
+- Front: What is an event? | Back: A record of something that happened, like "order_created". Events are the backbone of messaging systems.
+- Front: What is event-driven architecture? | Back: Systems react to events rather than direct calls. It increases decoupling and scalability.
+- Front: What is eventual consistency in messaging? | Back: Data updates propagate via events over time. It improves availability but adds lag.
+- Front: What is message filtering? | Back: Routing only relevant messages to consumers. It reduces processing cost.
+- Front: What is a subscription? | Back: A consumer's interest in a topic. Subscriptions define what messages are received.
+- Front: What is message durability? | Back: Messages are persisted to survive broker failures. It improves reliability at some cost.
+- Front: What is a broker cluster? | Back: A group of brokers that scale throughput and availability. Clusters distribute partitions and replicas.
+- Front: What is replication in messaging? | Back: Keeping copies of messages across brokers. It prevents data loss on failures.
+- Front: What is log compaction? | Back: Keeping only the latest message per key. It reduces storage for streams of updates.
+- Front: What is a consumer rebalance? | Back: Redistributing partitions among consumers in a group. It happens when consumers join or leave.
+- Front: What is an idempotent producer? | Back: A producer that avoids duplicate writes on retry. It improves delivery guarantees.
+- Front: What is transactional messaging? | Back: Grouping multiple sends into one atomic unit. It supports exactly-once processing in some systems.
+- Front: What is message encryption? | Back: Encrypting payloads in transit or at rest. It protects sensitive data in queues and streams.
+- Front: What is schema evolution? | Back: Changing message formats without breaking consumers. Add fields backward-compatibly and deprecate slowly.

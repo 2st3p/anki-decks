@@ -1,0 +1,70 @@
+# 66 Market Microstructure
+
+- Front: What is market microstructure? | Back: The study of how trades are executed and prices are formed. It focuses on order books, liquidity, and trading rules.
+- Front: What is an order-driven market? | Back: A market where orders interact directly in a book. Prices come from bids and asks.
+- Front: What is a quote-driven market? | Back: A market where dealers post quotes and stand ready to trade. Prices come from market makers.
+- Front: What is the limit order book (LOB)? | Back: A ranked list of buy and sell orders by price. It shows current supply and demand.
+- Front: What is top-of-book? | Back: The best bid and ask levels. It shows the tightest available prices.
+- Front: What is depth-of-book? | Back: All levels beyond the best bid and ask. It shows liquidity across price levels.
+- Front: What is a bid-ask spread? | Back: The gap between best bid and best ask. It is the cost of immediate liquidity.
+- Front: What is the mid price? | Back: The average of best bid and ask. It is a common reference price.
+- Front: What is order priority? | Back: The rules for which orders fill first. Most markets use price-time priority.
+- Front: What is price-time priority? | Back: Better prices fill first; within the same price, earlier orders fill first. It rewards early liquidity.
+- Front: What is queue position? | Back: Your order's place in the line at a price level. It affects fill probability.
+- Front: What is a queue jump? | Back: Gaining priority over existing orders, often via better price. It can change fill dynamics.
+- Front: What is maker vs taker? | Back: Makers add liquidity by posting limit orders; takers remove liquidity by hitting orders.
+- Front: What is maker-taker fee model? | Back: Makers receive rebates, takers pay fees. It influences order placement behavior.
+- Front: What is spread capture? | Back: Earning the bid-ask spread by buying at bid and selling at ask. Market makers seek this.
+- Front: What is adverse selection? | Back: When the other side trades because they know more. It causes losses for liquidity providers.
+- Front: What is informed trading? | Back: Trades based on new information. It moves prices and can hurt passive orders.
+- Front: What is noise trading? | Back: Trades not based on information, like random retail activity. It adds liquidity and volatility.
+- Front: What is price impact? | Back: The price move caused by a trade. It increases with order size and low liquidity.
+- Front: What is temporary impact? | Back: A short-term price move that reverts. It is often due to liquidity effects.
+- Front: What is permanent impact? | Back: A lasting price move after a trade. It suggests new information entered the market.
+- Front: What is market impact model? | Back: A model that estimates price impact based on size and liquidity. It guides execution.
+- Front: What is an iceberg order? | Back: An order that shows only part of its size. It hides true intent to reduce impact.
+- Front: What is a hidden order? | Back: An order not visible in the book. It may fill when price reaches it.
+- Front: What is a midpoint order? | Back: A limit order at the mid price. It can reduce spread costs but may be less likely to fill.
+- Front: What is a pegged order? | Back: An order that follows a reference price, like bid or ask. It updates automatically.
+- Front: What is a marketable limit order? | Back: A limit order priced to cross the spread. It behaves like a market order but with a cap.
+- Front: What is a fill probability? | Back: The likelihood an order executes. It depends on queue position and market flow.
+- Front: What is order flow? | Back: The stream of incoming buy and sell orders. It drives short-term price moves.
+- Front: What is order imbalance? | Back: When buy and sell volume are not equal. It can signal short-term direction.
+- Front: What is tick size impact? | Back: Larger ticks can widen spreads and increase queueing. Smaller ticks can tighten spreads.
+- Front: What is quote stuffing? | Back: Rapidly posting and canceling quotes. It can create noise and stress systems.
+- Front: What is order cancellation rate? | Back: The fraction of orders canceled before filling. High rates can signal HFT activity.
+- Front: What is latency arbitrage? | Back: Exploiting price differences due to data delays. Faster traders can capture these gaps.
+- Front: What is feed latency? | Back: The delay between an event and data receipt. It affects trading speed and fairness.
+- Front: What is co-location? | Back: Hosting servers near exchanges to reduce latency. It is common in HFT.
+- Front: What is a trading venue? | Back: A place where orders are executed, like exchanges or dark pools. Each venue has rules.
+- Front: What is fragmentation? | Back: Liquidity spread across multiple venues. It complicates price discovery and routing.
+- Front: What is best execution in microstructure? | Back: Choosing execution routes to minimize cost and impact. It includes fees and latency.
+- Front: What is a dark pool? | Back: A private venue with hidden orders. It reduces market impact but lowers transparency.
+- Front: What is a lit market? | Back: A public exchange where orders are visible. It supports transparency and price discovery.
+- Front: What is auction microstructure? | Back: Orders collected and matched at specific times. Open and close auctions concentrate liquidity.
+- Front: What is call auction? | Back: A batch auction that clears at a single price. It is used at market open and close.
+- Front: What is continuous trading? | Back: Orders match continuously throughout the session. Most trading uses this model.
+- Front: What is a reference price in auctions? | Back: A price used to balance buy and sell interest. It determines the auction clearing price.
+- Front: What is volatility auction? | Back: A pause and auction triggered by large price moves. It helps stabilize markets.
+- Front: What is limit up/limit down? | Back: Price bands that prevent extreme moves. They trigger trading pauses.
+- Front: What is a trade-through? | Back: Executing at a worse price than available elsewhere. Regulations restrict it.
+- Front: What is NBBO? | Back: National Best Bid and Offer in US equities. It is the best available prices across venues.
+- Front: What is latency-sensitive order routing? | Back: Choosing venues based on speed. It matters for fast strategies.
+- Front: What is a liquidity rebate? | Back: A payment to makers who add liquidity. It incentivizes posting quotes.
+- Front: What is a taker fee? | Back: A fee charged to remove liquidity. It affects net execution costs.
+- Front: What is spread volatility? | Back: Variability in the bid-ask spread. It often widens during uncertainty.
+- Front: What is price improvement? | Back: Executing at a better price than quoted. It can occur in dark pools or internalization.
+- Front: What is internalization? | Back: A broker matches orders internally instead of routing to an exchange. It can reduce costs but raises fairness questions.
+- Front: What is a crossed market? | Back: The bid is higher than the ask, usually due to data issues. It indicates stale quotes.
+- Front: What is a locked market? | Back: The bid equals the ask. It can occur with competitive quoting.
+- Front: What is queue priority risk? | Back: Losing priority when modifying orders. Frequent changes can reduce fill rates.
+- Front: What is a resting order? | Back: A limit order waiting in the book. It provides liquidity.
+- Front: What is a marketable order? | Back: An order that executes immediately against the book. It consumes liquidity.
+- Front: What is microprice? | Back: A weighted mid price using top-of-book sizes. It can better reflect short-term direction.
+- Front: What is imbalance-based pricing? | Back: Adjusting price estimates based on order book imbalance. It is used in short-term signals.
+- Front: What is cancellation latency? | Back: The time to cancel an order. Slow cancels increase adverse selection.
+- Front: What is quote stability? | Back: How long quotes persist before changing. Stable quotes can attract flow.
+- Front: What is spread compression? | Back: When spreads narrow due to competition. It benefits takers but reduces maker profit.
+- Front: What is flickering quotes? | Back: Rapid updates that appear and disappear. It can confuse slower traders.
+- Front: What is priority at the midpoint? | Back: Some venues give priority to midpoint orders. It can shift liquidity away from lit markets.
+- Front: Why does microstructure matter? | Back: It determines real trading costs and slippage. Even good strategies fail if execution is poor.

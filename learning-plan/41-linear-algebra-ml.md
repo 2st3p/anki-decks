@@ -1,0 +1,57 @@
+# 41 Linear Algebra for ML
+
+- Front: What is a vector? | Back: An ordered list of numbers representing magnitude and direction. Vectors represent features or embeddings.
+- Front: What is a matrix? | Back: A 2D array of numbers. Matrices represent transformations and datasets.
+- Front: What is a scalar? | Back: A single number. Scalars scale vectors and matrices.
+- Front: What is vector addition? | Back: Adding corresponding elements of two vectors. It combines directions and magnitudes.
+- Front: What is scalar multiplication? | Back: Multiplying a vector by a scalar. It scales the vector's magnitude.
+- Front: What is a dot product? | Back: Sum of element-wise products of two vectors. It measures alignment and similarity.
+- Front: What is cosine similarity? | Back: Dot product of normalized vectors. It measures angle regardless of magnitude.
+- Front: What is a matrix multiplication? | Back: Combining rows and columns to produce a new matrix. It represents composition of linear transformations.
+- Front: What is matrix-vector multiplication? | Back: Applying a linear transformation to a vector. It is the basis of linear models.
+- Front: What is the identity matrix? | Back: A matrix that leaves vectors unchanged when multiplied. It acts like 1 for matrices.
+- Front: What is a transpose? | Back: Flipping a matrix over its diagonal. It swaps rows and columns.
+- Front: What is a symmetric matrix? | Back: A matrix equal to its transpose. Symmetric matrices have real eigenvalues.
+- Front: What is a diagonal matrix? | Back: A matrix with non-zero entries only on the diagonal. It simplifies computations.
+- Front: What is a determinant? | Back: A scalar value representing volume scaling and invertibility. Zero determinant means non-invertible.
+- Front: What is a matrix inverse? | Back: A matrix that undoes another matrix. Inverses exist only for square, full-rank matrices.
+- Front: What is rank? | Back: The number of linearly independent rows or columns. Rank indicates the dimension of the space spanned.
+- Front: What is linear independence? | Back: No vector in the set can be written as a combination of others. It indicates unique directions.
+- Front: What is a basis? | Back: A set of linearly independent vectors that span a space. Bases define coordinate systems.
+- Front: What is span? | Back: The set of all linear combinations of vectors. It defines a subspace.
+- Front: What is a subspace? | Back: A subset of a vector space closed under addition and scalar multiplication. It represents constrained spaces.
+- Front: What is projection? | Back: Mapping a vector onto a subspace. It is used in least squares and PCA.
+- Front: What is orthogonality? | Back: Two vectors are orthogonal if their dot product is zero. Orthogonal vectors represent independent directions.
+- Front: What is orthonormal? | Back: Vectors that are orthogonal and unit length. Orthonormal bases simplify calculations.
+- Front: What is eigenvector and eigenvalue? | Back: Eigenvectors are directions unchanged by a matrix; eigenvalues scale them. They reveal important structure.
+- Front: What is eigen decomposition? | Back: Representing a matrix using its eigenvalues and eigenvectors. It applies to symmetric matrices.
+- Front: What is SVD? | Back: Singular Value Decomposition factors a matrix into U, Sigma, V^T. It works for any matrix and is used for compression.
+- Front: What is PCA? | Back: Principal Component Analysis reduces dimensionality by finding directions of max variance. It uses eigenvectors or SVD.
+- Front: What is a norm? | Back: A measure of vector length, like L2 norm. Norms quantify size or error.
+- Front: What is L1 vs L2 norm? | Back: L1 sums absolute values; L2 uses square root of sum of squares. L1 encourages sparsity.
+- Front: What is a unit vector? | Back: A vector of length 1. It represents direction without magnitude.
+- Front: What is a matrix trace? | Back: Sum of diagonal elements. It relates to eigenvalues and linear algebra identities.
+- Front: What is a diagonalization? | Back: Transforming a matrix into diagonal form via eigenvectors. It simplifies powers and exponentials.
+- Front: What is a positive definite matrix? | Back: A symmetric matrix with positive eigenvalues. It defines a valid quadratic form.
+- Front: What is a quadratic form? | Back: An expression like x^T A x. It appears in optimization and loss functions.
+- Front: What is a gradient? | Back: A vector of partial derivatives. It points in the direction of steepest increase.
+- Front: What is a Jacobian? | Back: A matrix of partial derivatives for vector-valued functions. It generalizes gradients.
+- Front: What is a Hessian? | Back: A matrix of second derivatives. It describes curvature and is used in optimization.
+- Front: What is a linear system? | Back: A set of linear equations, often written Ax = b. Solving it is core to regression and optimization.
+- Front: What is Gaussian elimination? | Back: A method to solve linear systems by row operations. It is a standard algorithm.
+- Front: What is numerical stability? | Back: Sensitivity to rounding errors. Stable algorithms are important for large-scale ML.
+- Front: What is conditioning? | Back: How small changes in input affect output. Poorly conditioned matrices cause unstable solutions.
+- Front: What is a sparse matrix? | Back: A matrix with many zeros. Sparse representations save memory and compute.
+- Front: What is a dense matrix? | Back: A matrix with few zeros. Dense operations are often faster on small matrices.
+- Front: What is matrix factorization? | Back: Decomposing a matrix into simpler matrices. It is used for recommendation and compression.
+- Front: What is low-rank approximation? | Back: Approximating a matrix using fewer dimensions. It reduces noise and storage.
+- Front: What is a kernel trick? | Back: Using inner products in high-dimensional space without explicit mapping. It enables nonlinear models.
+- Front: What is a Gram matrix? | Back: A matrix of dot products between vectors. It is used in kernel methods.
+- Front: What is a vector space? | Back: A set of vectors closed under addition and scalar multiplication. It defines the algebraic structure used in ML.
+- Front: What is an affine transformation? | Back: A linear transformation plus a translation. It is common in neural network layers.
+- Front: What is a matrix norm? | Back: A measure of matrix size. It is used in optimization and regularization.
+- Front: What is regularization with L2? | Back: Adding a penalty proportional to squared weights. It shrinks weights and reduces overfitting.
+- Front: What is regularization with L1? | Back: Adding a penalty proportional to absolute weights. It promotes sparsity in models.
+- Front: What is a one-hot vector? | Back: A vector with a single 1 and the rest 0. It encodes categorical values.
+- Front: What is an embedding matrix? | Back: A matrix that maps tokens to vectors. It is learned in NLP and recommendation models.
+- Front: What is a projection matrix? | Back: A matrix that maps vectors onto a subspace. It is used in least squares and PCA.

@@ -1,0 +1,65 @@
+# 17 Security and Crypto Basics
+
+- Front: What is the CIA triad? | Back: Confidentiality, Integrity, Availability. It summarizes the core goals of security.
+- Front: What is authentication? | Back: Verifying who a user is. It answers the question "who are you?"
+- Front: What is authorization? | Back: Determining what a user can do. It answers the question "what are you allowed to do?"
+- Front: What is least privilege? | Back: Granting only the permissions required for a task. It limits damage from compromise.
+- Front: What is a threat model? | Back: A structured analysis of potential attackers, assets, and attack paths. It guides security priorities.
+- Front: What is a vulnerability? | Back: A weakness that can be exploited. Vulnerabilities can be code, configuration, or process issues.
+- Front: What is an exploit? | Back: A method to take advantage of a vulnerability. Exploits turn weaknesses into real risk.
+- Front: What is a security control? | Back: A safeguard that reduces risk. Controls can be preventive, detective, or corrective.
+- Front: What is a hash function? | Back: A one-way function mapping data to a fixed-size digest. Good hashes are fast and collision-resistant.
+- Front: What is a collision? | Back: Two inputs that produce the same hash output. Cryptographic hashes minimize collision probability.
+- Front: What is a salt? | Back: Random data added before hashing passwords. It prevents rainbow table attacks.
+- Front: What is a pepper? | Back: A secret value added to hashing, stored separately from the database. It adds another layer of defense.
+- Front: What is password hashing? | Back: Using slow hashes like bcrypt, scrypt, or Argon2 for passwords. It reduces brute-force success.
+- Front: What is symmetric encryption? | Back: The same key encrypts and decrypts data. It is fast and used for bulk data.
+- Front: What is asymmetric encryption? | Back: Uses a public key to encrypt and a private key to decrypt. It enables secure key exchange.
+- Front: What is a digital signature? | Back: A cryptographic proof that a message was signed by a private key. It ensures integrity and authenticity.
+- Front: What is key exchange? | Back: A method to establish a shared secret over an untrusted network. Diffie-Hellman is a classic example.
+- Front: What is TLS? | Back: A protocol that secures network connections. It provides encryption, integrity, and authentication.
+- Front: What is a certificate? | Back: A signed binding between a public key and a domain. Certificates enable trusted TLS connections.
+- Front: What is a CA? | Back: A Certificate Authority that issues and signs certificates. Browsers trust a set of CAs.
+- Front: What is MITM? | Back: A man-in-the-middle attack where an attacker intercepts communication. TLS prevents this if properly validated.
+- Front: What is a replay attack? | Back: Reusing valid messages to perform actions again. Nonces and timestamps mitigate this.
+- Front: What is input validation? | Back: Checking inputs to ensure they are safe and expected. It reduces injection vulnerabilities.
+- Front: What is SQL injection? | Back: An attack that injects SQL into queries. Parameterized queries and ORM escaping prevent it.
+- Front: What is XSS? | Back: Cross-site scripting injects scripts into pages. It can steal cookies or manipulate user actions.
+- Front: What is CSRF? | Back: Cross-site request forgery tricks a user into making an unwanted request. SameSite cookies and tokens reduce risk.
+- Front: What is SSRF? | Back: Server-side request forgery tricks a server into making internal requests. It can access private services.
+- Front: What is command injection? | Back: Injecting shell commands into a system call. It is prevented by avoiding shell interpretation.
+- Front: What is path traversal? | Back: Using `../` to access files outside an allowed directory. Validation and normalization mitigate it.
+- Front: What is deserialization risk? | Back: Loading untrusted serialized data can execute code. Use safe formats and validators.
+- Front: What is a security patch? | Back: A code update that fixes vulnerabilities. Applying patches quickly reduces exposure.
+- Front: What is dependency risk? | Back: Libraries can introduce vulnerabilities. Use scanning tools and keep dependencies updated.
+- Front: What is an authentication factor? | Back: Something you know, have, or are. Multi-factor auth uses two or more for stronger security.
+- Front: What is MFA? | Back: Multi-factor authentication combining multiple factors. It greatly reduces account takeover risk.
+- Front: What is OAuth? | Back: An authorization framework for delegated access. It lets apps access resources without sharing passwords.
+- Front: What is OpenID Connect? | Back: An authentication layer on top of OAuth. It provides identity tokens for login.
+- Front: What is a JWT? | Back: A JSON Web Token used for stateless auth. It is signed and optionally encrypted.
+- Front: What is token expiration? | Back: Tokens should have limited lifetime to reduce risk. Refresh tokens provide longer sessions.
+- Front: What is a session fixation? | Back: An attacker forces a known session ID. Regenerating session IDs after login prevents it.
+- Front: What is a secure cookie? | Back: A cookie sent only over HTTPS. It reduces interception risk.
+- Front: What is HttpOnly? | Back: A cookie flag that blocks JavaScript access. It reduces XSS impact.
+- Front: What is SameSite? | Back: A cookie flag that restricts cross-site requests. It mitigates CSRF.
+- Front: What is encryption at rest? | Back: Data stored on disk is encrypted. It protects against stolen disks or snapshots.
+- Front: What is encryption in transit? | Back: Data is encrypted over the network. TLS is the common solution.
+- Front: What is key management? | Back: Secure storage, rotation, and access control for keys. Poor key management breaks crypto.
+- Front: What is key rotation? | Back: Periodic replacement of keys. It limits exposure if a key is compromised.
+- Front: What is principle of least privilege? | Back: Limiting permissions to only what is needed. It reduces blast radius of compromises.
+- Front: What is security logging? | Back: Capturing auth events, errors, and access. Logs are critical for detection and forensics.
+- Front: What is intrusion detection? | Back: Monitoring systems for suspicious activity. It can be signature-based or anomaly-based.
+- Front: What is rate limiting? | Back: Restricting request frequency to prevent abuse. It mitigates brute force and DoS.
+- Front: What is DoS vs DDoS? | Back: Denial of service overwhelms a service; DDoS uses many sources. Mitigation uses rate limits and filtering.
+- Front: What is a WAF? | Back: Web Application Firewall filters HTTP traffic. It blocks common attacks like SQLi and XSS.
+- Front: What is OWASP Top 10? | Back: A list of common web app vulnerabilities. It is a baseline for security programs.
+- Front: What is a vulnerability scan? | Back: Automated checks for known weaknesses. It should be paired with manual review.
+- Front: What is penetration testing? | Back: Simulated attacks to find weaknesses. It validates real-world exploitability.
+- Front: What is secure default? | Back: Configurations that are safe out of the box. It reduces accidental exposure.
+- Front: What is secret scanning? | Back: Detecting credentials in code or repos. It prevents leaked keys from being used.
+- Front: What is an audit trail? | Back: A record of security-relevant actions. It supports investigations and compliance.
+- Front: What is data classification? | Back: Labeling data by sensitivity. It guides access control and encryption requirements.
+- Front: What is a threat actor? | Back: The entity behind an attack. Understanding actors helps prioritize defenses.
+- Front: What is social engineering? | Back: Attacking people instead of systems. Phishing is the most common technique.
+- Front: What is phishing? | Back: Fraudulent messages that trick users into revealing secrets. Training and MFA reduce risk.
+- Front: What is secure coding? | Back: Writing code with security in mind, including validation and safe APIs. It prevents vulnerabilities early.

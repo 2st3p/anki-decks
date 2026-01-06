@@ -1,0 +1,65 @@
+# 61 Crypto 201
+
+- Front: What is key reuse risk? | Back: Reusing keys across contexts can enable attacks. Use unique keys for encryption, signing, and authentication.
+- Front: What is nonce reuse risk? | Back: Reusing a nonce in many ciphers breaks confidentiality. Always use fresh nonces per message.
+- Front: What is a replay attack in crypto systems? | Back: Re-sending a valid signed message to trigger an action again. Add nonces or timestamps to prevent it.
+- Front: What is signature malleability? | Back: A signature can be altered but still validate. It can break transaction IDs and must be prevented.
+- Front: What is key compromise impersonation? | Back: An attacker uses a compromised key to impersonate a user. Rotate keys and isolate roles.
+- Front: What is forward secrecy and why does it matter? | Back: It keeps past sessions safe if long-term keys leak. Use ephemeral keys in key exchange.
+- Front: What is post-quantum crypto (PQC)? | Back: Algorithms designed to resist quantum attacks. Adoption is growing but still evolving.
+- Front: What is a multi-signature scheme? | Back: Requiring multiple signatures to authorize an action. It reduces single-point key risk.
+- Front: What is threshold cryptography? | Back: A secret is split across parties, and a quorum is required. It enables distributed control.
+- Front: What is a hardware wallet? | Back: A device that stores keys offline and signs transactions securely. It reduces malware exposure.
+- Front: What is cold storage? | Back: Keeping keys offline in secure environments. It protects long-term funds.
+- Front: What is hot wallet risk? | Back: Online keys are vulnerable to attacks. Limit balances and use strong monitoring.
+- Front: What is key ceremony? | Back: A formal process for generating and storing keys securely. It reduces human error.
+- Front: What is a signing policy? | Back: Rules for who can sign and under what conditions. It limits misuse and supports audits.
+- Front: What is phishing risk in crypto? | Back: Attackers trick users into signing or sending funds. Education and UI warnings help.
+- Front: What is address poisoning? | Back: An attacker sends small funds to a similar-looking address. Users must verify full addresses.
+- Front: What is smart contract reentrancy? | Back: A contract calls back into itself before state updates, enabling theft. Use checks-effects-interactions or reentrancy guards.
+- Front: What is integer overflow in contracts? | Back: Math wraps around and enables exploits. Use safe math libraries or built-in checks.
+- Front: What is access control in contracts? | Back: Restricting sensitive functions to authorized roles. Missing checks can be catastrophic.
+- Front: What is contract upgradability risk? | Back: Upgrades can introduce bugs or governance capture. Limit admin power and audit upgrades.
+- Front: What is oracle manipulation? | Back: Attacking the external data source used by contracts. Use multiple oracles and sanity checks.
+- Front: What is flash loan risk? | Back: Instant, uncollateralized loans can manipulate markets. Use time-weighted prices and circuit breakers.
+- Front: What is MEV risk? | Back: Miners or validators can reorder transactions for profit. It can harm users via front-running.
+- Front: What is front-running? | Back: Placing a transaction ahead of a user to profit. Private mempools or commit-reveal help.
+- Front: What is a sandwich attack? | Back: A form of front-running around a trade to extract value. It is common on AMMs.
+- Front: What is slippage protection? | Back: Limits on acceptable price changes for a trade. It reduces MEV and price manipulation.
+- Front: What is liquidity risk? | Back: Low liquidity increases slippage and volatility. Market depth matters for large trades.
+- Front: What is bridge risk? | Back: Bridges are frequent attack targets. Avoid single-signature bridges and monitor proofs.
+- Front: What is cross-chain messaging risk? | Back: Messages between chains can be forged or delayed. Validate proofs and consider finality.
+- Front: What is stablecoin risk? | Back: Pegs can break if reserves or mechanisms fail. Understand collateral and redemption rules.
+- Front: What is depegging? | Back: A stablecoin deviates from its target value. It can cause cascading losses.
+- Front: What is algorithmic stablecoin risk? | Back: Peg relies on incentives, not hard collateral. It can collapse under stress.
+- Front: What is on-chain governance risk? | Back: Voting power can be concentrated. Governance capture can change protocol rules.
+- Front: What is a governance attack? | Back: Acquiring enough voting power to push malicious changes. Time locks and quorum rules reduce risk.
+- Front: What is a time lock? | Back: A delay before changes take effect. It gives users time to react.
+- Front: What is multisig governance? | Back: Multiple trusted signers approve actions. It is common in early-stage protocols.
+- Front: What is chain reorg risk for apps? | Back: Transactions can be reversed before finality. Apps should wait for confirmations.
+- Front: What is confirmation depth? | Back: The number of blocks added after a transaction. More depth reduces reorg risk.
+- Front: What is L2 security inheritance? | Back: Layer-2 security depends on the L1 for settlement. Understand the trust assumptions.
+- Front: What is optimistic rollup fraud proof? | Back: A dispute mechanism that challenges invalid state. It relies on watchers to detect fraud.
+- Front: What is zero-knowledge proof (ZKP)? | Back: A proof of truth without revealing data. ZKPs enable privacy and scaling.
+- Front: What is ZK-SNARK vs ZK-STARK? | Back: SNARKs are compact but need trusted setup; STARKs are larger but transparent.
+- Front: What is trusted setup risk? | Back: If the setup is compromised, proofs can be forged. Multi-party ceremonies reduce risk.
+- Front: What is privacy in blockchains? | Back: Public ledgers reveal transaction graphs. Privacy tools like mixers or ZKPs reduce leakage.
+- Front: What is compliance risk? | Back: Regulations can affect custody, KYC, and listing. Designs must consider jurisdictional rules.
+- Front: What is KYC/AML? | Back: Know Your Customer and Anti-Money Laundering requirements. Exchanges often enforce them.
+- Front: What is custody risk? | Back: Holding user funds creates security and regulatory obligations. Use robust key management.
+- Front: What is exchange risk? | Back: Centralized exchanges can be hacked or insolvent. Diversify and monitor reserves.
+- Front: What is proof of reserves? | Back: Evidence that an exchange holds claimed assets. It increases transparency but is not full audit.
+- Front: What is wallet recovery risk? | Back: Lost seed phrases mean lost funds. Encourage secure backups and recovery plans.
+- Front: What is account abstraction risk? | Back: More features can mean more attack surface. Audit carefully and limit default permissions.
+- Front: What is tokenomics risk? | Back: Poor incentives can destabilize a protocol. Study issuance, inflation, and demand.
+- Front: What is vesting? | Back: Tokens unlock over time. It reduces immediate sell pressure and aligns incentives.
+- Front: What is liquidity mining risk? | Back: Incentives can attract mercenary capital. Usage may drop when rewards end.
+- Front: What is censorship risk? | Back: Validators can choose not to include transactions. Decentralization and MEV-boost policies affect this.
+- Front: What is bridging finality risk? | Back: Bridges may accept transactions before finality. Wait for confirmed blocks to reduce loss.
+- Front: What is key loss risk? | Back: Lost keys mean lost access. Use multi-sig, social recovery, or hardware wallets.
+- Front: What is smart contract auditing? | Back: A security review by experts. It reduces risk but never guarantees safety.
+- Front: What is formal verification? | Back: Proving contract properties with math. It is strong but expensive and partial.
+- Front: What is bug bounty? | Back: Paying researchers to find bugs. It complements audits and internal testing.
+- Front: What is incident response in crypto? | Back: A plan for freezes, upgrades, and communication. Speed matters once funds are at risk.
+- Front: What is a pause or circuit breaker? | Back: A contract feature to stop operations in emergencies. It can prevent further loss.
+- Front: What is upgrade timelock best practice? | Back: Use time delays and multi-sig approval. It balances safety with agility.

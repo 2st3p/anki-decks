@@ -1,0 +1,60 @@
+# 20 Web Dev 101
+
+- Front: What is the web? | Back: A system of clients and servers communicating over HTTP. Browsers request resources and render responses.
+- Front: What is a browser? | Back: An application that fetches web content and renders HTML, CSS, and JS. It includes a network stack and rendering engine.
+- Front: What is a server? | Back: A program that responds to network requests. Web servers handle HTTP requests and return responses.
+- Front: What is client-server architecture? | Back: Clients request data and servers respond. This separation enables scaling and specialization.
+- Front: What is HTML? | Back: A markup language that defines the structure of a web page. It uses tags to describe content and semantics.
+- Front: What is CSS? | Back: A style language that controls layout, colors, and typography. It separates presentation from structure.
+- Front: What is JavaScript in web dev? | Back: The language that adds interactivity and dynamic behavior. It can manipulate the DOM and handle events.
+- Front: What is the DOM? | Back: The Document Object Model, a tree representation of HTML elements. JS uses the DOM to read and update the page.
+- Front: What is a DOM node? | Back: A single element, text, or comment in the DOM tree. Nodes can be created, removed, or modified.
+- Front: What is an HTML element? | Back: A tag with content and attributes, like `<a href>`. Elements define structure and meaning.
+- Front: What is semantic HTML? | Back: Using tags that reflect meaning, like `<header>` or `<article>`. It improves accessibility and SEO.
+- Front: What is a link? | Back: An anchor `<a>` that navigates to another URL. Links are the core of web navigation.
+- Front: What is a form? | Back: A way to collect user input and submit it to a server. Forms use methods like GET or POST.
+- Front: What is a URL? | Back: A locator for resources on the web. It includes scheme, host, path, and query.
+- Front: What is HTTP? | Back: The protocol for web communication. It is stateless and uses requests and responses.
+- Front: What is HTTPS? | Back: HTTP over TLS for secure communication. It protects data in transit.
+- Front: What is a status code? | Back: A numeric code indicating response outcome. 200 is success, 404 not found, 500 server error.
+- Front: What is a header? | Back: Metadata in HTTP requests and responses. Headers control caching, auth, and content type.
+- Front: What is Content-Type? | Back: A header that describes the body format, like text/html or application/json. It tells the browser how to parse content.
+- Front: What is JSON? | Back: A lightweight data format used by APIs. It is common for client-server communication.
+- Front: What is REST? | Back: An API style using resources and HTTP methods. It emphasizes stateless operations.
+- Front: What is GraphQL? | Back: A query language for APIs that lets clients request exactly what they need. It reduces over-fetching.
+- Front: What is the request-response cycle? | Back: A browser sends a request, the server responds, and the browser renders the result. Performance depends on each step.
+- Front: What is rendering? | Back: The browser converting HTML and CSS into pixels. It involves layout, paint, and compositing.
+- Front: What is the critical rendering path? | Back: The steps the browser takes to render a page. Optimizing it improves perceived speed.
+- Front: What is CSS selector? | Back: A pattern to target elements, like `.class` or `#id`. Selectors define which styles apply.
+- Front: What is the box model? | Back: Every element has content, padding, border, and margin. Understanding it is essential for layout.
+- Front: What is display: block vs inline? | Back: Block elements start on new lines; inline elements flow within text. Display affects layout behavior.
+- Front: What is flexbox? | Back: A layout model for one-dimensional alignment. It is great for rows and columns with flexible spacing.
+- Front: What is CSS grid? | Back: A two-dimensional layout system. It enables complex layouts with rows and columns.
+- Front: What is responsive design? | Back: Designing layouts that adapt to screen size. It uses media queries and flexible units.
+- Front: What is a media query? | Back: A CSS rule that applies styles based on device characteristics. Example: `@media (max-width: 600px)`.
+- Front: What is a class vs id in HTML? | Back: Classes can be reused across elements; ids are unique per page. They are used in CSS and JS selectors.
+- Front: What is a script tag? | Back: `<script>` loads or embeds JavaScript. Placement affects when scripts run.
+- Front: What is defer vs async? | Back: `defer` runs after HTML parsing; `async` runs as soon as loaded. Both avoid blocking rendering.
+- Front: What is an event? | Back: A user or system action like click or load. JS can listen to events and respond.
+- Front: What is event bubbling? | Back: Events propagate up the DOM tree. It enables event delegation.
+- Front: What is accessibility (a11y)? | Back: Making sites usable for all users, including those with disabilities. It includes semantic HTML and ARIA.
+- Front: What is ARIA? | Back: Attributes that improve accessibility for assistive technologies. Use when semantic HTML is not enough.
+- Front: What is SEO? | Back: Search engine optimization for discoverability. Good semantics and performance help SEO.
+- Front: What is a cookie? | Back: Small data stored in the browser and sent with requests. Cookies enable sessions and personalization.
+- Front: What is localStorage? | Back: Browser storage for persistent key-value data. It is synchronous and scoped to a domain.
+- Front: What is sessionStorage? | Back: Storage that lasts for a tab session. It clears when the tab closes.
+- Front: What is CORS? | Back: A browser security feature that controls cross-origin requests. Servers must allow cross-origin access.
+- Front: What is a favicon? | Back: The small icon shown in browser tabs. It is linked in HTML head.
+- Front: What is a viewport meta tag? | Back: A tag that controls layout on mobile devices. It is essential for responsive design.
+- Front: What is a CDN? | Back: A network of servers that cache content close to users. It improves speed and reduces server load.
+- Front: What is caching? | Back: Storing resources to reuse later. It reduces network requests and improves performance.
+- Front: What is a single-page app (SPA)? | Back: A web app that updates the page dynamically without full reloads. It relies heavily on JavaScript.
+- Front: What is a multi-page app (MPA)? | Back: A traditional site where each page load fetches new HTML. It is simpler and often more SEO-friendly.
+- Front: What is a web font? | Back: A font loaded from the web using @font-face. It affects performance and rendering.
+- Front: What is a content security policy (CSP)? | Back: A header that restricts which resources can load. It mitigates XSS attacks.
+- Front: What is a build step for web? | Back: Processing assets like CSS and JS for production. It can minify, bundle, and optimize.
+- Front: What is minification? | Back: Removing whitespace and renaming variables to reduce file size. It improves load time.
+- Front: What is bundling? | Back: Combining multiple files into fewer assets. It reduces HTTP requests and speeds loading.
+- Front: What is lazy loading? | Back: Loading assets only when needed. It improves initial page load performance.
+- Front: What is progressive enhancement? | Back: Building a baseline experience that works without JS, then enhancing. It improves resilience and accessibility.
+- Front: What is graceful degradation? | Back: Designing for full features but ensuring the site still works when features fail. It supports diverse devices.

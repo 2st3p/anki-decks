@@ -1,0 +1,54 @@
+# 23 Backend Web 201
+
+- Front: What is a read-heavy workload? | Back: Many more reads than writes. It benefits from caching and read replicas.
+- Front: What is a write-heavy workload? | Back: Many writes relative to reads. It needs careful indexing and write optimization.
+- Front: What is cache aside pattern? | Back: The app reads from cache and falls back to DB on miss. It is simple and widely used.
+- Front: What is write-through caching? | Back: Writes go to cache and DB together. It keeps cache consistent but adds latency.
+- Front: What is write-behind caching? | Back: Writes are buffered in cache and flushed later. It improves speed but risks data loss.
+- Front: What is cache invalidation strategy? | Back: Rules to remove stale data, like TTL or explicit invalidation. Bad invalidation causes stale results.
+- Front: What is cache stampede? | Back: Many requests miss cache simultaneously and overload the DB. Use locking or request coalescing.
+- Front: What is request coalescing? | Back: Combine identical concurrent requests into one. It reduces backend load on cache misses.
+- Front: What is a distributed cache? | Back: A cache shared across multiple servers. It improves consistency but adds network overhead.
+- Front: What is a cache key design? | Back: Choosing keys that uniquely represent a response. Poor keys cause collisions or incorrect hits.
+- Front: What is pagination strategy? | Back: Offset-based is simple; cursor-based scales better and avoids duplicates under writes. Cursor is preferred at scale.
+- Front: What is cursor pagination? | Back: Using a stable cursor (like id or timestamp) to fetch next items. It avoids large offsets and improves performance.
+- Front: What is search integration? | Back: Using a search index for full-text or relevance queries. It offloads complex queries from the DB.
+- Front: What is a search index? | Back: A structure optimized for text search and ranking. It is updated separately from the primary DB.
+- Front: What is eventual consistency in search? | Back: Search results may lag behind DB writes. Sync delays must be handled in UI and UX.
+- Front: What is background processing? | Back: Work handled outside request-response flow. It improves latency and reliability for heavy tasks.
+- Front: What is a job queue? | Back: A buffer of tasks for workers. It allows retries and scaling of background work.
+- Front: What is a worker? | Back: A process that consumes jobs from a queue. Workers handle tasks asynchronously.
+- Front: What is retry strategy for jobs? | Back: Controlled retries with backoff. It avoids repeated failures and overload.
+- Front: What is a dead letter queue? | Back: A queue for failed jobs that exceed retry limits. It supports manual inspection.
+- Front: What is idempotency for jobs? | Back: A job can be run multiple times safely. It prevents duplicate side effects.
+- Front: What is outbox pattern? | Back: Write events to a DB table and publish later. It keeps DB changes and events consistent.
+- Front: What is transactional messaging? | Back: Guaranteeing that DB updates and message publishing stay in sync. It prevents lost events.
+- Front: What is a distributed lock? | Back: A lock shared across instances. It prevents duplicate work but must handle failure.
+- Front: What is rate limiting by endpoint? | Back: Different limits per API route. It protects expensive endpoints.
+- Front: What is an API gateway? | Back: A front door for APIs handling auth, routing, and throttling. It centralizes cross-cutting concerns.
+- Front: What is circuit breaker usage? | Back: Preventing calls to failing dependencies. It improves system stability during outages.
+- Front: What is bulkhead isolation? | Back: Separating resources per dependency. It prevents one service from exhausting all resources.
+- Front: What is timeout tuning? | Back: Setting timeouts based on expected latency. Too short causes errors, too long causes resource waste.
+- Front: What is database indexing strategy? | Back: Index fields used in filters and joins. Over-indexing slows writes and uses memory.
+- Front: What is query optimization? | Back: Improving SQL with better indexes and plan choices. Use EXPLAIN to verify.
+- Front: What is N+1 query problem? | Back: Many small queries instead of one join. It hurts performance and is common in ORMs.
+- Front: What is batching? | Back: Grouping multiple operations into one request. It improves efficiency and reduces overhead.
+- Front: What is bulk API? | Back: Endpoints that accept multiple items per request. They reduce round trips and server load.
+- Front: What is connection pooling? | Back: Reusing DB connections. It reduces connection overhead and improves performance.
+- Front: What is connection leak? | Back: Failing to return a connection to the pool. It can exhaust resources and cause outages.
+- Front: What is graceful shutdown? | Back: Stopping new requests and finishing in-flight work. It prevents dropped requests during deploys.
+- Front: What is zero-downtime deploy? | Back: Rolling updates without service interruption. It requires careful health checks and load balancing.
+- Front: What is versioned API rollout? | Back: Introducing new endpoints or versions without breaking clients. It supports gradual migration.
+- Front: What is schema evolution? | Back: Changing data models while maintaining backward compatibility. It avoids breaking older clients.
+- Front: What is data validation pipeline? | Back: Validating input at the edge and inside services. It reduces bad data and failure chains.
+- Front: What is a service contract? | Back: Clear expectations for inputs, outputs, and errors. It prevents integration surprises.
+- Front: What is SLA-driven design? | Back: Designing based on latency and availability targets. It influences caching and redundancy choices.
+- Front: What is observability instrumentation? | Back: Adding logs, metrics, and traces around critical paths. It improves debugging and performance tuning.
+- Front: What is request hedging? | Back: Sending duplicate requests to reduce tail latency. It increases load and must be limited.
+- Front: What is read-your-writes consistency? | Back: The user sees their own updates immediately. It often requires sticky sessions or primary reads.
+- Front: What is sticky session? | Back: Routing a user to the same backend instance. It helps with in-memory session state but reduces flexibility.
+- Front: What is stateful vs stateless backend? | Back: Stateless services are easier to scale; stateful services require sticky sessions or shared storage.
+- Front: What is API caching? | Back: Caching full responses or common queries. It improves latency for repeated requests.
+- Front: What is schema validation? | Back: Checking requests and responses against a schema. It improves reliability and documentation.
+- Front: What is a webhook retry policy? | Back: Retrying outbound webhooks with backoff and idempotency. It handles transient failures.
+- Front: What is a data pipeline? | Back: A system that moves and transforms data between services. It needs monitoring and backpressure controls.

@@ -1,0 +1,54 @@
+# 24 Web Security
+
+- Front: What is XSS? | Back: Cross-site scripting injects scripts into web pages. It can steal cookies or manipulate users.
+- Front: What is stored vs reflected XSS? | Back: Stored XSS persists in the database; reflected XSS comes from the request. Both execute in the victim's browser.
+- Front: What is DOM-based XSS? | Back: XSS caused by client-side JS inserting untrusted data into the DOM. It bypasses server-side filters.
+- Front: What is CSRF? | Back: Cross-site request forgery tricks a logged-in user into performing actions. It exploits cookies automatically sent by the browser.
+- Front: How to prevent CSRF? | Back: Use SameSite cookies, CSRF tokens, and check origin headers. Sensitive actions should require POST and tokens.
+- Front: What is SQL injection? | Back: Injecting SQL via user input to change queries. Use parameterized queries and ORM safely.
+- Front: What is command injection? | Back: Injecting shell commands into server-side execution. Avoid shell invocation or sanitize inputs.
+- Front: What is SSRF? | Back: Server-side request forgery makes the server call internal URLs. Restrict outbound requests and validate hosts.
+- Front: What is path traversal? | Back: Using `../` to access files outside an allowed directory. Normalize paths and enforce root directories.
+- Front: What is open redirect? | Back: Redirecting users to attacker-controlled sites. Validate redirect destinations to prevent phishing.
+- Front: What is clickjacking? | Back: Tricking users into clicking hidden UI. Use X-Frame-Options or CSP frame-ancestors.
+- Front: What is CORS? | Back: A browser rule for cross-origin requests. Misconfigured CORS can expose data to attackers.
+- Front: What is same-origin policy? | Back: Browsers restrict access between different origins. It is a core security boundary for web apps.
+- Front: What is Content Security Policy (CSP)? | Back: A header that restricts which scripts and resources can load. It mitigates XSS and data exfiltration.
+- Front: What is X-Frame-Options? | Back: A header that controls if a site can be framed. It prevents clickjacking.
+- Front: What is HSTS? | Back: HTTP Strict Transport Security forces HTTPS. It prevents downgrade attacks.
+- Front: What is X-Content-Type-Options? | Back: A header to prevent MIME sniffing. It reduces content-type based attacks.
+- Front: What is Referrer-Policy? | Back: A header controlling how much referrer info is sent. It reduces leakage of sensitive URLs.
+- Front: What is a secure cookie? | Back: Cookies with Secure and HttpOnly flags. Secure requires HTTPS; HttpOnly blocks JS access.
+- Front: What is SameSite cookie? | Back: A flag that controls cross-site cookie sending. It reduces CSRF risk.
+- Front: What is session fixation? | Back: Forcing a user to use a known session id. Regenerate session ids after login.
+- Front: What is session hijacking? | Back: Stealing a session token to impersonate a user. Protect with HTTPS and secure cookies.
+- Front: What is brute-force protection? | Back: Rate limiting and account lockouts after failed logins. It reduces password guessing attacks.
+- Front: What is password stuffing? | Back: Using leaked credentials across sites. MFA and detection help mitigate.
+- Front: What is MFA? | Back: Multi-factor authentication using two or more factors. It greatly reduces account takeover.
+- Front: What is OAuth misuse? | Back: Incorrect token handling or redirect validation. Always validate redirect URIs and scopes.
+- Front: What is JWT risk? | Back: Long-lived tokens increase impact of leaks. Use short expirations and rotate keys.
+- Front: What is insecure direct object reference (IDOR)? | Back: Accessing resources by guessing IDs. Enforce authorization checks on every request.
+- Front: What is broken access control? | Back: Users can access data or actions they should not. It is a top OWASP risk.
+- Front: What is sensitive data exposure? | Back: Leaking personal or secret data due to poor encryption or logging. Use encryption and data minimization.
+- Front: What is security misconfiguration? | Back: Default settings or open services that expose systems. Harden configs and use automated checks.
+- Front: What is dependency vulnerability? | Back: Third-party libraries with known CVEs. Regular scanning and updates reduce risk.
+- Front: What is deserialization vulnerability? | Back: Untrusted data triggers code execution. Use safe formats and avoid eval-like behaviors.
+- Front: What is SSRF mitigation? | Back: Block internal IP ranges, use allowlists, and enforce DNS pinning. Validate outbound requests.
+- Front: What is input validation vs output encoding? | Back: Validate inputs for correctness; encode outputs to prevent injection. Both are needed for defense in depth.
+- Front: What is log injection? | Back: User input manipulates logs. Sanitize or structure logs to prevent confusion.
+- Front: What is secure file upload handling? | Back: Validate file types, size, and scan for malware. Store outside web root if possible.
+- Front: What is rate limiting for APIs? | Back: Limiting requests per user or IP. It protects from abuse and DoS.
+- Front: What is a WAF? | Back: A web application firewall that filters malicious requests. It provides an extra layer of protection.
+- Front: What is security monitoring? | Back: Detecting suspicious activity via logs and alerts. It enables fast response.
+- Front: What is a CSP nonce? | Back: A random token that allows specific inline scripts. It enables strict CSP without breaking functionality.
+- Front: What is clickjacking defense? | Back: Use frame-ancestors in CSP or X-Frame-Options. Ensure critical actions require user intent.
+- Front: What is a secure logout? | Back: Invalidate server-side sessions and tokens. Client-side only logout is insufficient.
+- Front: What is a vulnerability disclosure process? | Back: A way for researchers to report issues safely. It reduces public exposure and improves trust.
+- Front: What is a security audit? | Back: A systematic review of code and configs. It finds weaknesses before attackers do.
+- Front: What is a CSP report-only mode? | Back: A CSP setting that reports violations without blocking. It helps tune policies safely.
+- Front: What is password reset security? | Back: Use one-time tokens with short expiry. Avoid revealing whether an email exists.
+- Front: What is DNS rebinding? | Back: An attack that bypasses same-origin policy. Mitigate with host validation and DNS pinning.
+- Front: What is secure API design? | Back: Use auth, least privilege, and input validation. Document and test security requirements.
+- Front: What is TLS certificate validation? | Back: Verifying the certificate chain and hostname. Skipping validation enables MITM attacks.
+- Front: What is a vulnerability scanner? | Back: Tools that identify known issues in dependencies or configs. They complement manual reviews.
+- Front: What is secret management? | Back: Storing and rotating secrets securely. Avoid hardcoding keys in code or repos.

@@ -1,0 +1,52 @@
+# 33 Web Scraping 301
+
+- Front: What is a distributed crawler? | Back: A crawler running across many machines with shared queues and coordination. It enables large-scale crawling.
+- Front: What is crawl scheduling? | Back: Deciding when to revisit pages. It balances freshness with resource limits.
+- Front: What is a crawl frontier? | Back: The queue of URLs to visit. It requires prioritization and deduping.
+- Front: What is URL deduplication at scale? | Back: Preventing the same URL from being fetched multiple times. It requires hashing and canonicalization.
+- Front: What is canonical URL normalization? | Back: Standardizing URLs by removing fragments and sorting parameters. It reduces duplicates.
+- Front: What is politeness per domain? | Back: Enforcing request limits per host. It prevents overload and blocks.
+- Front: What is adaptive crawl rate? | Back: Adjusting crawl speed based on server response. It reduces errors and bans.
+- Front: What is multi-tenant crawling? | Back: Sharing crawler infrastructure across clients or projects. It requires fairness and isolation.
+- Front: What is a crawl budget? | Back: The maximum requests allowed for a site or timeframe. It controls scale and cost.
+- Front: What is URL scoring? | Back: Ranking URLs by expected value. It optimizes crawler focus on important pages.
+- Front: What is link extraction? | Back: Parsing pages to discover new URLs. It expands crawl coverage.
+- Front: What is a sitemap strategy? | Back: Using sitemaps as a high-quality source of URLs. It improves crawl efficiency.
+- Front: What is content prioritization? | Back: Focusing on pages with high value or freshness. It reduces wasted work.
+- Front: What is a crawl loop? | Back: Repeatedly crawling similar pages due to link traps. It wastes resources and must be avoided.
+- Front: What is a trap detection? | Back: Identifying infinite URL patterns. Use heuristics like URL depth limits.
+- Front: What is a distributed queue? | Back: A queue shared by many workers. It must support high throughput and reliability.
+- Front: What is a partitioned queue? | Back: Splitting queues by domain or priority. It improves fairness and scaling.
+- Front: What is a lease-based task assignment? | Back: Workers take tasks with time-bound leases. It prevents lost tasks on worker failure.
+- Front: What is a fetcher? | Back: The component that downloads pages. It handles retries, timeouts, and headers.
+- Front: What is a parser stage? | Back: The component that extracts data from HTML. It should be isolated for reliability.
+- Front: What is a pipeline stage failure? | Back: Errors in parsing or storage can block progress. Use retries and dead-letter handling.
+- Front: What is a dead-letter queue in crawling? | Back: A place for failed URLs. It allows later analysis and reprocessing.
+- Front: What is crawl freshness metric? | Back: How recently pages were last fetched. It drives scheduling and product quality.
+- Front: What is incremental indexing? | Back: Updating indexes as new pages are crawled. It keeps search results current.
+- Front: What is content hashing at scale? | Back: Hashing page content to detect changes. It reduces unnecessary processing.
+- Front: What is storage pipeline? | Back: The flow from fetch to parse to store. It must handle high volume and schema changes.
+- Front: What is raw storage vs processed storage? | Back: Raw keeps original HTML; processed stores extracted fields. Keeping both enables reprocessing.
+- Front: What is data lineage in scraping? | Back: Tracking source URLs, timestamps, and extraction versions. It supports auditing and debugging.
+- Front: What is schema evolution in scraping? | Back: Changing fields as site structures change. Versioned schemas prevent breaking downstream systems.
+- Front: What is backpressure in pipelines? | Back: Slowing upstream stages when downstream is overloaded. It prevents queue explosions.
+- Front: What is retry classification? | Back: Retrying only transient errors. Permanent errors should be skipped to save resources.
+- Front: What is multi-region crawling? | Back: Crawling from different regions to reduce latency and access region-specific content.
+- Front: What is content dedupe across domains? | Back: Identifying the same content under different URLs. It reduces duplicates in storage and search.
+- Front: What is crawler observability? | Back: Metrics for fetch rate, errors, and queue depth. It is essential for large-scale reliability.
+- Front: What is per-domain budgeting? | Back: Allocating crawl resources by domain. It prevents popular domains from starving others.
+- Front: What is throttling by response code? | Back: Slowing down when 429 or 503 responses appear. It improves success rates.
+- Front: What is a fetch timeout? | Back: Max time to wait for a response. It prevents slow servers from blocking workers.
+- Front: What is a robots cache? | Back: Caching robots.txt per domain. It reduces repeated fetches and respects policies.
+- Front: What is link graph storage? | Back: Storing relationships between pages. It supports ranking and site analysis.
+- Front: What is duplicate content filtering? | Back: Removing identical or near-identical pages. It improves index quality.
+- Front: What is crawl prioritization by recency? | Back: Favoring recently updated pages. It improves freshness for dynamic content.
+- Front: What is content extraction versioning? | Back: Tracking which extraction rules were used. It helps compare outputs over time.
+- Front: What is load testing for crawlers? | Back: Simulating high crawl volume to identify bottlenecks. It prevents outages at scale.
+- Front: What is capacity planning for crawling? | Back: Estimating compute and storage needs. It avoids running out of resources mid-crawl.
+- Front: What is a crawl audit? | Back: Reviewing what was fetched, missed, or blocked. It guides improvements and compliance.
+- Front: What is change frequency estimation? | Back: Predicting how often pages update. It helps schedule recrawls efficiently.
+- Front: What is host-level concurrency control? | Back: Limiting parallel requests per host. It enforces politeness and reduces bans.
+- Front: What is URL canonicalization at scale? | Back: Consistent normalization across workers. It prevents duplicate scheduling and storage.
+- Front: What is near-duplicate detection? | Back: Using hashes like SimHash to detect similar pages. It reduces storage and index noise.
+- Front: What is recrawl prioritization by value? | Back: Revisiting high-impact pages more often. It maximizes freshness for important content.

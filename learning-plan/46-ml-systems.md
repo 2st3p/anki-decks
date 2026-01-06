@@ -1,0 +1,54 @@
+# 46 ML Systems
+
+- Front: What is an ML system? | Back: The end-to-end pipeline that trains, deploys, and monitors models. It includes data, infrastructure, and operations.
+- Front: What is data ingestion? | Back: Collecting and storing raw data for training. Data quality drives model quality.
+- Front: What is data labeling? | Back: Assigning target labels for supervised learning. Label quality and consistency are critical.
+- Front: What is a training pipeline? | Back: Automated steps to prepare data, train models, and produce artifacts. Pipelines ensure repeatability.
+- Front: What is a feature store? | Back: A system to manage and serve features for training and inference. It prevents training-serving skew.
+- Front: What is training-serving skew? | Back: Differences between training data and inference data. It can degrade model performance.
+- Front: What is model registry? | Back: A system to track model versions and metadata. It supports governance and deployment.
+- Front: What is model deployment? | Back: Putting a trained model into production. It includes packaging, serving, and monitoring.
+- Front: What is online inference? | Back: Real-time predictions for user requests. It requires low latency and high availability.
+- Front: What is offline inference? | Back: Batch predictions run periodically. It supports large-scale scoring and analytics.
+- Front: What is batch vs streaming pipeline? | Back: Batch processes data in chunks; streaming processes events in real time. Choose based on latency needs.
+- Front: What is feature engineering pipeline? | Back: Transforming raw data into model features. It should be consistent across training and serving.
+- Front: What is model monitoring? | Back: Tracking model performance, drift, and data quality in production. It detects issues early.
+- Front: What is data drift? | Back: Changes in input data distributions over time. Drift can reduce model accuracy.
+- Front: What is concept drift? | Back: Changes in the relationship between inputs and outputs. It requires retraining or model updates.
+- Front: What is model performance monitoring? | Back: Measuring accuracy or error over time. It often needs labeled feedback loops.
+- Front: What is shadow deployment? | Back: Running a new model on live traffic without affecting users. It validates performance safely.
+- Front: What is A/B testing for models? | Back: Comparing model variants on real users. It measures impact beyond offline metrics.
+- Front: What is canary deployment for ML? | Back: Rolling out to a small fraction of traffic first. It reduces risk of regressions.
+- Front: What is model rollback? | Back: Reverting to a previous model after issues. It requires versioned artifacts and fast deploys.
+- Front: What is feature freshness? | Back: How up-to-date features are at inference time. Stale features can hurt predictions.
+- Front: What is latency budget for ML? | Back: The maximum time allowed for inference. It affects model size and feature complexity.
+- Front: What is model compression? | Back: Reducing model size using pruning or quantization. It improves speed and cost.
+- Front: What is quantization? | Back: Using lower-precision weights to speed inference. It can reduce accuracy if not tuned.
+- Front: What is model distillation? | Back: Training a smaller model to mimic a larger one. It preserves performance with lower cost.
+- Front: What is feature pipeline consistency? | Back: Ensuring identical logic in training and inference. It prevents mismatch bugs.
+- Front: What is data validation in ML pipelines? | Back: Checking schema, ranges, and missing values. It prevents training on bad data.
+- Front: What is metadata tracking? | Back: Recording data versions, code, and parameters. It enables reproducibility.
+- Front: What is reproducible training? | Back: Training that can be repeated with same results. It requires fixed seeds and versioned data.
+- Front: What is model explainability? | Back: Tools that describe why a model made a prediction. It is important for trust and compliance.
+- Front: What is feature importance? | Back: A measure of how much a feature influences predictions. It helps interpret and debug models.
+- Front: What is online feature computation? | Back: Computing features at request time. It supports real-time personalization.
+- Front: What is offline feature computation? | Back: Precomputing features in batch. It reduces latency but can be stale.
+- Front: What is a model serving layer? | Back: Infrastructure that hosts models and handles requests. It must scale reliably.
+- Front: What is a model gateway? | Back: A service that routes requests to models. It enables versioning and traffic splitting.
+- Front: What is drift detection alert? | Back: An alert when data or performance changes significantly. It triggers investigation or retraining.
+- Front: What is retraining cadence? | Back: How often models are retrained. It balances freshness with stability.
+- Front: What is feedback loop? | Back: Using user interactions to improve labels or models. It enables continuous improvement.
+- Front: What is label leakage? | Back: Using features that include target info at training time. It inflates metrics and fails in production.
+- Front: What is a data pipeline failure mode? | Back: Missing data, schema changes, or delayed jobs. Monitoring and alerts are essential.
+- Front: What is feature store online/offline parity? | Back: Ensuring features match between training and serving. It reduces skew and bugs.
+- Front: What is privacy in ML systems? | Back: Protecting sensitive data in training and inference. It includes access controls and anonymization.
+- Front: What is model governance? | Back: Policies and processes for model approval and auditing. It is important for regulated domains.
+- Front: What is cost monitoring for ML? | Back: Tracking compute and storage costs of training and serving. It prevents budget surprises.
+- Front: What is model latency monitoring? | Back: Measuring inference response times. It ensures SLAs are met.
+- Front: What is feature drift vs data drift? | Back: Feature drift is change in feature distributions; data drift is change in raw inputs. Both can harm performance.
+- Front: What is a training data snapshot? | Back: A versioned copy of training data. It enables reproducible experiments.
+- Front: What is model evaluation pipeline? | Back: Automated evaluation against benchmarks. It prevents regressions across releases.
+- Front: What is data lineage? | Back: Tracking where data came from and how it was transformed. It supports debugging and compliance.
+- Front: What is SLA for ML models? | Back: Targets for latency and accuracy. It guides system design and monitoring.
+- Front: What is feature store access control? | Back: Permissions for who can read or write features. It protects sensitive data.
+- Front: What is inference logging? | Back: Recording inputs and outputs for monitoring. It helps detect drift and errors.

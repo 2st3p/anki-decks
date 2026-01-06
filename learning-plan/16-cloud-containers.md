@@ -1,0 +1,54 @@
+# 16 Cloud and Containers
+
+- Front: What is cloud computing? | Back: On-demand access to compute, storage, and services. It shifts costs from capital to operational spending.
+- Front: What is IaaS? | Back: Infrastructure as a Service provides virtual machines and networking. You manage the OS and software.
+- Front: What is PaaS? | Back: Platform as a Service provides a managed runtime. You deploy code without managing servers.
+- Front: What is SaaS? | Back: Software as a Service delivers complete applications over the web. Users consume without managing infrastructure.
+- Front: What is a VM? | Back: A virtual machine runs a full OS on shared hardware. It provides strong isolation but has more overhead.
+- Front: What is a hypervisor? | Back: Software that runs and manages VMs. It allocates hardware resources to each VM.
+- Front: What is virtualization? | Back: Abstracting hardware so multiple systems share it. It enables isolation and resource flexibility.
+- Front: What is a container? | Back: A lightweight runtime that isolates processes using OS features. Containers share the host kernel for efficiency.
+- Front: VM vs container? | Back: VMs include a full OS; containers share the OS kernel. Containers are lighter and start faster.
+- Front: What is Docker? | Back: A popular container tool for building, shipping, and running containers. It uses Dockerfiles to define images.
+- Front: What is a container image? | Back: A snapshot of a filesystem and metadata used to run a container. Images are immutable and versioned.
+- Front: What is a container registry? | Back: A service for storing and distributing container images. Examples include Docker Hub and ECR.
+- Front: What is Kubernetes? | Back: A container orchestration system. It automates deployment, scaling, and management of containers.
+- Front: What is a pod? | Back: The smallest deployable unit in Kubernetes, often one or more containers. Containers in a pod share networking.
+- Front: What is a deployment? | Back: A Kubernetes object that manages replicas and updates. It ensures desired state is met.
+- Front: What is a service in Kubernetes? | Back: A stable network endpoint that routes to pods. It decouples clients from pod IPs.
+- Front: What is autoscaling? | Back: Automatically adjusting capacity based on load. It improves efficiency and reliability.
+- Front: What is load balancing in cloud? | Back: Distributing traffic across instances. It improves availability and performance.
+- Front: What is serverless? | Back: Running code without managing servers, billed per execution. It is great for bursty workloads.
+- Front: What is a function as a service? | Back: A serverless model for running small functions. Examples include AWS Lambda and Cloud Functions.
+- Front: What is cold start? | Back: The delay when a serverless function spins up from idle. It affects latency-sensitive workloads.
+- Front: What is object storage? | Back: Storage for large blobs accessed by key, like S3. It is durable and scalable.
+- Front: What is block storage? | Back: Storage presented as a raw disk for VMs. It is used for databases and filesystems.
+- Front: What is file storage? | Back: A shared filesystem accessed over the network. It is used for shared data among servers.
+- Front: What is region vs zone? | Back: Regions are geographic areas; zones are isolated data centers within a region. Multi-zone improves resilience.
+- Front: What is high availability? | Back: Designing systems to tolerate failures. It often uses replication across zones.
+- Front: What is disaster recovery? | Back: Plans and systems to recover from major outages. It involves backups and failover.
+- Front: What is infrastructure as code? | Back: Managing infrastructure with code and version control. Tools include Terraform and CloudFormation.
+- Front: What is configuration drift? | Back: When actual infrastructure deviates from desired configuration. IaC helps prevent drift.
+- Front: What is a VPC? | Back: A virtual private cloud that isolates networks in the cloud. It controls routing and access.
+- Front: What is a security group? | Back: A virtual firewall that controls inbound and outbound traffic. It is a primary network control.
+- Front: What is IAM? | Back: Identity and Access Management for permissions. It controls who can access cloud resources.
+- Front: What is least privilege? | Back: Granting only the permissions required. It reduces risk from compromised accounts.
+- Front: What is a managed database? | Back: A database service where the provider handles maintenance. It reduces ops burden but limits control.
+- Front: What is a managed queue? | Back: A hosted messaging service like SQS. It simplifies reliability and scaling.
+- Front: What is a CDN in cloud? | Back: A global cache for content delivery. It reduces latency and origin load.
+- Front: What is logging and monitoring in cloud? | Back: Managed observability tools for metrics and logs. They are essential for troubleshooting and SLAs.
+- Front: What is cost optimization? | Back: Reducing spend via right-sizing, autoscaling, and reserved instances. Cost can be a key design constraint.
+- Front: What is egress cost? | Back: Charges for data leaving the cloud. It can be significant for large data transfers.
+- Front: What is multi-tenancy? | Back: Multiple customers share infrastructure. Isolation and security controls are critical.
+- Front: What is blue-green deployment? | Back: Running two environments and switching traffic. It reduces risk during releases.
+- Front: What is canary deployment? | Back: Rolling out to a small subset of users first. It detects issues before full rollout.
+- Front: What is rolling update? | Back: Gradually replacing instances with new versions. It avoids downtime.
+- Front: What is a service mesh? | Back: A layer that manages service-to-service communication. It provides observability, security, and retries.
+- Front: What is a sidecar? | Back: A helper container that runs alongside the main app container. It handles concerns like logging or proxying.
+- Front: What is a persistent volume? | Back: Storage that outlives a container or pod. It is required for stateful services.
+- Front: What is stateful vs stateless? | Back: Stateless services can be restarted without data loss; stateful services require persistent storage. Stateless is easier to scale.
+- Front: What is a container runtime? | Back: The software that runs containers, like containerd or runc. It manages isolation and execution.
+- Front: What is image layering? | Back: Images are built from layers to reuse common base layers. It speeds builds and saves storage.
+- Front: What is a health check? | Back: A probe that determines if a service is healthy. Orchestrators use it to restart or route traffic.
+- Front: What is a secrets manager? | Back: A secure service for storing and rotating secrets. It reduces hard-coded credentials.
+- Front: What is a build pipeline? | Back: Automated steps to build, test, and deploy code. Pipelines reduce manual error.

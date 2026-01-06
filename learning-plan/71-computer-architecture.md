@@ -1,0 +1,63 @@
+# 71 Computer Architecture
+
+- Front: What is computer architecture? | Back: The design of computer systems at the hardware level. It covers CPU, memory, and interconnects.
+- Front: What is an instruction set architecture (ISA)? | Back: The contract between hardware and software. It defines instructions, registers, and memory model.
+- Front: What is a CPU core? | Back: The unit that executes instructions. Modern CPUs have multiple cores for parallelism.
+- Front: What is a clock cycle? | Back: A timing pulse that coordinates CPU operations. Faster clocks can increase performance but also heat.
+- Front: What is a pipeline? | Back: A series of stages that process instructions concurrently. It improves throughput.
+- Front: What are pipeline hazards? | Back: Situations that stall the pipeline, like data dependencies. CPUs use forwarding and stalls to handle them.
+- Front: What is instruction-level parallelism (ILP)? | Back: Executing multiple instructions simultaneously. It improves performance without adding cores.
+- Front: What is superscalar execution? | Back: A CPU can issue multiple instructions per cycle. It increases throughput.
+- Front: What is out-of-order execution? | Back: Executing instructions when operands are ready, not strictly in order. It keeps pipelines busy.
+- Front: What is branch prediction? | Back: Guessing the outcome of branches to keep the pipeline full. Wrong guesses cause flushes.
+- Front: What is a branch misprediction penalty? | Back: The wasted cycles after a bad prediction. Deep pipelines increase the penalty.
+- Front: What is speculative execution? | Back: Executing guessed paths before confirmation. It boosts performance but has security risks.
+- Front: What is a cache? | Back: Fast memory close to the CPU that stores recently used data. It reduces average memory latency.
+- Front: What is cache hierarchy? | Back: Multiple cache levels (L1, L2, L3). L1 is fastest and smallest; L3 is larger and slower.
+- Front: What is cache locality? | Back: Accessing data near other data in time or space. Good locality improves cache hit rates.
+- Front: What is a cache hit? | Back: Data found in cache. Hits are fast and keep CPUs busy.
+- Front: What is a cache miss? | Back: Data not in cache, requiring slower memory access. Misses can dominate runtime.
+- Front: What is a cache line? | Back: The unit of data moved between memory and cache. Typical size is 64 bytes.
+- Front: What is cache coherence? | Back: Keeping multiple caches consistent across cores. Protocols like MESI manage updates.
+- Front: What is false sharing? | Back: Multiple cores modify different data on the same cache line. It causes unnecessary invalidations.
+- Front: What is memory hierarchy? | Back: The layered structure of storage from registers to disk. Each level trades speed for size.
+- Front: What is RAM? | Back: Main memory used for active data. It is faster than disk but slower than cache.
+- Front: What is virtual memory? | Back: The abstraction of a large address space. It uses paging to map virtual to physical memory.
+- Front: What is a page? | Back: A fixed-size block of memory, often 4 KB. Pages are the unit of virtual memory mapping.
+- Front: What is a page fault? | Back: When a page is not in RAM and must be loaded. It can cause significant delays.
+- Front: What is a TLB? | Back: Translation Lookaside Buffer caches page table lookups. It speeds up address translation.
+- Front: What is a register? | Back: Small, fast storage inside the CPU. Registers hold operands and results.
+- Front: What is SIMD? | Back: Single Instruction, Multiple Data executes one operation on many data points. It speeds up vectorizable work.
+- Front: What is a GPU? | Back: A processor optimized for parallel workloads. It excels at graphics and matrix operations.
+- Front: What is a bus? | Back: The communication pathway between CPU, memory, and devices. It affects bandwidth and latency.
+- Front: What is memory bandwidth? | Back: The amount of data transferred per second. Some workloads are bandwidth-bound.
+- Front: What is memory latency? | Back: The time to access memory. It affects single-thread performance.
+- Front: What is NUMA? | Back: Non-Uniform Memory Access where memory access time depends on the CPU socket. It affects scaling.
+- Front: What is a memory controller? | Back: The component that manages memory access. Integrated controllers reduce latency.
+- Front: What is a load instruction? | Back: An instruction that reads memory into a register. Loads can be bottlenecked by cache misses.
+- Front: What is a store instruction? | Back: An instruction that writes data from a register to memory. Stores can be buffered.
+- Front: What is instruction cache vs data cache? | Back: Separate caches for instructions and data. It reduces contention and improves throughput.
+- Front: What is a pipeline stall? | Back: When the pipeline waits for data or resources. Stalls reduce performance.
+- Front: What is an interrupt? | Back: A signal that pauses the CPU to handle an event. Interrupts allow responsive I/O.
+- Front: What is a context switch? | Back: Saving and restoring CPU state between processes. It adds overhead.
+- Front: What is privilege level? | Back: CPU modes like user and kernel. Privilege levels protect system resources.
+- Front: What is a syscall? | Back: A controlled entry into the kernel. It switches from user mode to kernel mode.
+- Front: What is instruction decoding? | Back: Translating binary instructions into internal operations. It is a core CPU pipeline stage.
+- Front: What is microarchitecture? | Back: The internal implementation of an ISA. Different microarchitectures can share the same ISA.
+- Front: What is a micro-op? | Back: A simpler internal instruction used by the CPU. Complex instructions often break into micro-ops.
+- Front: What is a reorder buffer? | Back: Tracks instructions in out-of-order execution. It ensures results commit in order.
+- Front: What is a branch target buffer? | Back: A cache of branch destinations. It helps predict where branches go.
+- Front: What is cache prefetching? | Back: Predictively loading data into cache. It can improve performance if accurate.
+- Front: What is memory-mapped I/O? | Back: Device registers mapped into memory space. It lets software control hardware via loads/stores.
+- Front: What is DMA? | Back: Direct Memory Access allows devices to read/write memory without CPU involvement. It speeds up I/O.
+- Front: What is an instruction pipeline depth? | Back: The number of stages in the pipeline. Deeper pipelines can increase clock speed but hurt mispredict cost.
+- Front: What is power vs performance tradeoff? | Back: Higher performance often increases power and heat. Mobile chips optimize for efficiency.
+- Front: What is thermal throttling? | Back: Reducing CPU speed to prevent overheating. It impacts sustained performance.
+- Front: What is a cache eviction policy? | Back: Rules for removing data from cache, like LRU. It affects hit rates.
+- Front: What is a write-back cache? | Back: Writes are buffered in cache and flushed later. It improves speed but complicates coherence.
+- Front: What is a write-through cache? | Back: Writes go to cache and memory immediately. It is simpler but slower.
+- Front: What is a memory fence? | Back: An instruction that orders memory operations. It is important for concurrency correctness.
+- Front: What is a weak memory model? | Back: A model where memory operations can be reordered. It requires fences for correctness.
+- Front: What is an atomic instruction? | Back: An operation that completes without interruption. It enables safe concurrency primitives.
+- Front: What is lock elision? | Back: Skipping locks when no contention is detected. It can improve performance.
+- Front: What is a performance counter? | Back: Hardware counters for events like cache misses. They help with profiling and tuning.

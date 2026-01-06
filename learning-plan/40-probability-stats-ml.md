@@ -1,0 +1,57 @@
+# 40 Probability and Stats for ML
+
+- Front: What is probability? | Back: A measure of uncertainty between 0 and 1. It models likelihood of events.
+- Front: What is a random variable? | Back: A variable representing outcomes of a random process. It can be discrete or continuous.
+- Front: What is a probability distribution? | Back: A function that assigns probabilities to outcomes. It describes the behavior of a random variable.
+- Front: What is a discrete distribution? | Back: A distribution over countable outcomes. Examples include Bernoulli and Poisson.
+- Front: What is a continuous distribution? | Back: A distribution over real values. Examples include Normal and Exponential.
+- Front: What is expectation? | Back: The average value of a random variable. It is a weighted sum over outcomes.
+- Front: What is variance? | Back: A measure of spread around the mean. Higher variance means more dispersion.
+- Front: What is standard deviation? | Back: The square root of variance. It is in the same units as the data.
+- Front: What is covariance? | Back: A measure of how two variables change together. Positive covariance means they increase together.
+- Front: What is correlation? | Back: Normalized covariance between -1 and 1. It shows strength and direction of linear relationship.
+- Front: What is independence? | Back: Two events are independent if one does not affect the probability of the other. Independence simplifies modeling.
+- Front: What is conditional probability? | Back: Probability of A given B, written P(A|B). It captures dependence between events.
+- Front: What is Bayes' theorem? | Back: P(A|B) = P(B|A)P(A) / P(B). It updates beliefs based on evidence.
+- Front: What is prior vs posterior? | Back: Prior is belief before evidence; posterior is after evidence. Bayes ties them together.
+- Front: What is likelihood? | Back: The probability of data given a model. It is central to statistical inference.
+- Front: What is a Bernoulli distribution? | Back: A distribution with two outcomes, 0 or 1. It models yes/no events.
+- Front: What is a Binomial distribution? | Back: The number of successes in n Bernoulli trials. It models counts of independent events.
+- Front: What is a Poisson distribution? | Back: The number of events in a fixed interval. It models rare events over time.
+- Front: What is a Normal distribution? | Back: A bell-shaped distribution defined by mean and variance. Many natural phenomena approximate it.
+- Front: What is the Central Limit Theorem? | Back: The sum of many independent variables tends to a normal distribution. It justifies normal-based inference.
+- Front: What is a sampling distribution? | Back: The distribution of a statistic from repeated samples. It describes estimator variability.
+- Front: What is a confidence interval? | Back: A range that likely contains the true parameter. It reflects uncertainty from sampling.
+- Front: What is hypothesis testing? | Back: A framework to decide if data supports a claim. It compares null and alternative hypotheses.
+- Front: What is a null hypothesis? | Back: The default assumption of no effect. Tests evaluate evidence against it.
+- Front: What is a p-value? | Back: Probability of observing data at least as extreme under the null. Small p-values suggest evidence against the null.
+- Front: What is Type I error? | Back: Rejecting a true null hypothesis (false positive). Its rate is alpha.
+- Front: What is Type II error? | Back: Failing to reject a false null (false negative). Its rate is beta.
+- Front: What is statistical power? | Back: The probability of detecting a real effect. Higher power reduces false negatives.
+- Front: What is a z-score? | Back: The number of standard deviations from the mean. It standardizes values for comparison.
+- Front: What is a t-test? | Back: A test comparing means under normality assumptions. It is used when sample sizes are small.
+- Front: What is a chi-square test? | Back: A test for independence of categorical variables. It compares observed and expected counts.
+- Front: What is a p-hacking risk? | Back: Manipulating analysis to achieve significance. It undermines trust in results.
+- Front: What is multiple testing correction? | Back: Adjusting significance when running many tests. It controls false positives.
+- Front: What is a bootstrap? | Back: Resampling data to estimate uncertainty. It is useful when analytical formulas are hard.
+- Front: What is bias vs variance? | Back: Bias is error from incorrect assumptions; variance is error from sensitivity to data. ML models trade off both.
+- Front: What is overfitting? | Back: A model that fits noise rather than signal. It performs poorly on new data.
+- Front: What is underfitting? | Back: A model too simple to capture patterns. It has high bias.
+- Front: What is a loss function? | Back: A measure of error used to train models. Minimizing loss improves predictions.
+- Front: What is maximum likelihood estimation? | Back: Choosing parameters that maximize the likelihood of data. It is a common estimation method.
+- Front: What is maximum a posteriori (MAP)? | Back: Estimation that combines likelihood with prior. It is a Bayesian alternative to MLE.
+- Front: What is a distribution shift? | Back: When training and serving data differ. It can cause model performance to drop.
+- Front: What is a confusion matrix? | Back: A table of true positives, false positives, true negatives, and false negatives. It summarizes classification performance.
+- Front: What is precision and recall in ML? | Back: Precision is correct positives among predicted positives; recall is correct positives among actual positives. They trade off.
+- Front: What is ROC-AUC? | Back: A metric measuring ranking quality across thresholds. It is useful for imbalanced data.
+- Front: What is calibration? | Back: Whether predicted probabilities reflect true likelihood. Calibrated models are important for decision-making.
+- Front: What is a baseline model? | Back: A simple model for comparison. Baselines ensure improvements are meaningful.
+- Front: What is a feature distribution? | Back: The statistical properties of input features. Monitoring them detects drift.
+- Front: What is a random seed? | Back: A value that initializes random number generation. It makes experiments reproducible.
+- Front: What is a sample bias? | Back: A non-representative sample of data. It leads to misleading conclusions.
+- Front: What is a confounder? | Back: A variable that influences both input and outcome. It can cause spurious correlations.
+- Front: What is causation vs correlation? | Back: Correlation shows association, not cause. Causal inference requires stronger assumptions or experiments.
+- Front: What is a distribution tail? | Back: Extreme values in a distribution. Tails affect risk and model robustness.
+- Front: What is log-likelihood? | Back: The log of likelihood, used for numerical stability. It turns products into sums.
+- Front: What is entropy? | Back: A measure of uncertainty in a distribution. It is used in information theory and ML.
+- Front: What is KL divergence? | Back: A measure of difference between distributions. It appears in variational inference and model evaluation.

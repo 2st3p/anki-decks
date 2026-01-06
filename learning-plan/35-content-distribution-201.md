@@ -1,0 +1,52 @@
+# 35 Content Distribution 201
+
+- Front: What is a media pipeline? | Back: A sequence of steps to ingest, process, and deliver media. It includes transcoding, packaging, and distribution.
+- Front: What is transcoding? | Back: Converting media into different formats or bitrates. It enables playback on diverse devices.
+- Front: What is encoding vs transcoding? | Back: Encoding creates a media format from raw input; transcoding converts between formats. Both affect quality and size.
+- Front: What is bitrate? | Back: Amount of data per second in a stream. Higher bitrates improve quality but require more bandwidth.
+- Front: What is resolution? | Back: The pixel dimensions of a video, like 1080p. Higher resolution requires more bitrate.
+- Front: What is codec? | Back: The algorithm used to compress and decompress media. Common codecs include H.264 and AV1.
+- Front: What is a container format? | Back: The file format that wraps audio and video streams, like MP4 or MKV. It is different from the codec.
+- Front: What is adaptive bitrate streaming? | Back: Switching video quality based on network conditions. It reduces buffering and improves UX.
+- Front: What is HLS? | Back: HTTP Live Streaming, a segmented streaming protocol. It is widely supported across devices.
+- Front: What is DASH? | Back: Dynamic Adaptive Streaming over HTTP. It is similar to HLS but open standard.
+- Front: What is segmenting? | Back: Splitting video into small chunks for streaming. It allows fast switching between bitrates.
+- Front: What is manifest file? | Back: A file that lists segments and bitrates. Players use it to select streams.
+- Front: What is latency in streaming? | Back: Delay between live event and viewer playback. Lower latency requires smaller segments and optimized delivery.
+- Front: What is VOD vs live streaming? | Back: VOD is pre-recorded content; live is real-time. Live requires different buffering and infrastructure.
+- Front: What is CDN offload for media? | Back: Serving video segments from edge caches. It reduces origin load and improves speed.
+- Front: What is DRM? | Back: Digital Rights Management protects content from unauthorized access. It requires licensing and encryption.
+- Front: What is content encryption in streaming? | Back: Encrypting segments to protect content. Players must obtain keys to decrypt.
+- Front: What is key rotation? | Back: Changing encryption keys regularly. It improves security but adds complexity.
+- Front: What is subtitle delivery? | Back: Providing captions in formats like VTT. It improves accessibility and engagement.
+- Front: What is audio track selection? | Back: Supporting multiple languages or quality levels. It enhances user experience.
+- Front: What is content packaging? | Back: Preparing media into streamable formats like HLS or DASH. It includes manifests and segments.
+- Front: What is a media origin? | Back: The server where media files are stored. CDNs fetch from origin on cache misses.
+- Front: What is edge compute for media? | Back: Processing media at the edge, like resizing or watermarking. It reduces origin workload.
+- Front: What is a watermark? | Back: A visible or invisible mark to track distribution. It deters piracy and supports tracing.
+- Front: What is a content delivery SLA? | Back: Performance and availability guarantees for streaming. It influences architecture and vendor choices.
+- Front: What is ABR ladder? | Back: The set of available bitrate/resolution options. The ladder must match network conditions and device capabilities.
+- Front: What is perceptual quality? | Back: The viewer's perceived video quality. It depends on bitrate, encoding, and content type.
+- Front: What is encoding profile? | Back: Settings that control compression and quality. Profiles trade CPU cost for quality.
+- Front: What is a transcode queue? | Back: A queue of media files waiting for processing. It enables scaling and retry handling.
+- Front: What is a media pipeline bottleneck? | Back: The slowest step, often transcoding. Scaling transcoders improves throughput.
+- Front: What is origin shield for media? | Back: A caching layer that reduces origin hits. It stabilizes origin under heavy load.
+- Front: What is cold start in media delivery? | Back: Initial request with no cache. It leads to higher latency until caches warm.
+- Front: What is chunked transfer for media? | Back: Streaming data as it is produced. It reduces latency for live content.
+- Front: What is a content distribution cost driver? | Back: Bandwidth, storage, and transcoding. Optimizing encoding and caching reduces cost.
+- Front: What is QoE? | Back: Quality of Experience measured by buffering, startup time, and resolution changes. It reflects user satisfaction.
+- Front: What is buffering strategy? | Back: How much content to preload. More buffer reduces rebuffering but increases latency.
+- Front: What is a player heartbeat? | Back: Periodic signals from clients for analytics. It tracks playback quality and engagement.
+- Front: What is analytics for streaming? | Back: Metrics like play rate, completion, rebuffering. They guide optimization.
+- Front: What is content lifecycle management? | Back: Managing storage and retention of media over time. It balances cost and access.
+- Front: What is multi-CDN strategy? | Back: Using multiple CDNs for redundancy and cost optimization. It improves resilience.
+- Front: What is edge caching of manifests? | Back: Caching manifest files for faster startup. It reduces origin load but must stay fresh.
+- Front: What is live window? | Back: The portion of live content available for playback. It controls latency and seeking.
+- Front: What is ad insertion? | Back: Injecting ads into streams. It requires timing, tracking, and reliability.
+- Front: What is server-side ad insertion (SSAI)? | Back: Ads are stitched on the server. It reduces client complexity and ad blocking.
+- Front: What is low-latency HLS? | Back: A variant of HLS that uses smaller chunks and partial segments. It reduces live delay but increases overhead.
+- Front: What is a license server? | Back: The service that issues DRM keys. It must be highly available for playback to work.
+- Front: What is playback startup time? | Back: Time from play to first frame. Optimizing manifests and CDN routing improves it.
+- Front: What is segment prefetching? | Back: Loading upcoming segments early. It smooths playback but can waste bandwidth if users skip.
+- Front: What is bitrate ladder tuning? | Back: Adjusting available bitrates to match audience networks. It affects quality and buffering rates.
+- Front: What is content-aware encoding? | Back: Adjusting encoding settings based on scene complexity. It can improve quality at lower bitrates.

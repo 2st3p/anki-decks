@@ -1,0 +1,66 @@
+# 06 Discrete Math and Logic
+
+- Front: What is a set? | Back: A collection of distinct elements. Sets are defined by membership, not order.
+- Front: What is an element of a set? | Back: A value that belongs to a set, written as x in A. Membership is the most basic set relation.
+- Front: What is the empty set? | Back: The set with no elements, written {} or empty. It is a subset of every set.
+- Front: What is a subset? | Back: A set A is a subset of B if every element of A is in B. Proper subsets are smaller than the original set.
+- Front: What is set equality? | Back: Two sets are equal if they contain the same elements. Order and duplicates do not matter.
+- Front: What is union? | Back: The set of elements in A or B. It combines all elements without duplicates.
+- Front: What is intersection? | Back: The set of elements in both A and B. It captures shared elements.
+- Front: What is set difference? | Back: Elements in A but not in B. It is not commutative.
+- Front: What is complement? | Back: Elements not in a set, relative to a universal set. It depends on the universe you choose.
+- Front: What is a Cartesian product? | Back: The set of ordered pairs (a, b) where a in A and b in B. It models pairs and relations.
+- Front: What is an ordered pair? | Back: A pair where order matters: (a, b) != (b, a) unless a = b. It is the basis of relations.
+- Front: What is a relation? | Back: A set of ordered pairs. Relations model connections between elements of sets.
+- Front: What is a function? | Back: A relation that maps each input to exactly one output. Functions are deterministic mappings.
+- Front: Domain vs codomain? | Back: Domain is the set of inputs; codomain is the set of possible outputs. The range is the actual outputs produced.
+- Front: What is an injective function? | Back: A one-to-one function: different inputs map to different outputs. It preserves uniqueness.
+- Front: What is a surjective function? | Back: A onto function: every element of the codomain is mapped to by some input. It covers the output space.
+- Front: What is a bijective function? | Back: Both injective and surjective; it has a perfect one-to-one correspondence. Bijections have inverse functions.
+- Front: What is function composition? | Back: Applying one function to the result of another: f(g(x)). It combines transformations.
+- Front: What is an inverse function? | Back: A function that undoes another: f(f^{-1}(x)) = x. Only bijections have inverses.
+- Front: What is a predicate? | Back: A statement that can be true or false depending on variables. Predicates are central to logic.
+- Front: What is a proposition? | Back: A statement that is either true or false. Propositions are the atoms of logic.
+- Front: What is a truth table? | Back: A table that shows the output of a logical expression for all inputs. It is used to verify equivalence.
+- Front: What does AND mean? | Back: A conjunction is true only if both parts are true. It models simultaneous conditions.
+- Front: What does OR mean? | Back: A disjunction is true if at least one part is true. In logic, OR is inclusive by default.
+- Front: What does NOT mean? | Back: Negation flips a truth value. It is used to express the opposite of a statement.
+- Front: What does implication mean? | Back: "If P then Q" is false only when P is true and Q is false. It is not the same as causation.
+- Front: What does biconditional mean? | Back: P iff Q is true when both are true or both are false. It expresses equivalence.
+- Front: What is De Morgan's Law? | Back: Not (A and B) equals (not A) or (not B), and vice versa. It is essential for simplifying logic.
+- Front: What is a tautology? | Back: A statement that is always true regardless of inputs. It represents logical certainty.
+- Front: What is a contradiction? | Back: A statement that is always false. It can signal inconsistent assumptions.
+- Front: What is logical equivalence? | Back: Two statements that have the same truth table. They can replace each other in proofs.
+- Front: What is a quantifier? | Back: A symbol that specifies "for all" (universal) or "there exists" (existential). Quantifiers add precision.
+- Front: What does forall mean? | Back: The universal quantifier states that a predicate holds for every element. Example: for all x in A, P(x).
+- Front: What does exists mean? | Back: The existential quantifier states that a predicate holds for at least one element. Example: exists x in A such that P(x).
+- Front: What is a proof? | Back: A logical argument that a statement is true. Proofs build confidence and expose assumptions.
+- Front: What is a direct proof? | Back: Starting from axioms and known facts to derive the conclusion. It is the most straightforward proof style.
+- Front: What is proof by contrapositive? | Back: Prove "if P then Q" by showing "if not Q then not P". It can be simpler than direct proof.
+- Front: What is proof by contradiction? | Back: Assume the opposite of the claim and derive a contradiction. It is powerful but can be subtle.
+- Front: What is mathematical induction? | Back: Prove a base case, then show n -> n+1. It is used for statements over the integers.
+- Front: What is strong induction? | Back: The inductive step assumes the claim holds for all smaller values. It handles problems with multiple dependencies.
+- Front: What is a combinatorial proof? | Back: A proof that counts a set in two different ways. It often reveals deeper structure.
+- Front: What is a factorial? | Back: n! is the product of 1 through n. It counts permutations of n distinct items.
+- Front: What is a permutation? | Back: An ordered arrangement of items. Order matters and there are n! permutations of n items.
+- Front: What is a combination? | Back: A selection of items where order does not matter. It is computed with "n choose k".
+- Front: What is binomial coefficient? | Back: The number of combinations of k items from n: C(n, k). It appears in Pascal's triangle.
+- Front: What is the pigeonhole principle? | Back: If n+1 items are placed into n boxes, some box has at least 2 items. It proves existence results.
+- Front: What is a graph in math? | Back: A set of vertices connected by edges. Graphs model networks and relationships.
+- Front: What is an adjacency matrix? | Back: A matrix that indicates which vertices are connected. It is useful for dense graphs.
+- Front: What is an adjacency list? | Back: A list of neighbors for each vertex. It is efficient for sparse graphs.
+- Front: What is a tree in graph theory? | Back: A connected acyclic graph. Trees have unique paths between nodes.
+- Front: What is a cycle? | Back: A path that starts and ends at the same vertex. Cycles matter for detecting loops.
+- Front: What is a relation property: reflexive? | Back: Every element relates to itself. Equality is reflexive.
+- Front: What is a relation property: symmetric? | Back: If a relates to b, then b relates to a. Friendship is symmetric; parenthood is not.
+- Front: What is a relation property: transitive? | Back: If a relates to b and b to c, then a relates to c. "Greater than" is transitive.
+- Front: What is an equivalence relation? | Back: A relation that is reflexive, symmetric, and transitive. It partitions a set into classes.
+- Front: What is a partial order? | Back: A relation that is reflexive, antisymmetric, and transitive. It models "can be compared" hierarchies.
+- Front: What is a total order? | Back: A partial order where every pair is comparable. Numbers under <= form a total order.
+- Front: What is asymptotic notation? | Back: Big-O, big-Theta, and big-Omega describe growth rates. They compare algorithms at scale.
+- Front: What is proof by case analysis? | Back: Split the problem into exhaustive cases and prove each. It is common in discrete math.
+- Front: What is a counterexample? | Back: A single example that disproves a universal claim. It is the fastest way to refute a statement.
+- Front: What is a function's arity? | Back: The number of arguments it takes. It matters for composition and mapping.
+- Front: What is a predicate logic statement? | Back: A logical statement with quantifiers over variables. It is the formal language of proofs.
+- Front: What is a truth assignment? | Back: A mapping of variables to true/false. It evaluates logical expressions.
+- Front: What is satisfiability? | Back: Whether a logical formula can be true for some assignment. SAT is a foundational complexity problem.

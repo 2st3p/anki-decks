@@ -1,0 +1,52 @@
+# 51 Billing and Subscriptions
+
+- Front: What is subscription billing? | Back: Charging customers on a recurring schedule. It requires reliable invoicing and payment handling.
+- Front: What is a billing cycle? | Back: The interval for charges, like monthly or annual. It determines invoice dates and cash flow.
+- Front: What is an invoice? | Back: A document listing charges owed. Invoices include line items, taxes, and totals.
+- Front: What is proration? | Back: Charging a partial amount when plan changes mid-cycle. It ensures fair billing.
+- Front: What is a trial period? | Back: A free or discounted period before billing starts. It improves conversion but requires clear messaging.
+- Front: What is a grace period? | Back: A window to fix payment issues before cancellation. It reduces churn from temporary failures.
+- Front: What is dunning? | Back: The process of retrying failed payments and notifying customers. It reduces involuntary churn.
+- Front: What is a retry schedule? | Back: A plan for how and when to retry payments. It balances recovery and user experience.
+- Front: What is a payment method update? | Back: Updating expired or invalid payment details. It can be automated with card updater services.
+- Front: What is involuntary churn? | Back: Customers lost due to payment failures. Dunning and retries reduce it.
+- Front: What is voluntary churn? | Back: Customers who cancel intentionally. It is influenced by product value and pricing.
+- Front: What is a plan upgrade? | Back: Moving to a higher tier, often with prorated charges. It should be seamless and transparent.
+- Front: What is a plan downgrade? | Back: Moving to a lower tier, often with prorated credits. It should avoid overcharging.
+- Front: What is a usage-based billing? | Back: Charging based on consumption like API calls or seats. It requires accurate metering.
+- Front: What is metering? | Back: Tracking usage for billing. It must be accurate and auditable.
+- Front: What is a billing ledger? | Back: The system of record for charges and payments. It ensures financial accuracy.
+- Front: What is revenue recognition? | Back: Accounting for revenue over time. It must align with accounting standards.
+- Front: What is a credit note? | Back: A document that reduces the amount owed. It is used for refunds or adjustments.
+- Front: What is a refund in subscriptions? | Back: Returning funds for a period. It impacts revenue and customer satisfaction.
+- Front: What is a chargeback impact on subscriptions? | Back: Chargebacks can cancel subscriptions and increase risk. They should be minimized.
+- Front: What is a billing address? | Back: The address used for payment verification and taxes. It affects tax calculation.
+- Front: What is sales tax or VAT? | Back: Taxes applied to goods or services depending on region. Compliance requires accurate calculation.
+- Front: What is tax nexus? | Back: A connection that triggers tax obligations in a region. It is a major compliance factor.
+- Front: What is tax calculation service? | Back: A tool that computes taxes by jurisdiction. It reduces compliance complexity.
+- Front: What is an invoice PDF? | Back: A document version of the invoice for customers. It must match ledger data.
+- Front: What is an invoice numbering scheme? | Back: A unique sequence for invoices. It supports auditing and accounting.
+- Front: What is billing email? | Back: Communication about invoices and failures. Clear messaging reduces support tickets.
+- Front: What is a subscription status? | Back: States like active, past_due, canceled. Status drives product access.
+- Front: What is access control by billing status? | Back: Enabling or limiting features based on payment state. It must be consistent and fair.
+- Front: What is a renewal? | Back: The automatic continuation of a subscription. Renewals require valid payment methods.
+- Front: What is an upgrade effective date? | Back: When new pricing or features begin. It affects proration and access.
+- Front: What is a cancel at period end? | Back: Ending access after the current cycle. It avoids refund complexity.
+- Front: What is a cancellation reason survey? | Back: Collecting feedback when users cancel. It helps improve retention.
+- Front: What is a price grandfathering? | Back: Keeping old pricing for existing users. It reduces churn but adds complexity.
+- Front: What is a billing notification policy? | Back: Rules for when to notify customers. It improves trust and reduces surprises.
+- Front: What is subscription migration? | Back: Moving users to new plans or systems. It requires careful handling to avoid billing errors.
+- Front: What is a billing integration? | Back: Connecting billing systems with product access. It must handle delays and failures gracefully.
+- Front: What is a reconciliation in billing? | Back: Matching invoices and payments with processor records. It ensures financial accuracy.
+- Front: What is revenue churn? | Back: Lost recurring revenue over time. It is tracked separately from customer churn.
+- Front: What is net revenue retention (NRR)? | Back: Revenue retained including expansions and contractions. It reflects growth health.
+- Front: What is an invoice dispute? | Back: Customer disputes a charge. It requires clear records and resolution processes.
+- Front: What is a billing audit trail? | Back: A record of changes to invoices and subscriptions. It supports compliance and debugging.
+- Front: What is a free tier? | Back: A plan with no charge and limited features. It supports acquisition and conversion.
+- Front: What is a contract term? | Back: The length of a subscription agreement. It affects discounts and renewals.
+- Front: What is proration policy choice? | Back: Whether to charge immediately or at end of cycle. It affects UX and revenue.
+- Front: What is usage cap? | Back: Limits on usage to control costs and prevent abuse. Caps should be clearly communicated.
+- Front: What is a billing system failure mode? | Back: Missing charges or duplicate invoices. Safeguards and monitoring reduce risk.
+- Front: What is seat-based billing? | Back: Charging per user seat. It requires accurate user counts and seat changes tracking.
+- Front: What is pricing localization? | Back: Adjusting prices by region and currency. It improves conversion but adds complexity.
+- Front: What is invoice state transition? | Back: States like draft, open, paid, or void. State changes drive accounting and access logic.

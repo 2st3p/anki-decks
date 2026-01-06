@@ -1,0 +1,64 @@
+# 07 Data Structures
+
+- Front: What is a data structure? | Back: A way to organize data for efficient access and updates. The right structure can simplify algorithms and improve performance.
+- Front: What is an array? | Back: A contiguous block of memory with indexed access. Arrays provide O(1) access but expensive inserts in the middle.
+- Front: What is a dynamic array? | Back: An array that resizes when full. Appends are amortized O(1) but occasional resizes are expensive.
+- Front: What is a linked list? | Back: Nodes linked by pointers, enabling O(1) inserts if you have the node. Random access is O(n).
+- Front: Singly vs doubly linked list? | Back: Singly lists have next pointers only; doubly lists have next and prev. Doubly lists support reverse traversal at extra memory cost.
+- Front: What is a stack? | Back: A LIFO structure with push and pop. It is used for function calls, parsing, and undo operations.
+- Front: What is a queue? | Back: A FIFO structure with enqueue and dequeue. It models tasks and scheduling.
+- Front: What is a deque? | Back: A double-ended queue allowing push/pop on both ends. It supports flexible queue and stack behavior.
+- Front: What is a priority queue? | Back: A structure that always removes the highest (or lowest) priority element. It is commonly implemented with a heap.
+- Front: What is a hash table? | Back: A key-value store using a hash function to map keys to buckets. It provides average O(1) lookup.
+- Front: What is a hash function? | Back: A function that maps keys to numeric hashes. Good hash functions spread keys evenly to reduce collisions.
+- Front: What is a hash collision? | Back: Two keys map to the same bucket. Collision handling uses chaining or open addressing.
+- Front: What is a load factor? | Back: The ratio of items to buckets in a hash table. High load factors increase collisions.
+- Front: What is a set? | Back: A collection of unique elements, often implemented with a hash table. It supports fast membership checks.
+- Front: What is a map/dictionary? | Back: A key-value collection with fast lookup. It is used for indexing and caches.
+- Front: What is a tree? | Back: A hierarchical structure with nodes and edges. Trees model nested data and fast search.
+- Front: What is a binary tree? | Back: A tree where each node has at most two children. It is the foundation of many tree structures.
+- Front: What is a binary search tree (BST)? | Back: A tree where left nodes are smaller and right nodes are larger. Balanced BSTs allow O(log n) search.
+- Front: What is a balanced tree? | Back: A tree with height kept near log n to ensure good performance. AVL and Red-Black trees are common.
+- Front: What is a heap? | Back: A tree-based structure that maintains min or max order. Heaps enable efficient priority queues.
+- Front: What is a min-heap? | Back: Each node is less than its children; the minimum is at the root. It supports fast extract-min.
+- Front: What is a max-heap? | Back: Each node is greater than its children; the maximum is at the root. It supports fast extract-max.
+- Front: What is a trie? | Back: A prefix tree for storing strings. Tries enable fast prefix searches and autocomplete.
+- Front: What is a graph? | Back: A set of nodes connected by edges. Graphs model networks, dependencies, and relationships.
+- Front: Directed vs undirected graph? | Back: Directed edges have direction; undirected edges connect both ways. The choice affects traversal and algorithms.
+- Front: What is a weighted graph? | Back: Edges have costs or weights. It is used for shortest path and optimization problems.
+- Front: Adjacency list vs matrix? | Back: Lists are memory-efficient for sparse graphs; matrices are fast for dense graphs. Pick based on density.
+- Front: What is a DAG? | Back: A directed acyclic graph. DAGs model dependencies and schedules.
+- Front: What is a tree traversal? | Back: Visiting nodes in a specific order, like pre-order, in-order, or post-order. Traversals are used for processing and search.
+- Front: What is BFS? | Back: Breadth-first search explores neighbors level by level. It finds shortest paths in unweighted graphs.
+- Front: What is DFS? | Back: Depth-first search explores as far as possible before backtracking. It is used for cycles and connectivity.
+- Front: What is a hash set vs tree set? | Back: Hash sets are faster on average; tree sets keep elements sorted. Sorted sets enable range queries.
+- Front: What is a multiset? | Back: A set that allows duplicates. It is useful for counting items.
+- Front: What is a queue implementation? | Back: Queues can be implemented with arrays, linked lists, or deques. Circular buffers are efficient for fixed-size queues.
+- Front: What is a circular buffer? | Back: A fixed-size buffer that wraps around. It supports efficient FIFO without reallocations.
+- Front: What is a skip list? | Back: A probabilistic structure that allows fast search, insert, and delete. It provides O(log n) expected time.
+- Front: What is a bloom filter? | Back: A space-efficient probabilistic set that can have false positives but no false negatives. It is used for fast membership checks.
+- Front: What is a bitset? | Back: A compact array of bits. It is useful for flags and fast set operations.
+- Front: What is a union-find (disjoint set)? | Back: A structure that tracks disjoint groups with union and find. It is used in connectivity and Kruskal's algorithm.
+- Front: What is a segment tree? | Back: A tree for range queries and updates. It supports fast sums, mins, and maxes over intervals.
+- Front: What is a Fenwick tree? | Back: A compact structure for prefix sums. It supports log n updates and queries.
+- Front: What is a hash map complexity? | Back: Average O(1) for insert, delete, and lookup; worst case O(n) with many collisions. Resizing keeps performance stable.
+- Front: What is an array complexity? | Back: O(1) index access, O(n) inserts or deletes in the middle. Appends are O(1) amortized for dynamic arrays.
+- Front: What is a linked list complexity? | Back: O(1) insertion given a node, O(n) search. It is rarely cache-friendly.
+- Front: What is a stack complexity? | Back: O(1) push and pop. It is a simple and predictable structure.
+- Front: What is a queue complexity? | Back: O(1) enqueue and dequeue with the right implementation. Avoid naive arrays with shifting.
+- Front: What is a heap complexity? | Back: O(log n) insert and extract-min/max, O(1) peek. It is ideal for priority scheduling.
+- Front: What is a trie complexity? | Back: O(k) for insert and search where k is string length. It is independent of total keys.
+- Front: What is a graph adjacency list complexity? | Back: O(V+E) memory and traversal time. It scales well for sparse graphs.
+- Front: What is a graph adjacency matrix complexity? | Back: O(V^2) memory and O(1) edge lookup. It is best for dense graphs.
+- Front: When use a tree vs hash? | Back: Use trees for ordered data and range queries; use hashes for fast exact lookups. The choice affects algorithm design.
+- Front: What is a cache-friendly structure? | Back: A structure with contiguous memory access, like arrays. Cache-friendly structures are faster in practice.
+- Front: What is a persistent data structure? | Back: A structure that preserves old versions after updates. It supports time-travel and immutability.
+- Front: What is a rope? | Back: A tree-based string structure for efficient concatenation and slicing. It is used in text editors.
+- Front: What is a B-tree? | Back: A balanced tree optimized for disk I/O. It is the core index structure in many databases.
+- Front: What is a B+ tree? | Back: A B-tree variant where all data is in leaf nodes. It provides fast range scans.
+- Front: What is a heap vs priority queue difference? | Back: A heap is a data structure; a priority queue is an abstract data type. Heaps are a common implementation.
+- Front: What is a graph adjacency list representation? | Back: A map from each node to a list of neighbors. It is efficient for iterating edges.
+- Front: What is a sentinel node? | Back: A dummy node used to simplify edge cases. It reduces null checks in linked lists.
+- Front: What is a ring buffer use case? | Back: Streaming logs or audio where data is fixed-size and overwritten. It avoids reallocations and copying.
+- Front: What is a stable data structure behavior? | Back: Stability means order of equal elements is preserved, such as in stable sorts. It matters for predictable outputs.
+- Front: What is amortized analysis? | Back: It averages expensive operations over a sequence of operations. It explains why dynamic arrays have cheap average append cost.

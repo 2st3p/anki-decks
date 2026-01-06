@@ -1,0 +1,53 @@
+# 48 Experimentation
+
+- Front: What is an experiment? | Back: A controlled test to measure the impact of a change. Randomization isolates causal effects.
+- Front: What is an A/B test? | Back: Comparing a control and a variant. Users are randomly assigned to each group.
+- Front: What is a control group? | Back: The baseline experience used for comparison. It defines the reference performance.
+- Front: What is a treatment group? | Back: The group that receives the change. Its performance is compared to control.
+- Front: What is randomization? | Back: Assigning users to groups by chance. It reduces bias and confounding.
+- Front: What is a metric? | Back: A measurable outcome like CTR or retention. Metrics define experiment success.
+- Front: What is a primary metric? | Back: The main success measure. It should be defined before the experiment starts.
+- Front: What is a guardrail metric? | Back: Metrics that must not degrade, like latency or error rate. They protect user experience.
+- Front: What is statistical significance? | Back: Evidence that observed differences are unlikely due to chance. It is often measured by p-values.
+- Front: What is a p-value? | Back: Probability of observing data as extreme under the null. It is not the probability the change is good.
+- Front: What is a confidence interval? | Back: A range of plausible effect sizes. It conveys uncertainty beyond a single point estimate.
+- Front: What is power? | Back: The probability of detecting a true effect. Low power risks false negatives.
+- Front: What is sample size planning? | Back: Estimating how many users are needed. It depends on baseline rate and desired detectable effect.
+- Front: What is minimum detectable effect (MDE)? | Back: The smallest effect size the experiment is powered to detect. Smaller MDEs require more samples.
+- Front: What is an alpha level? | Back: The false positive rate, often 0.05. Lower alpha reduces false positives but needs more data.
+- Front: What is a beta level? | Back: The false negative rate. Power is 1 - beta.
+- Front: What is a sequential test? | Back: A method that allows continuous monitoring without inflating error rates. It can shorten experiments.
+- Front: What is peeking bias? | Back: Repeatedly checking results and stopping early. It inflates false positives unless adjusted.
+- Front: What is an experiment ramp? | Back: Gradually increasing traffic to the variant. It reduces risk and catches issues early.
+- Front: What is a holdout group? | Back: Users who never receive changes. Holdouts measure long-term effects and system drift.
+- Front: What is experiment logging? | Back: Recording assignments, exposures, and outcomes. It ensures accurate analysis.
+- Front: What is exposure vs assignment? | Back: Assignment is group membership; exposure is actually seeing the change. Analysis should use exposure when relevant.
+- Front: What is intent-to-treat analysis? | Back: Analyzing users by assignment, not exposure. It preserves randomization benefits.
+- Front: What is a novelty effect? | Back: Short-term behavior changes due to newness. It can fade over time.
+- Front: What is a novelty vs learning effect? | Back: Novelty fades; learning persists as users adapt. Long-term analysis helps distinguish them.
+- Front: What is metric sensitivity? | Back: How responsive a metric is to changes. Sensitive metrics detect small effects.
+- Front: What is metric noise? | Back: Random variation unrelated to the change. High noise requires more data.
+- Front: What is multiple testing? | Back: Testing many metrics increases false positives. Apply correction methods or predefine metrics.
+- Front: What is a false discovery rate? | Back: The expected proportion of false positives among significant results. It is controlled with adjustments.
+- Front: What is a CUPED method? | Back: A variance reduction technique using pre-experiment data. It improves statistical power.
+- Front: What is a balanced experiment? | Back: Equal traffic split between groups. It maximizes power for a given sample size.
+- Front: What is a biased assignment risk? | Back: Non-random assignment introduces confounding. It invalidates causal inference.
+- Front: What is a segment analysis? | Back: Evaluating effects for specific user groups. It can reveal heterogeneous impacts.
+- Front: What is Simpson's paradox? | Back: A trend appears in groups but reverses in aggregate. Segment analysis is critical.
+- Front: What is an experiment guardrail failure? | Back: When a key safety metric degrades. It may require stopping or rolling back.
+- Front: What is a metric definition doc? | Back: A precise description of how metrics are computed. It avoids confusion and disputes.
+- Front: What is experiment interference? | Back: Users affect each other's outcomes. It violates independence assumptions.
+- Front: What is network effect bias? | Back: Changes influence user interactions and spread. It complicates causal measurement.
+- Front: What is cluster randomization? | Back: Randomizing groups instead of individuals. It reduces interference bias.
+- Front: What is an experiment duration? | Back: The time required to collect enough data. It depends on traffic and expected effect.
+- Front: What is seasonality? | Back: Regular changes in behavior over time. It can confound experiment results.
+- Front: What is an A/A test? | Back: Testing two identical variants to validate instrumentation. It should show no significant difference.
+- Front: What is a metric dashboard for experiments? | Back: A tool to monitor results and guardrails. It improves visibility and decision speed.
+- Front: What is a decision rule? | Back: Predefined criteria for success or failure. It prevents post-hoc rationalization.
+- Front: What is a rollout plan after experiment? | Back: Steps to move a winning variant to 100 percent. It includes monitoring and safeguards.
+- Front: What is a rollback plan? | Back: Steps to revert a change if issues appear. It reduces risk during experiments.
+- Front: What is a power analysis? | Back: Calculating sample size and expected detectability. It is required before running tests.
+- Front: What is an effect size? | Back: The magnitude of change caused by the variant. It determines business impact.
+- Front: What is a lift? | Back: The relative improvement over baseline. It is often expressed as a percentage.
+- Front: What is metric instrumentation? | Back: Implementing tracking for events and outcomes. Instrumentation quality is critical.
+- Front: What is data integrity check? | Back: Verifying that logged data is accurate and complete. It prevents misleading results.

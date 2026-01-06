@@ -1,0 +1,71 @@
+# 58 Game Dev 201
+
+- Front: What is a game engine? | Back: A framework that handles rendering, physics, audio, input, and tooling. Examples include Unity, Unreal, and Godot.
+- Front: When use an engine vs custom code? | Back: Engines speed up development and tooling. Custom engines offer tighter control for specialized needs.
+- Front: What is a rendering pipeline? | Back: The sequence of GPU steps to draw a frame. Modern pipelines use deferred or forward rendering.
+- Front: What is forward rendering? | Back: Each object is lit and drawn in one pass. It is simpler but can be expensive with many lights.
+- Front: What is deferred rendering? | Back: Lighting happens after geometry is drawn. It scales better with many lights but uses more memory.
+- Front: What is a shader program? | Back: GPU code that controls how vertices and pixels are processed. Shaders enable lighting, effects, and stylization.
+- Front: What is a material? | Back: A bundle of shader settings and textures. It defines how a surface looks.
+- Front: What is normal mapping? | Back: A technique to fake surface detail using a normal map. It adds depth without extra geometry.
+- Front: What is a particle system? | Back: A system for effects like smoke, fire, or sparks. It uses many small sprites or meshes.
+- Front: What is post-processing? | Back: Effects applied after rendering, like bloom or color grading. It shapes the game's visual style.
+- Front: What is level of detail (LOD)? | Back: Using simpler models at farther distances. It reduces GPU load with minimal visual impact.
+- Front: What is occlusion culling? | Back: Skipping rendering for objects hidden by others. It improves performance in dense scenes.
+- Front: What is batching in 3D? | Back: Grouping similar objects into fewer draw calls. It is essential for large scenes.
+- Front: What is a navmesh? | Back: A navigation mesh used for AI pathfinding. It defines walkable areas in a level.
+- Front: What is behavior tree AI? | Back: A hierarchical decision system for NPCs. It is more flexible than simple FSMs.
+- Front: What is an animation rig? | Back: A skeleton that drives model movement. Animations are applied to the rig's bones.
+- Front: What is animation blending? | Back: Smoothly transitioning between animations, like walk to run. It avoids abrupt movement.
+- Front: What is inverse kinematics (IK)? | Back: Adjusting joints to reach a target position. It improves foot placement and aiming.
+- Front: What is networked multiplayer? | Back: Multiple players connected over a network. It introduces latency and synchronization challenges.
+- Front: What is an authoritative server? | Back: The server is the source of truth for game state. It prevents cheating and keeps players in sync.
+- Front: What is client-side prediction? | Back: The client simulates ahead to hide latency. Server corrections later reconcile differences.
+- Front: What is server reconciliation? | Back: Applying server state to fix client drift. It keeps long-term state accurate.
+- Front: What is lag compensation? | Back: Rewinding time on the server to evaluate actions. It makes hits feel fair despite latency.
+- Front: What is interpolation in multiplayer? | Back: Smoothing remote player movement by blending between snapshots. It reduces jitter.
+- Front: What is extrapolation? | Back: Predicting movement beyond the last update. It can reduce stutter but risks error.
+- Front: What is tick rate? | Back: How often the server updates game state. Higher tick rates reduce latency but cost more CPU.
+- Front: What is a snapshot? | Back: A state update sent to clients. Snapshots can be delta-compressed to save bandwidth.
+- Front: What is delta compression? | Back: Sending only changes since the last state. It reduces network bandwidth.
+- Front: What is interest management? | Back: Sending each client only relevant nearby updates. It keeps bandwidth manageable.
+- Front: What is cheating prevention? | Back: Server authority, input validation, and anti-tamper checks. Never trust the client for core state.
+- Front: What is deterministic lockstep? | Back: All clients run the same simulation and exchange inputs. It reduces bandwidth but needs determinism.
+- Front: What is rollback netcode? | Back: Clients simulate locally and roll back when inputs arrive late. It improves responsiveness for fighters.
+- Front: What is a build pipeline? | Back: Automated steps to compile, package, and deploy the game. It reduces release errors.
+- Front: What is an asset pipeline? | Back: Tools that import, optimize, and manage art/audio. It ensures assets are consistent and performant.
+- Front: What is compression in games? | Back: Reducing asset sizes for faster loads. Examples include texture compression formats like ASTC.
+- Front: What is streaming assets? | Back: Loading assets on demand as the player moves. It reduces memory usage and load times.
+- Front: What is a save file format? | Back: A structured way to persist player data. Versioning is critical for updates.
+- Front: What is telemetry in games? | Back: Logging player behavior and performance. It informs balancing and retention work.
+- Front: What is live ops? | Back: Ongoing content updates, events, and tuning after launch. It keeps players engaged.
+- Front: What is matchmaking? | Back: Pairing players based on skill, region, or latency. Good matchmaking improves retention.
+- Front: What is MMR? | Back: Matchmaking rating used to estimate skill. It updates after wins and losses.
+- Front: What is a dedicated server? | Back: A server that hosts game sessions without a player client. It is more stable and fair.
+- Front: What is peer-to-peer multiplayer? | Back: Players connect directly without a central server. It is cheaper but harder to secure.
+- Front: What is host migration? | Back: Moving session authority when the host leaves. It keeps matches alive.
+- Front: What is fog of war? | Back: Limiting information to what a player can see. It adds strategy and uncertainty.
+- Front: What is procedural generation? | Back: Generating content algorithmically. It increases variety with less manual design.
+- Front: What is a seed in procedural gen? | Back: A value that produces repeatable random results. Seeds allow reproducible worlds.
+- Front: What is balancing? | Back: Adjusting game mechanics so choices are viable. It relies on data and playtesting.
+- Front: What is playtesting? | Back: Observing players to find confusion and bugs. It is essential for tuning difficulty.
+- Front: What is platform-specific optimization? | Back: Tuning for hardware constraints like console memory or mobile GPU. It prevents frame drops.
+- Front: What is garbage collection tuning? | Back: Managing allocations to avoid GC spikes. Reuse objects to reduce churn.
+- Front: What is a frame spike? | Back: A sudden long frame that causes hitching. It often comes from asset loading or GC.
+- Front: What is profiling? | Back: Measuring CPU/GPU costs to find bottlenecks. Use engine profilers and platform tools.
+- Front: What is a build target? | Back: A platform configuration like Windows, iOS, or console. Each target has different constraints.
+- Front: What is certification? | Back: Platform approval requirements for consoles or app stores. Failing cert blocks release.
+- Front: What is accessibility in games? | Back: Options like remappable controls or subtitles. It broadens your audience.
+- Front: What is input remapping? | Back: Allowing players to customize controls. It improves comfort and accessibility.
+- Front: What is difficulty scaling? | Back: Adjusting challenge based on player skill. It keeps the game engaging for more players.
+- Front: What is a live event pipeline? | Back: Tools to schedule timed content. It supports seasonal events and promotions.
+- Front: What is content update packaging? | Back: Shipping patches efficiently without full downloads. Delta patches reduce user friction.
+- Front: What is cross-play? | Back: Allowing players on different platforms to play together. It increases population but needs input balance.
+- Front: What is cross-progression? | Back: Sharing progress across devices. It requires account systems and cloud saves.
+- Front: What is monetization design? | Back: Pricing strategies like cosmetics or battle passes. Balance revenue with player trust.
+- Front: What is economy design? | Back: In-game currencies and sinks. A stable economy prevents inflation and frustration.
+- Front: What is content gating? | Back: Unlocking content based on progress or purchases. It shapes pacing and retention.
+- Front: What is a crash dump? | Back: A snapshot of program state after a crash. It is key for debugging hard-to-repro issues.
+- Front: What is deterministic physics? | Back: Physics that produces identical results across machines. It simplifies multiplayer sync.
+- Front: What is server scaling for games? | Back: Adding servers to handle more players and matches. You need fast matchmaking and autoscaling.
+- Front: What is anti-cheat tooling? | Back: Systems that detect tampering or suspicious behavior. Combine client checks with server validation.

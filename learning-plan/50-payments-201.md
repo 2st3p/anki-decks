@@ -1,0 +1,52 @@
+# 50 Payments 201
+
+- Front: What is fraud in payments? | Back: Unauthorized or deceptive transactions. Fraud prevention balances risk and user friction.
+- Front: What is fraud prevention? | Back: Techniques to block risky transactions. It uses rules, ML, and manual review.
+- Front: What is a risk engine? | Back: A system that scores transactions for fraud risk. It decides approve, review, or decline.
+- Front: What is a risk score? | Back: A numeric estimate of fraud probability. Thresholds determine actions.
+- Front: What is a rules-based system? | Back: Static rules like blacklists or velocity checks. It is transparent but less adaptive.
+- Front: What is a machine learning risk model? | Back: A model trained on historical fraud patterns. It adapts to new behavior but needs monitoring.
+- Front: What is velocity checking? | Back: Limiting the number of transactions in a time window. It catches bursty fraud.
+- Front: What is device fingerprinting? | Back: Identifying devices by signals. It helps link suspicious activity across accounts.
+- Front: What is 3DS2? | Back: A modern 3D Secure protocol with risk-based authentication. It can reduce friction for low-risk transactions.
+- Front: What is step-up authentication? | Back: Requesting extra verification for risky transactions. It balances security and conversion.
+- Front: What is manual review? | Back: Human evaluation of flagged transactions. It improves accuracy but adds cost and delay.
+- Front: What is false positive in fraud? | Back: Legitimate transactions flagged as fraud. It hurts conversion and user trust.
+- Front: What is false negative in fraud? | Back: Fraud that is not detected. It leads to losses and chargebacks.
+- Front: What is chargeback management? | Back: Handling disputes and evidence submission. Good management reduces losses.
+- Front: What is dispute evidence? | Back: Documentation like receipts, shipping proof, and communication. Strong evidence improves win rates.
+- Front: What is representment? | Back: Responding to a chargeback with evidence. It is the main dispute process step.
+- Front: What is chargeback arbitration? | Back: Escalating disputes to network arbitration. It is costly and should be rare.
+- Front: What is a fraud threshold? | Back: The score cutoff for blocking or reviewing. It must balance losses and conversion.
+- Front: What is a fraud feedback loop? | Back: Using outcomes to retrain models. It improves detection over time.
+- Front: What is friendly fraud? | Back: Legitimate purchases claimed as fraud by cardholders. It is common and hard to detect.
+- Front: What is merchant category code (MCC)? | Back: A classification of business type. It can affect fraud rates and fees.
+- Front: What is PCI scope? | Back: The systems that handle card data. Minimizing scope reduces compliance burden.
+- Front: What is PCI compliance level? | Back: Requirements based on transaction volume. Higher volume means stricter controls.
+- Front: What is tokenization in risk? | Back: Replacing PAN with tokens. It reduces data exposure and compliance risk.
+- Front: What is chargeback ratio monitoring? | Back: Tracking chargebacks vs total transactions. Exceeding thresholds can lead to penalties.
+- Front: What is a fraud rule update? | Back: Adjusting rules based on new patterns. It must be tested to avoid harming conversion.
+- Front: What is blacklist vs whitelist? | Back: Blacklists block risky entities; whitelists allow trusted entities. Use both with care.
+- Front: What is velocity by card vs account? | Back: Limits by payment method or user account. It catches different fraud patterns.
+- Front: What is a BIN? | Back: Bank Identification Number, the first digits of a card. BIN data helps risk scoring.
+- Front: What is geo-velocity? | Back: Rapid changes in transaction location. It can indicate account takeover.
+- Front: What is account takeover? | Back: Attackers gain access to user accounts. Detection uses login and behavior signals.
+- Front: What is transaction monitoring? | Back: Real-time analysis of payment events. It enables immediate risk decisions.
+- Front: What is dispute automation? | Back: Automatically generating and submitting evidence. It improves efficiency at scale.
+- Front: What is chargeback reason analysis? | Back: Understanding why chargebacks occur. It informs product and policy changes.
+- Front: What is SCA? | Back: Strong Customer Authentication required in some regions. It adds extra user verification.
+- Front: What is a liability shift? | Back: Shifting fraud liability to another party, often via 3DS. It changes risk exposure.
+- Front: What is compliance auditing? | Back: Regular review of payment controls and processes. It ensures adherence to regulations.
+- Front: What is a fraud review queue? | Back: A list of transactions requiring manual review. It should be prioritized by risk.
+- Front: What is a fraud loss rate? | Back: Fraud losses as a percentage of volume. It measures risk effectiveness.
+- Front: What is a chargeback win rate? | Back: Percentage of disputes won. It indicates quality of evidence and process.
+- Front: What is a refund abuse pattern? | Back: Excessive refunds by certain users or items. It can indicate fraud or policy issues.
+- Front: What is a dispute SLA? | Back: Time limits for responding to chargebacks. Missing deadlines loses disputes automatically.
+- Front: What is data privacy in payments? | Back: Protecting sensitive financial data. It requires encryption and access controls.
+- Front: What is compliance with AML? | Back: Anti-money laundering rules require monitoring and reporting. It is crucial for regulated payments.
+- Front: What is a suspicious activity report? | Back: A report filed when transactions seem illicit. It is required in many jurisdictions.
+- Front: What is a risk-based authentication? | Back: Varying authentication based on risk signals. It reduces friction for low-risk users.
+- Front: What is a device reputation? | Back: A score based on historical behavior of a device. It helps detect repeat fraud.
+- Front: What is a payment policy rule? | Back: Business rules for acceptable transactions. Policies guide risk and compliance decisions.
+- Front: What is a chargeback reason code? | Back: The network-provided category for a dispute. It guides evidence and response strategy.
+- Front: What is excessive chargeback monitoring? | Back: Networks monitor chargeback rates and can penalize merchants. Keeping rates low avoids fines and restrictions.

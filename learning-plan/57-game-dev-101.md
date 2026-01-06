@@ -1,0 +1,73 @@
+# 57 Game Dev 101
+
+- Front: What is a game loop? | Back: A cycle that updates game state and renders frames. It typically runs 30 or 60 times per second.
+- Front: What is delta time? | Back: The elapsed time between frames. Use it to make movement independent of frame rate.
+- Front: What is a fixed timestep? | Back: Updating physics at a constant interval. It makes simulations stable and predictable.
+- Front: Why separate update and render? | Back: Update changes game state; render draws it. Keeping them separate avoids visual glitches.
+- Front: What is a frame rate? | Back: Frames per second (FPS). Higher FPS feels smoother but costs more CPU/GPU.
+- Front: What is a game object? | Back: An entity in the game world like a player or enemy. It has position, behavior, and components.
+- Front: What is a component system? | Back: A pattern where objects are built from reusable components. It keeps behaviors modular.
+- Front: What is a transform? | Back: Position, rotation, and scale of an object. It defines where and how the object appears.
+- Front: What is a coordinate system? | Back: A way to measure positions in the game world. 2D often uses x/y; 3D adds z.
+- Front: What is a sprite? | Back: A 2D image used to represent a character or object. It can be animated frame-by-frame.
+- Front: What is a texture atlas? | Back: A single image containing many sprites. It reduces draw calls and improves performance.
+- Front: What is a tilemap? | Back: A grid of tiles that forms a level. It simplifies building large 2D worlds.
+- Front: What is a collider? | Back: A shape used for collision detection. It can be a box, circle, or polygon.
+- Front: What is collision detection? | Back: Determining when objects overlap. It powers interactions like hits or pickups.
+- Front: What is collision response? | Back: What happens after a collision, like bounce or stop. It uses physics rules or custom logic.
+- Front: What is physics simulation? | Back: Using math to simulate motion, forces, and collisions. It creates more realistic movement.
+- Front: What is gravity in games? | Back: A constant downward acceleration applied to objects. It makes jumps and falls feel natural.
+- Front: What is velocity? | Back: The speed and direction of movement. It changes when forces or input are applied.
+- Front: What is acceleration? | Back: The rate of change of velocity. It creates smooth starts and stops.
+- Front: What is a force? | Back: A push or pull that changes motion. Example: applying force for a jump.
+- Front: What is friction? | Back: Resistance that slows motion. It prevents objects from sliding forever.
+- Front: What is restitution? | Back: The bounciness of a collision. Higher restitution means more bounce.
+- Front: What is input handling? | Back: Reading keyboard, mouse, or controller signals. Map inputs to actions like move or fire.
+- Front: What is input buffering? | Back: Storing input briefly to make controls feel responsive. Useful for combos or jumps.
+- Front: What is hit detection? | Back: Checking whether an attack overlaps a target. It can use colliders or raycasts.
+- Front: What is a raycast? | Back: A line test to detect collisions. Useful for line of sight and bullets.
+- Front: What is a camera? | Back: The view into the game world. It follows the player or sets a fixed perspective.
+- Front: What is parallax? | Back: Background layers moving at different speeds. It gives a sense of depth in 2D.
+- Front: What is a HUD? | Back: Heads-up display showing health, score, or ammo. It overlays the game view.
+- Front: What is a UI canvas? | Back: A system for rendering UI elements on top of the game. It often uses screen space.
+- Front: What is a scene? | Back: A collection of objects that represent a level or menu. Games often swap scenes between states.
+- Front: What is a game state? | Back: A mode like menu, playing, or paused. State machines help manage transitions.
+- Front: What is a finite state machine (FSM)? | Back: A simple AI model with states and transitions. Example: idle, chase, attack.
+- Front: What is pathfinding? | Back: Computing a route from point A to B while avoiding obstacles. A* is a common algorithm.
+- Front: What is A* pathfinding? | Back: A graph search that balances distance and heuristic estimates. It is fast and produces good paths.
+- Front: What is animation? | Back: Changing a sprite or model over time to show motion. It can be frame-based or skeletal.
+- Front: What is a sprite sheet? | Back: A single image with animation frames laid out in a grid. It is used for 2D animations.
+- Front: What is interpolation? | Back: Smoothly transitioning between values over time. It makes movement and animation fluid.
+- Front: What is easing? | Back: Non-linear interpolation that feels more natural. Example: ease-in and ease-out.
+- Front: What is a shader (high level)? | Back: A small program that runs on the GPU to control rendering. It affects color, lighting, and effects.
+- Front: What is a draw call? | Back: A request to the GPU to render something. Reducing draw calls improves performance.
+- Front: What is batching? | Back: Combining many objects into fewer draw calls. It is a key 2D/3D optimization.
+- Front: What is a render pipeline? | Back: The sequence of steps to draw a frame. It includes geometry processing, shading, and output.
+- Front: What is resolution? | Back: The size of the rendered image in pixels. Higher resolution looks sharper but costs more.
+- Front: What is a texture filter? | Back: How textures are sampled when scaled. Nearest-neighbor is pixelated; bilinear is smoother.
+- Front: What is a game asset? | Back: Art, audio, or data used by the game. Assets often live in a separate pipeline.
+- Front: What is a prefab? | Back: A reusable template of objects and components. It speeds up level design.
+- Front: What is a sound effect? | Back: Short audio for actions like jumps or hits. Mixing levels keeps audio balanced.
+- Front: What is background music? | Back: Longer audio that sets mood. It should loop cleanly without clicks.
+- Front: What is a trigger volume? | Back: An invisible area that fires events when entered. It enables pickups and zone transitions.
+- Front: What is a checkpoint? | Back: A saved progress point in a level. It reduces frustration when players fail.
+- Front: What is difficulty tuning? | Back: Adjusting enemy health, damage, and spawn rates. It keeps the challenge fair.
+- Front: What is a level? | Back: A designed section of gameplay with goals and obstacles. Levels structure progression.
+- Front: What is a sandbox? | Back: An open-ended space with few goals. It encourages exploration and experimentation.
+- Front: What is a tutorial? | Back: Guided introduction to mechanics. It should teach by doing, not just text.
+- Front: What is player feedback? | Back: Visual, audio, or haptic cues that confirm actions. Good feedback makes controls feel responsive.
+- Front: What is hit stop? | Back: A tiny pause on impact to emphasize hits. It adds weight and satisfaction.
+- Front: What is coyote time? | Back: A short grace period after leaving a ledge. It makes jumps feel more forgiving.
+- Front: What is input latency? | Back: The delay between input and on-screen response. Lower latency feels tighter.
+- Front: What is frame pacing? | Back: Consistent timing between frames. Good pacing matters more than raw FPS.
+- Front: What is deterministic simulation? | Back: The same inputs produce the same outputs. It helps with replays and multiplayer sync.
+- Front: What is a save system? | Back: Storing player progress to resume later. It needs versioning for future updates.
+- Front: What is debugging in games? | Back: Using logs, visual gizmos, and step-through debugging. Visual tools are especially useful.
+- Front: What is game feel? | Back: The overall tactile and visual response of controls. It is the difference between "ok" and "great".
+- Front: What is a frame budget? | Back: The time per frame, like 16.7ms for 60 FPS. All updates must fit inside it.
+- Front: Why cap frame rate? | Back: It reduces heat and power usage. It can also make gameplay more consistent.
+- Front: What is an update order? | Back: The sequence of system updates per frame, like input -> physics -> AI -> render. Order affects outcomes.
+- Front: What is a debug overlay? | Back: On-screen stats like FPS and memory. It helps tune performance while playing.
+- Front: What is a camera shake? | Back: A small screen shake to emphasize impacts. Use it sparingly for impact.
+- Front: What is a game jam? | Back: A short, intense event to build a game quickly. It teaches rapid prototyping.
+- Front: What is a prototype? | Back: A rough version to test core mechanics. It helps validate ideas before full production.

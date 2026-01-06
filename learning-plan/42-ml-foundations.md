@@ -1,0 +1,59 @@
+# 42 ML Foundations
+
+- Front: What is machine learning? | Back: Algorithms that learn patterns from data to make predictions or decisions. It reduces manual rule writing.
+- Front: What is supervised learning? | Back: Learning from labeled examples. Tasks include classification and regression.
+- Front: What is unsupervised learning? | Back: Learning patterns without labels. Tasks include clustering and dimensionality reduction.
+- Front: What is reinforcement learning? | Back: Learning by interacting with an environment and receiving rewards. It optimizes long-term outcomes.
+- Front: What is classification? | Back: Predicting a discrete label. Examples include spam detection or image categories.
+- Front: What is regression? | Back: Predicting a continuous value. Examples include price prediction or forecasting.
+- Front: What is a feature? | Back: An input variable used by a model. Feature quality often drives model performance.
+- Front: What is a label? | Back: The target output in supervised learning. Labels define the learning objective.
+- Front: What is a training set? | Back: Data used to fit model parameters. It should represent the true data distribution.
+- Front: What is a validation set? | Back: Data used to tune hyperparameters. It prevents overfitting to training data.
+- Front: What is a test set? | Back: Data used for final evaluation. It should be untouched during development.
+- Front: What is overfitting? | Back: The model memorizes training data and performs poorly on new data. Regularization and more data help.
+- Front: What is underfitting? | Back: The model is too simple to capture patterns. It has high bias and poor performance.
+- Front: What is bias-variance tradeoff? | Back: Models with low bias often have high variance, and vice versa. Balance is needed for best generalization.
+- Front: What is a baseline model? | Back: A simple reference model for comparison. It ensures improvements are meaningful.
+- Front: What is a loss function? | Back: A measure of error used to train models. Optimization minimizes loss.
+- Front: What is gradient descent? | Back: An optimization method that updates parameters in the direction of negative gradient. It is the core of many ML algorithms.
+- Front: What is learning rate? | Back: The step size in gradient descent. Too high diverges; too low is slow.
+- Front: What is a batch? | Back: A subset of training data used for one update. Batch size affects stability and speed.
+- Front: What is epoch? | Back: One full pass over the training data. Many epochs are used to converge.
+- Front: What is regularization? | Back: Techniques to reduce overfitting, like L1/L2 penalties or dropout. It improves generalization.
+- Front: What is cross-validation? | Back: Repeatedly training on subsets and validating on others. It provides robust evaluation.
+- Front: What is feature scaling? | Back: Normalizing features to comparable ranges. It improves optimization and model stability.
+- Front: What is standardization? | Back: Scaling data to zero mean and unit variance. It is common for linear models.
+- Front: What is normalization? | Back: Scaling data to a fixed range like 0 to 1. It helps in some models.
+- Front: What is a confusion matrix? | Back: A table of predicted vs actual classes. It reveals types of errors.
+- Front: What is accuracy? | Back: The fraction of correct predictions. It can be misleading for imbalanced data.
+- Front: What is precision? | Back: Correct positives divided by predicted positives. It measures false positive control.
+- Front: What is recall? | Back: Correct positives divided by actual positives. It measures false negative control.
+- Front: What is F1 score? | Back: The harmonic mean of precision and recall. It balances both for imbalanced data.
+- Front: What is ROC-AUC? | Back: A metric for ranking quality across thresholds. It is robust to class imbalance.
+- Front: What is calibration? | Back: Whether predicted probabilities match true likelihoods. It is critical for decision-making.
+- Front: What is model selection? | Back: Choosing the best model based on validation performance. It includes algorithm and hyperparameters.
+- Front: What is hyperparameter tuning? | Back: Searching for settings like depth or learning rate. It improves performance but can be expensive.
+- Front: What is feature engineering? | Back: Creating useful features from raw data. It often has large impact on performance.
+- Front: What is a pipeline? | Back: A sequence of preprocessing and modeling steps. Pipelines ensure consistent training and inference.
+- Front: What is data leakage? | Back: Using information in training that would not be available at prediction time. It inflates metrics.
+- Front: What is class imbalance? | Back: When one class is much more common. It requires special metrics or resampling.
+- Front: What is resampling? | Back: Over-sampling minority classes or under-sampling majority classes. It helps balance training data.
+- Front: What is model interpretability? | Back: Understanding why a model makes predictions. It is important for trust and compliance.
+- Front: What is linear regression? | Back: A model that fits a linear relationship between features and target. It is simple and interpretable.
+- Front: What is logistic regression? | Back: A model for binary classification using a logistic function. It outputs probabilities.
+- Front: What is a decision tree? | Back: A model that splits data by feature thresholds. Trees are interpretable but can overfit.
+- Front: What is a random forest? | Back: An ensemble of decision trees. It reduces variance and improves accuracy.
+- Front: What is gradient boosting? | Back: An ensemble that builds trees sequentially to correct errors. It is powerful but can overfit without tuning.
+- Front: What is k-means clustering? | Back: An unsupervised method that groups data into k clusters. It assumes spherical clusters.
+- Front: What is PCA? | Back: Dimensionality reduction that preserves variance. It is used for visualization and noise reduction.
+- Front: What is a neural network? | Back: A model composed of layers of weighted connections. It can learn complex nonlinear patterns.
+- Front: What is activation function? | Back: A nonlinear function like ReLU or sigmoid. It enables networks to model complex functions.
+- Front: What is overfitting in neural nets? | Back: The network memorizes training data. Regularization, dropout, and more data help.
+- Front: What is dropout? | Back: Randomly disabling units during training. It reduces overfitting by preventing co-adaptation.
+- Front: What is early stopping? | Back: Stopping training when validation performance stops improving. It prevents overfitting.
+- Front: What is model drift? | Back: Model performance declines as data changes. Monitoring and retraining are needed.
+- Front: What is inference? | Back: Using a trained model to make predictions. Inference must be fast and reliable.
+- Front: What is feature drift? | Back: Changes in feature distributions over time. It can degrade model performance.
+- Front: What is a monitoring metric for ML? | Back: Metrics like accuracy, latency, or data drift. Monitoring catches failures early.
+- Front: What is a fairness concern? | Back: Models may treat groups differently. Fairness evaluation is needed to avoid harm.

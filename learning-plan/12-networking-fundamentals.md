@@ -1,0 +1,62 @@
+# 12 Networking Fundamentals
+
+- Front: What is a network? | Back: A set of devices connected to exchange data. Networks enable communication and resource sharing.
+- Front: What is the OSI model? | Back: A 7-layer conceptual model: physical, data link, network, transport, session, presentation, application. It helps reason about protocols.
+- Front: What is the TCP/IP model? | Back: A practical 4-layer model: link, internet, transport, application. Most internet protocols map to this model.
+- Front: What is an IP address? | Back: A numeric identifier for a device on a network. IPv4 is 32 bits, IPv6 is 128 bits.
+- Front: What is a subnet? | Back: A logical division of an IP network. Subnets control routing and broadcast domains.
+- Front: What is CIDR notation? | Back: A compact way to express subnet masks, like 192.168.1.0/24. It defines the size of a network.
+- Front: What is a router? | Back: A device that forwards packets between networks. It chooses paths based on routing tables.
+- Front: What is a switch? | Back: A device that connects devices within a LAN. It forwards frames based on MAC addresses.
+- Front: What is a MAC address? | Back: A hardware identifier for network interfaces. It operates at the data link layer.
+- Front: What is ARP? | Back: Address Resolution Protocol maps IP addresses to MAC addresses on a local network. It is used before sending frames.
+- Front: What is DNS? | Back: The system that resolves domain names to IP addresses. DNS is cached at many layers for speed.
+- Front: What is a port? | Back: A logical endpoint for a service on a host. Ports allow multiple services on one IP.
+- Front: What is a socket? | Back: An endpoint for network communication defined by IP and port. Sockets can be TCP or UDP.
+- Front: What is TCP? | Back: A reliable, ordered, connection-oriented protocol. It handles retransmission and congestion control.
+- Front: What is UDP? | Back: An unreliable, connectionless protocol. It is faster for real-time or loss-tolerant use cases.
+- Front: What is the TCP handshake? | Back: SYN, SYN-ACK, ACK establishes a connection. It confirms both sides are reachable.
+- Front: What is TCP teardown? | Back: FIN and ACK packets close a connection gracefully. Proper teardown avoids resource leaks.
+- Front: What is packet loss? | Back: When packets fail to reach their destination. It increases latency due to retransmissions.
+- Front: What is latency? | Back: The time it takes for data to travel from sender to receiver. It affects user experience and system responsiveness.
+- Front: What is throughput? | Back: The amount of data transmitted per second. It is limited by bandwidth, latency, and protocol overhead.
+- Front: What is bandwidth? | Back: The maximum data rate of a link. It is the capacity, not the actual throughput.
+- Front: What is jitter? | Back: Variability in latency over time. High jitter hurts real-time audio and video.
+- Front: What is MTU? | Back: Maximum Transmission Unit, the largest packet size on a link. MTU mismatches can cause fragmentation issues.
+- Front: What is fragmentation? | Back: Splitting packets to fit MTU limits. It adds overhead and can reduce performance.
+- Front: What is congestion control? | Back: TCP algorithms that prevent network overload. It adjusts sending rate based on feedback.
+- Front: What is the slow start? | Back: TCP starts with a small window and grows quickly. It probes available capacity safely.
+- Front: What is a NAT? | Back: Network Address Translation maps private IPs to a public IP. It conserves IPv4 space and adds isolation.
+- Front: What is a firewall? | Back: A device or software that filters traffic based on rules. It protects networks from unwanted access.
+- Front: What is a load balancer? | Back: Distributes traffic across servers to improve reliability and scale. It can operate at L4 or L7.
+- Front: What is L4 vs L7 load balancing? | Back: L4 uses transport-level info like IP/port; L7 uses application data like HTTP headers.
+- Front: What is HTTP? | Back: A text-based application protocol for web communication. It is stateless and request-response.
+- Front: What is HTTPS? | Back: HTTP over TLS, providing encryption and authentication. It prevents eavesdropping and tampering.
+- Front: What is TLS? | Back: Transport Layer Security, the protocol that secures connections. It uses certificates and key exchange.
+- Front: What is a certificate? | Back: A signed document binding a public key to a domain. It enables trust in TLS connections.
+- Front: What is a CA? | Back: A Certificate Authority that issues and signs certificates. Browsers trust a set of CAs.
+- Front: What is a DNS TTL? | Back: The time a DNS record can be cached. Lower TTLs allow faster changes but increase DNS load.
+- Front: What is a proxy? | Back: An intermediary that forwards requests. Proxies can add caching, security, or access control.
+- Front: What is a reverse proxy? | Back: A proxy in front of servers that handles inbound traffic. It can terminate TLS and load balance.
+- Front: What is a CDN? | Back: A distributed network of edge servers that cache content. It improves latency and reduces origin load.
+- Front: What is keep-alive? | Back: Reusing a TCP connection for multiple HTTP requests. It reduces handshake overhead.
+- Front: What is HTTP/2? | Back: A newer HTTP version with multiplexing and header compression. It improves performance on modern browsers.
+- Front: What is HTTP/3? | Back: HTTP over QUIC, built on UDP. It reduces handshake latency and improves performance on lossy networks.
+- Front: What is QUIC? | Back: A transport protocol over UDP that provides encryption and multiplexing. It powers HTTP/3.
+- Front: What is a socket timeout? | Back: A limit on how long a connection can wait. Timeouts prevent hung requests.
+- Front: What is a retransmission? | Back: Resending lost packets to ensure reliable delivery. TCP handles this automatically.
+- Front: What is a three-way handshake for UDP? | Back: UDP has no handshake; it is connectionless. Applications must handle ordering and reliability if needed.
+- Front: What is a private IP range? | Back: IP ranges reserved for local networks, like 192.168.x.x. These are not routable on the public internet.
+- Front: What is a public IP? | Back: An address routable on the internet. Public IPs are typically provided by ISPs or cloud providers.
+- Front: What is a VPN? | Back: A secure tunnel between networks over the internet. VPNs provide privacy and access to private networks.
+- Front: What is a VLAN? | Back: A virtual LAN that segments a physical network. It separates traffic for security and management.
+- Front: What is a routing table? | Back: A list of routes that determine where packets go. Routers use it to forward traffic.
+- Front: What is ICMP? | Back: A protocol used for network diagnostics, like ping. It reports errors and reachability.
+- Front: What is ping? | Back: A tool that uses ICMP to check reachability and latency. It is a basic connectivity test.
+- Front: What is traceroute? | Back: A tool that shows the path packets take through the network. It helps diagnose routing issues.
+- Front: What is DNS caching? | Back: Storing DNS results to reduce lookup time. It can cause stale records if TTL is long.
+- Front: What is a port scan? | Back: Probing ports to discover open services. It is used for diagnostics and security testing.
+- Front: What is an ephemeral port? | Back: A temporary client-side port used for outgoing connections. Servers listen on well-known ports.
+- Front: What is NAT traversal? | Back: Techniques to allow inbound connections through NAT, like STUN or TURN. It is used in real-time apps.
+- Front: What is packet capture? | Back: Recording network traffic for analysis. Tools like tcpdump or Wireshark are used for debugging.
+- Front: What is MTTR vs MTBF? | Back: Mean time to recovery vs mean time between failures. They measure reliability and support planning.

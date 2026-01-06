@@ -1,0 +1,75 @@
+# 03 JavaScript and TypeScript Core
+
+- Front: What is JavaScript? | Back: A dynamic, interpreted language used in browsers and servers. It powers the web's interactive behavior and many backend services.
+- Front: What is TypeScript? | Back: A superset of JavaScript that adds static typing and compile-time checks. It compiles to plain JavaScript for execution.
+- Front: What is a JS engine? | Back: The runtime that parses and executes JavaScript (e.g., V8). It handles JIT compilation and garbage collection.
+- Front: Why is JS single-threaded? | Back: The language model uses one main thread for execution. Concurrency is achieved with events and async APIs instead of multiple threads.
+- Front: What is the call stack? | Back: The stack of active function calls. Deep recursion can overflow it, and long tasks block the stack.
+- Front: What is the heap in JS? | Back: The memory area where objects and functions are allocated. Garbage collection manages it automatically.
+- Front: What is the event loop? | Back: The mechanism that runs queued callbacks when the call stack is empty. It enables asynchronous behavior without threads.
+- Front: What are microtasks vs macrotasks? | Back: Microtasks (Promise handlers) run before macrotasks (timers). This affects ordering and UI responsiveness.
+- Front: What is a task queue? | Back: A queue of pending callbacks like setTimeout or I/O events. The event loop pulls tasks when the stack is clear.
+- Front: What is a closure? | Back: A function that captures variables from its outer scope. Closures enable encapsulation and callbacks with state.
+- Front: var vs let vs const? | Back: var is function-scoped and hoisted; let and const are block-scoped. const prevents reassignment, not mutation.
+- Front: What is hoisting? | Back: Declarations are moved to the top of their scope at compile time. Accessing let/const before declaration triggers TDZ errors.
+- Front: What is the temporal dead zone (TDZ)? | Back: The time between entering scope and variable declaration where access is invalid. It prevents using let/const before initialization.
+- Front: What are JavaScript primitive types? | Back: string, number, boolean, null, undefined, symbol, bigint. Primitives are immutable and compared by value.
+- Front: Why is typeof null "object"? | Back: It is a historical bug in JavaScript. You must check null explicitly to avoid surprises.
+- Front: What is NaN? | Back: "Not a Number" is a numeric value representing invalid math. NaN is not equal to itself, so use Number.isNaN.
+- Front: What is undefined vs null? | Back: undefined means a value was not set; null is an explicit empty value. Use null when you intentionally mean "no value".
+- Front: == vs ===? | Back: == allows type coercion; === requires type and value match. Use === to avoid surprising comparisons.
+- Front: What is truthy/falsy? | Back: Values like 0, "", null, undefined, NaN are falsy; others are truthy. This matters in conditionals.
+- Front: What is type coercion? | Back: Automatic conversion between types, like "5" * 2 -> 10. Coercion is powerful but can produce confusing results.
+- Front: What is a template literal? | Back: A string using backticks with interpolation like `${x}`. It supports multi-line strings and clearer formatting.
+- Front: What is a string immutability? | Back: Strings cannot be changed in place; operations create new strings. This affects performance in tight loops.
+- Front: What is an array in JS? | Back: An ordered list with numeric indices and dynamic size. Arrays have rich methods like map, filter, reduce.
+- Front: What does map do? | Back: It transforms each element and returns a new array. It is useful for pure, readable transformations.
+- Front: What does filter do? | Back: It keeps elements that satisfy a predicate. It is useful for creating subsets without mutation.
+- Front: What does reduce do? | Back: It folds an array into a single value with an accumulator. It can express sums, counts, and grouped data.
+- Front: What is an object? | Back: A key-value collection used for structured data. Object keys are strings or symbols.
+- Front: What is a prototype? | Back: The object another object inherits from. Prototype chains provide shared methods and inheritance.
+- Front: What is prototype inheritance? | Back: Objects inherit properties through the prototype chain. This differs from class-based inheritance but achieves reuse.
+- Front: What is `this`? | Back: A dynamic reference set by how a function is called. It can be confusing; arrow functions capture lexical this.
+- Front: Arrow function vs function? | Back: Arrow functions do not have their own `this` or `arguments`. They are often used for callbacks.
+- Front: What is a module? | Back: A file with its own scope that exports and imports values. Modules organize code and manage dependencies.
+- Front: CommonJS vs ES Modules? | Back: CommonJS uses require/module.exports; ES Modules use import/export. Node supports both with different rules.
+- Front: What is JSON? | Back: A text format for structured data based on objects and arrays. JSON.parse and JSON.stringify convert between text and objects.
+- Front: What is a Promise? | Back: An object representing a future value. It has states: pending, fulfilled, rejected.
+- Front: Why use async/await? | Back: It makes promise-based code read like synchronous code. It improves readability and error handling.
+- Front: What is a callback? | Back: A function passed to be called later. Too many nested callbacks lead to "callback hell".
+- Front: What is the event loop impact on UI? | Back: Long tasks block rendering and input. Breaking work into smaller tasks keeps the UI responsive.
+- Front: What is a timer (setTimeout)? | Back: A scheduling function that queues a callback after a delay. The delay is a minimum, not a guarantee.
+- Front: What is a race in async code? | Back: The result depends on timing of async operations. You must coordinate with Promise.all or explicit ordering.
+- Front: How does error handling work with Promises? | Back: Use .catch or try/catch with async/await. Unhandled rejections can crash processes.
+- Front: What is an exception? | Back: A runtime error that unwinds the call stack until caught. Use try/catch to recover or add context.
+- Front: What is strict mode? | Back: A safer subset of JavaScript with stricter rules. It prevents silent errors like implicit globals.
+- Front: What is the global object? | Back: In browsers it is window; in Node it is global. Avoid relying on globals to keep code testable.
+- Front: What is a symbol? | Back: A unique primitive used as object keys. Symbols avoid key collisions in shared objects.
+- Front: What is BigInt? | Back: A numeric type for integers beyond Number range. It cannot mix directly with Number without conversion.
+- Front: What is destructuring? | Back: A syntax to unpack arrays or objects into variables. It reduces boilerplate for extracting fields.
+- Front: What is spread/rest? | Back: Spread expands arrays or objects; rest gathers remaining items. It is used for copying and variadic functions.
+- Front: What is immutability in JS? | Back: Many APIs return new objects instead of mutating existing ones. This makes state changes easier to track.
+- Front: What is deep vs shallow copy? | Back: Shallow copies share nested references; deep copies clone nested data. Bugs happen when you assume a deep copy.
+- Front: What is a class in JS? | Back: Syntactic sugar over prototypes for constructor and methods. It does not change the underlying prototype model.
+- Front: What is a getter/setter? | Back: Methods that run when a property is accessed or assigned. They can enforce invariants but should be predictable.
+- Front: What is a map vs object? | Back: Map preserves insertion order and allows non-string keys. Objects are simpler but have prototype pitfalls.
+- Front: What is a Set? | Back: A collection of unique values. It is handy for deduping and fast membership checks.
+- Front: What is a WeakMap/WeakSet? | Back: Collections that do not prevent garbage collection of keys. They are useful for private data and caches.
+- Front: What is a bundle? | Back: A combined file of JS and dependencies for the browser. Bundlers reduce load time and handle modules.
+- Front: What is transpilation? | Back: Converting code to a different version of JS for compatibility. TypeScript and Babel are common tools.
+- Front: What does tsconfig.json do? | Back: It configures the TypeScript compiler. Options control strictness, target JS version, and module output.
+- Front: What is type inference in TS? | Back: The compiler deduces types from usage. This reduces annotations while keeping safety.
+- Front: What is a type annotation? | Back: An explicit type like `let x: number`. It documents intent and catches mismatches.
+- Front: Interface vs type alias? | Back: Interfaces are extendable and mergeable; type aliases are more flexible for unions and intersections.
+- Front: What is a union type? | Back: A type that can be one of several options, like `string | number`. It models real-world variability.
+- Front: What is an intersection type? | Back: A type that combines multiple requirements, like A & B. It is useful for mixing capabilities.
+- Front: What is type narrowing? | Back: Refining a union type based on checks like `typeof` or `in`. It gives safe access to specific members.
+- Front: What is `any` in TS? | Back: A type that disables type checking. It is an escape hatch but should be avoided.
+- Front: What is `unknown` in TS? | Back: A safe top type that requires checks before use. It is better than `any` for external data.
+- Front: What is `never` in TS? | Back: A type for values that never occur. It is used to ensure exhaustive checks in switches.
+- Front: What are generics? | Back: Types with parameters, like `Array<T>`. They enable reusable, type-safe abstractions.
+- Front: What is a type guard? | Back: A function or check that narrows types at runtime. It improves safety when dealing with unknown data.
+- Front: What is structural typing? | Back: Types are compatible based on shape, not explicit inheritance. This is a core TypeScript concept.
+- Front: What is DOM? | Back: The Document Object Model is the tree of elements in a web page. JS interacts with it to manipulate UI.
+- Front: What is event bubbling? | Back: Events propagate up the DOM tree from the target. It enables event delegation patterns.
+- Front: What is a memory leak in JS? | Back: Objects stay referenced and cannot be collected. Global references and forgotten event handlers are common causes.

@@ -1,0 +1,66 @@
+# 59 Crypto 101
+
+- Front: What is cryptography? | Back: Techniques for securing information and communication. It covers confidentiality, integrity, and authenticity.
+- Front: What is symmetric encryption? | Back: The same key encrypts and decrypts. It is fast and used for bulk data.
+- Front: What is asymmetric encryption? | Back: Uses a public/private key pair. It enables secure key exchange and signatures.
+- Front: What is a hash function? | Back: A one-way function that maps data to a fixed-size digest. Good hashes are fast and collision-resistant.
+- Front: What is a collision? | Back: Two different inputs produce the same hash. Strong hashes make collisions extremely unlikely.
+- Front: What is preimage resistance? | Back: It should be infeasible to recover input from a hash. This protects data integrity.
+- Front: What is a digital signature? | Back: A cryptographic proof that a message was signed by a private key. It ensures authenticity and integrity.
+- Front: What is a MAC? | Back: A message authentication code using a shared secret. It proves message integrity between two parties.
+- Front: What is key exchange? | Back: A method to agree on a shared secret over an insecure channel. Diffie-Hellman is a classic example.
+- Front: What is Diffie-Hellman? | Back: A protocol for securely deriving a shared secret. It relies on hard math problems like discrete log.
+- Front: What is RSA? | Back: An asymmetric encryption and signature scheme. It is slower and less common than ECC in modern systems.
+- Front: What is elliptic curve cryptography (ECC)? | Back: A family of asymmetric algorithms using elliptic curves. It offers strong security with smaller keys.
+- Front: What is AES? | Back: A widely used symmetric cipher. It is fast and hardware-accelerated on many devices.
+- Front: What is a nonce? | Back: A number used once to ensure uniqueness. Nonces prevent replay attacks in encryption.
+- Front: What is an IV? | Back: An initialization vector that randomizes encryption. It should be unique and sometimes random.
+- Front: What is TLS? | Back: Transport Layer Security encrypts network traffic. It uses certificates and key exchange under the hood.
+- Front: What is a certificate? | Back: A signed document that binds a public key to an identity. Browsers use it to trust websites.
+- Front: What is a CA? | Back: A certificate authority that signs certificates. Trust in CAs is the foundation of HTTPS.
+- Front: What is a man-in-the-middle attack? | Back: An attacker intercepts and alters communications. TLS mitigates this by verifying identities.
+- Front: What is randomness in crypto? | Back: High-quality randomness is required for keys and nonces. Weak randomness breaks security.
+- Front: What is key length? | Back: The size of a key in bits. Longer keys are harder to brute-force.
+- Front: What is brute force? | Back: Trying every possible key until one works. Strong key sizes make this impractical.
+- Front: What is key management? | Back: Securely generating, storing, rotating, and revoking keys. It is often harder than the crypto itself.
+- Front: What is a hardware security module (HSM)? | Back: A device that stores keys securely and performs cryptographic operations. It reduces key exposure.
+- Front: What is public key infrastructure (PKI)? | Back: The system of certificates, CAs, and policies used to manage keys. PKI enables secure identity at scale.
+- Front: What is salting? | Back: Adding random data to passwords before hashing. It prevents rainbow table attacks.
+- Front: What is key stretching? | Back: Making password hashing slower with algorithms like bcrypt or Argon2. It reduces brute force success.
+- Front: What is an HMAC? | Back: A keyed hash for integrity and authentication. It is widely used in APIs and protocols.
+- Front: What is a secure hash for passwords? | Back: Use Argon2, bcrypt, or scrypt. Do not use fast hashes like SHA-256 alone.
+- Front: What is symmetric encryption used for in practice? | Back: Encrypting files, databases, and network payloads. It is usually paired with asymmetric key exchange.
+- Front: What is asymmetric encryption used for? | Back: Exchanging keys and verifying identities. It is too slow for large data.
+- Front: What is signing vs encryption? | Back: Signing proves who sent a message; encryption hides its contents. You often use both.
+- Front: What is integrity? | Back: Assurance that data was not altered. Hashes and signatures provide integrity.
+- Front: What is authenticity? | Back: Assurance that data came from who it claims. Signatures and MACs provide authenticity.
+- Front: What is confidentiality? | Back: Keeping data secret from unauthorized parties. Encryption provides confidentiality.
+- Front: What is a replay attack? | Back: Re-sending a valid message to cause harm. Nonces and timestamps mitigate it.
+- Front: What is key rotation? | Back: Periodically replacing keys to limit damage if compromised. It requires careful rollout.
+- Front: What is forward secrecy? | Back: Past sessions stay secure even if long-term keys are exposed. TLS with ephemeral keys provides this.
+- Front: What is a cipher mode? | Back: A method for applying a block cipher, like CBC or GCM. GCM provides authenticated encryption.
+- Front: What is authenticated encryption? | Back: Encryption that also guarantees integrity, like AES-GCM. It prevents tampering and padding attacks.
+- Front: What is padding? | Back: Adding bytes so data fits a block size. Incorrect padding handling can cause vulnerabilities.
+- Front: What is a side-channel attack? | Back: Extracting secrets from timing or power usage. Constant-time implementations reduce risk.
+- Front: What is constant-time code? | Back: Code that runs in the same time regardless of inputs. It helps prevent timing attacks.
+- Front: What is key derivation? | Back: Deriving multiple keys from a single secret using KDFs. It avoids reusing raw keys.
+- Front: What is a KDF? | Back: A key derivation function like HKDF. It expands or strengthens key material.
+- Front: What is base64? | Back: An encoding for binary data, not encryption. It is often used to transmit keys safely.
+- Front: What is a checksum? | Back: A simple integrity check, not cryptographic. It detects random errors, not attacks.
+- Front: What is threat modeling in crypto? | Back: Defining attackers and goals before choosing algorithms. It prevents over- or under-engineering.
+- Front: What is "don't roll your own crypto"? | Back: Use vetted libraries and protocols. Custom crypto implementations are easy to break.
+- Front: What is key escrow? | Back: A third party holds a copy of a key. It can aid recovery but creates trust risks.
+- Front: What is secure storage on a device? | Back: Use Keychain or secure enclaves where available. Avoid storing secrets in plain files.
+- Front: What is a secure enclave? | Back: Hardware that isolates key operations. It reduces exposure to software attacks.
+- Front: What is an API signature? | Back: A signed request (often HMAC) that proves the sender knows a secret. It prevents tampering and replay.
+- Front: What is time-based validation? | Back: Using timestamps to prevent replay. The server rejects requests outside a time window.
+- Front: What is a nonce reuse problem? | Back: Reusing a nonce can break encryption security. Always generate unique nonces.
+- Front: Why are random number generators critical? | Back: Weak RNGs create predictable keys. Use cryptographic RNGs provided by the OS.
+- Front: What is key compromise? | Back: When a secret key leaks. Incident response should include rotation and revocation.
+- Front: What is a cryptographic primitive? | Back: A basic building block like a hash or cipher. Protocols combine primitives to solve real problems.
+- Front: What is a protocol? | Back: A defined sequence of cryptographic steps. Correct protocols are as important as strong primitives.
+- Front: What is an attack surface in crypto? | Back: All places secrets can leak, including logs and crash dumps. Reduce exposure by design.
+- Front: What is secure key storage on servers? | Back: Use HSMs or key management services. Avoid environment variables or code-based secrets.
+- Front: What is key revocation? | Back: Invalidating a key or certificate after compromise. It requires distribution of revocation status.
+- Front: What is certificate pinning risk? | Back: It can break connectivity if certificates rotate. It must be managed carefully.
+- Front: What is perfect forward secrecy in TLS? | Back: Using ephemeral keys so captured traffic stays safe later. It is a modern TLS default.
