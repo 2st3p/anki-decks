@@ -1,0 +1,55 @@
+What is information retrieval?	The field of finding relevant documents for a query. Search engines are practical IR systems.	
+What is an inverted index?	A mapping from terms to the list of documents containing them. It is the core data structure for text search.	
+What is a posting list?	The list of document ids for a term, often with positions. It enables fast lookup and ranking.	
+What is tokenization?	Splitting text into tokens or terms. It affects what can be matched in search.	
+What is normalization?	Standardizing text by lowercasing, removing punctuation, etc. It improves matching consistency.	
+What is stemming?	Reducing words to their root form, like "running" to "run". It improves recall but can hurt precision.	
+What is lemmatization?	Mapping words to dictionary forms using linguistic rules. It is more accurate but slower than stemming.	
+What are stop words?	Common words like "the" or "and" removed from indexing. They reduce index size but may impact meaning.	
+What is term frequency (TF)?	How often a term appears in a document. More occurrences can indicate relevance.	
+What is inverse document frequency (IDF)?	A measure of how rare a term is across documents. Rare terms are more informative.	
+What is TF-IDF?	A weighting scheme combining TF and IDF. It boosts rare but frequent-in-doc terms.	
+What is a query?	The user input to search. Queries are analyzed like documents for matching.	
+What is a document in search?	The unit of retrieval, like a web page or article. It has fields used for ranking.	
+What is a fielded index?	Indexing document fields separately (title, body). It enables field-specific ranking and boosts.	
+What is a ranking function?	A formula that scores documents for relevance. Higher scores rank higher.	
+What is BM25?	A popular ranking function that improves on TF-IDF with length normalization. It is a baseline for many systems.	
+What is term proximity?	How close query terms are in a document. Closer terms often indicate higher relevance.	
+What is phrase search?	Matching terms in exact order. It uses positions in the index.	
+What is boolean search?	Using AND/OR/NOT operators. It gives users precise control but can be complex.	
+What is query expansion?	Adding related terms to a query. It improves recall but may reduce precision.	
+What is synonym handling?	Treating different words as equivalent. It improves recall for varied vocabulary.	
+What is autocomplete?	Suggesting queries as the user types. It relies on prefix matching and popularity.	
+What is spelling correction?	Fixing typos in queries. It improves user success for misspellings.	
+What is a search result snippet?	A short text preview showing query matches. It helps users judge relevance.	
+What is precision?	The fraction of retrieved results that are relevant. High precision means fewer irrelevant results.	
+What is recall?	The fraction of relevant results that are retrieved. High recall means fewer misses.	
+What is F1 score?	The harmonic mean of precision and recall. It balances both in one metric.	
+What is a relevance judgment?	A labeled assessment of whether a result matches a query. It is used for evaluation and training.	
+What is a query log?	A record of user searches and clicks. It provides data for improvements and ranking.	
+What is click-through rate (CTR)?	The fraction of results clicked. It is a behavioral signal for relevance.	
+What is position bias?	Users click higher results more, even if not relevant. It complicates interpretation of clicks.	
+What is a ranking pipeline?	Multiple stages to retrieve, score, and rerank results. It balances speed and quality.	
+What is candidate generation?	The first stage that retrieves a large set of possible results. It must be fast.	
+What is reranking?	A slower, more accurate model that reorders top candidates. It improves relevance for visible results.	
+What is indexing pipeline?	The process of ingesting, parsing, and indexing documents. It determines freshness and quality.	
+What is document freshness?	How up-to-date indexed content is. Freshness affects relevance for news and trends.	
+What is pagination in search?	Splitting results into pages. Deep pages often have lower relevance and higher cost.	
+What is duplicate detection?	Identifying near-identical documents. It improves diversity and reduces redundancy.	
+What is result diversification?	Ensuring results cover different intents or sources. It improves user satisfaction.	
+What is a relevance model?	A model that estimates how relevant a document is to a query. It can be heuristic or learned.	
+What is a relevance feature?	An input to ranking like TF-IDF score or click history. Features drive scoring.	
+What is a scoring function?	A function that combines features into a relevance score. It defines ranking behavior.	
+What is an index segment?	A part of the index that can be merged or updated. Segments help manage updates efficiently.	
+What is an index merge?	Combining smaller index segments into larger ones. It improves search speed.	
+What is compression in indexes?	Reducing index size to fit in memory or disk. It improves IO performance.	
+What is query latency?	The time to return results. It must be low for good user experience.	
+What is tail latency in search?	Slowest queries dominate p95/p99. It affects perceived quality and reliability.	
+What is caching in search?	Storing frequent query results. It reduces latency and load for popular queries.	
+What is a search schema?	Definitions of fields, types, and analyzers. It drives indexing and query parsing.	
+What is an analyzer?	A component that tokenizes and normalizes text. Analyzer choice affects match quality.	
+What is a stopword filter?	A filter that removes common words. It reduces index size but can remove meaning.	
+What is query parsing?	Translating user input into structured search expressions. It includes operators and field boosts.	
+What is a field boost?	A weight that increases importance of a field like title. It improves ranking relevance.	
+What is a ranking evaluation set?	A set of queries with labeled relevance. It is used to measure improvements.	
+What is offline evaluation?	Measuring ranking quality using labeled data. It is faster but may not match user behavior.	

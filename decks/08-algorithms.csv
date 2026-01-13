@@ -1,0 +1,62 @@
+What is an algorithm?	A step-by-step procedure to solve a problem. Algorithms must be correct, efficient, and terminate.	
+What is algorithm correctness?	Proof that the algorithm always produces the right output. Correctness is more important than speed.	
+What is time complexity?	How runtime grows with input size. Big-O gives a high-level growth rate.	
+What is space complexity?	How memory usage grows with input size. Space matters for large datasets and systems limits.	
+What is a brute-force algorithm?	A direct approach that tries all possibilities. It is simple but often too slow.	
+What is divide and conquer?	Split a problem into smaller parts, solve them, and combine results. Examples include mergesort and quicksort.	
+What is recursion in algorithms?	An algorithm that calls itself on smaller inputs. It is natural for trees and divide-and-conquer.	
+What is a base case?	The smallest input where the answer is known. Missing base cases cause infinite recursion.	
+What is a greedy algorithm?	It makes the best local choice at each step. Greedy solutions are fast but not always correct.	
+What is dynamic programming?	It solves overlapping subproblems and reuses results. It trades memory for speed.	
+What is memoization?	Caching results of function calls to avoid recomputation. It is a top-down DP technique.	
+What is tabulation?	Building a table bottom-up for DP. It is often more iterative and memory-friendly.	
+What is a loop invariant?	A condition that stays true throughout a loop. It is used to prove correctness.	
+What is a stable sort?	A sort that preserves the order of equal elements. Stability matters when sorting by multiple keys.	
+What is bubble sort?	A simple O(n^2) sort that swaps adjacent elements. It is mostly used for teaching.	
+What is selection sort?	Finds the minimum element and places it at the front repeatedly. It is O(n^2) and in-place.	
+What is insertion sort?	Builds a sorted list by inserting items into the right position. It is good for small or nearly sorted data.	
+What is mergesort?	Divide and conquer sort with O(n log n) time and O(n) extra space. It is stable and predictable.	
+What is quicksort?	Partition around a pivot and recurse. It is fast on average but can be O(n^2) in the worst case.	
+What is heapsort?	Uses a heap to sort in O(n log n) time. It is in-place but not stable.	
+What is counting sort?	Uses counts of keys for linear-time sorting when key range is small. It is not comparison-based.	
+What is radix sort?	Sorts by digits or characters from least to most significant. It is linear-time for fixed-length keys.	
+What is linear search?	Scan elements one by one. It is O(n) and works on unsorted data.	
+What is binary search?	Search by halving a sorted array. It is O(log n) but requires sorted input.	
+What is BFS?	Breadth-first search explores neighbors level by level. It finds shortest paths in unweighted graphs.	
+What is DFS?	Depth-first search explores as far as possible before backtracking. It is used for connectivity and topological order.	
+What is Dijkstra's algorithm?	Finds shortest paths with non-negative weights. It uses a priority queue for efficiency.	
+What is Bellman-Ford?	Finds shortest paths even with negative weights. It is slower but more general.	
+What is Floyd-Warshall?	Computes all-pairs shortest paths in O(n^3). It is useful for dense graphs.	
+What is topological sort?	Orders nodes in a DAG so edges go forward. It is used for scheduling and dependencies.	
+What is a minimum spanning tree?	A subset of edges that connects all nodes with minimum total weight. Algorithms include Kruskal and Prim.	
+What is Kruskal's algorithm?	Sort edges and add them if they do not form a cycle. It uses union-find for efficiency.	
+What is Prim's algorithm?	Grows the MST from a start node using a priority queue. It is efficient for dense graphs.	
+What is a shortest path tree?	A tree of shortest paths from a source to all nodes. Dijkstra builds this for non-negative weights.	
+What is a sliding window?	A technique that maintains a range over data to optimize repeated work. It is common in array and string problems.	
+What is two-pointer technique?	Use two indices moving at different speeds to scan arrays. It is useful for sorted data and partitions.	
+What is divide-and-conquer recurrence?	A formula describing the runtime of recursive splits, e.g., T(n) = 2T(n/2) + n. The Master Theorem solves it.	
+What is backtracking?	Explore solutions and undo choices when they fail. It is used for permutations and constraint problems.	
+What is branch and bound?	A search technique that prunes paths using bounds. It reduces work in optimization problems.	
+What is a greedy exchange argument?	A proof that a greedy choice can be swapped with an optimal solution. It shows greedy correctness.	
+What is a DP state?	A representation of a subproblem. Good state design is critical for DP success.	
+What is a DP transition?	The rule that builds a state from smaller states. It encodes the problem's structure.	
+What is BFS vs DFS tradeoff?	BFS finds shortest paths in unweighted graphs; DFS uses less memory but does not guarantee shortest paths.	
+What is a heuristic?	A rule of thumb to guide search. Heuristics can speed up algorithms but may sacrifice guarantees.	
+What is A* search?	A shortest-path algorithm using heuristics. It is optimal if the heuristic is admissible.	
+What is hashing used for in algorithms?	Fast lookup and deduping with average O(1). Hashing enables efficient frequency counts and caching.	
+What is a rolling hash?	A hash that can be updated as a window slides. It is used in string search like Rabin-Karp.	
+What is KMP?	Knuth-Morris-Pratt string search uses a prefix table to avoid re-checking. It runs in O(n + m).	
+What is a prefix function?	For each position, it stores the length of the longest proper prefix that is also a suffix. It powers KMP.	
+What is a suffix array?	A sorted array of all suffixes of a string. It enables fast substring queries.	
+What is a suffix tree?	A compressed trie of all suffixes. It supports fast pattern matching at higher memory cost.	
+What is randomized algorithm?	An algorithm that uses randomness to simplify or speed up computation. It can give probabilistic guarantees.	
+What is amortized analysis?	It averages expensive operations over many operations. It explains why some structures are efficient in practice.	
+What is a monotonic stack?	A stack that keeps elements in sorted order. It solves next greater element and span problems.	
+What is a monotonic queue?	A deque that maintains sorted order for sliding window maxima. It provides O(n) window processing.	
+What is the principle of optimality?	Optimal substructure means an optimal solution contains optimal sub-solutions. DP relies on this property.	
+What is a reduction?	Transform one problem into another to reuse a known algorithm. Reductions show hardness or equivalence.	
+What is NP-completeness?	A class of problems that are verifiable quickly but not known to be solvable quickly. It guides expectations on algorithm feasibility.	
+What is approximation algorithm?	An algorithm that returns near-optimal solutions with guarantees. It is used for NP-hard problems.	
+What is divide and conquer on arrays?	Splitting the array and combining results, like in mergesort. It often reduces O(n^2) to O(n log n).	
+What is greedy vs DP rule?	Greedy works when local choices lead to global optimum; DP works when choices overlap and must be optimized globally.	
+What is memoization table size?	It depends on the number of unique states. Bad state design can make DP too large to run.	

@@ -1,0 +1,63 @@
+What is async/await in Swift?	A concurrency model for writing asynchronous code that looks synchronous. It replaces many callback-based patterns.	
+What is GCD?	Grand Central Dispatch is a low-level concurrency API. It manages queues for background work and UI updates.	
+What is an OperationQueue?	A higher-level queue with dependencies and cancellation. It is useful for complex workflows.	
+Why must UI work stay on the main thread?	UIKit and SwiftUI are not thread-safe. Updating UI off the main thread can crash.	
+What is structured concurrency?	Child tasks are scoped to a parent task. This makes cancellation and error propagation predictable.	
+What is task cancellation?	An async task can be cancelled to stop work early. Always check `Task.isCancelled` in long loops.	
+What is URLSessionConfiguration?	Settings for timeouts, caching, cookies, and headers. Use it to tailor network behavior.	
+What is a retry strategy?	Controlled re-requests after failure using backoff and jitter. It improves reliability without overload.	
+What is exponential backoff?	Increasing delays between retries, like 1s, 2s, 4s. It helps services recover.	
+What is URL caching?	Storing HTTP responses for reuse. It can be configured per request with cache policies.	
+What is JSON decoding error handling?	Use `do/try/catch` to surface parsing failures. Include the raw payload in logs for debugging.	
+What is Keychain?	Secure storage for secrets like tokens. It is encrypted and backed by device security.	
+What is UserDefaults good for?	Small preferences and settings. It is not secure and not ideal for large data.	
+What is Core Data?	Apple's object graph and persistence framework. It is good for structured local storage.	
+What is SQLite in iOS?	A lightweight database engine. You can use it directly or through wrappers.	
+What is file-based caching?	Persisting data to disk as files. Useful for images or large blobs.	
+What is offline-first?	Designing apps to work without a network and sync later. It improves resilience on mobile.	
+What is conflict resolution on sync?	Rules to merge local and server changes. Common approaches are last-write-wins or server-authoritative.	
+What is background fetch?	iOS allows limited background updates on a schedule. It is not guaranteed and should be lightweight.	
+What are background tasks?	APIs to complete short work when the app goes to the background. They are time-limited.	
+What is a background mode entitlement?	A permission to run certain tasks in the background, like audio or location. Apple reviews these carefully.	
+What are push notifications?	Server-triggered messages delivered by APNs. They can wake the app or show alerts.	
+What is a device token?	A unique identifier from APNs to address a device. It changes and must be refreshed.	
+What are silent pushes?	Notifications that wake the app without showing UI. Useful for background updates.	
+What is notification handling?	Implementing delegate methods to process notifications. You can route users to deep links.	
+What is a deep link?	A URL that opens a specific screen in the app. Use it for notifications and marketing campaigns.	
+What are universal links?	HTTP links that open your app if installed. They are safer than custom URL schemes.	
+What is an app extension?	A mini app that runs in other contexts, like Share extensions or widgets. It has separate lifecycle constraints.	
+What is a widget?	A small home-screen surface showing glanceable info. It uses a timeline-based update model.	
+What is an app group?	A shared container for data between the app and its extensions. Use it for widget data.	
+What is App Transport Security (ATS)?	iOS policy that requires HTTPS by default. Exceptions must be explicitly declared.	
+What is certificate pinning?	Restricting HTTPS to known server certificates. It improves security but complicates rotations.	
+What is accessibility in depth?	Support for VoiceOver, dynamic type, and high contrast. It improves usability and compliance.	
+What is dynamic type?	Automatic font scaling based on user preferences. It requires adaptive layouts.	
+What is battery impact?	Background work, GPS, and high refresh rates drain battery. Optimize to respect user device health.	
+What is energy profiling?	Measuring CPU, GPU, and network usage in Instruments. It helps find battery drains.	
+What is memory profiling?	Detecting leaks and large allocations. Instruments and Xcode memory graphs help.	
+What is a retain cycle?	Strong reference loops that prevent deallocation. Use `weak self` in closures.	
+What is image caching?	Storing decoded images to avoid repeat work. Use in-memory and disk caches carefully.	
+What is lazy loading?	Loading data only when needed, such as when a cell appears. It improves perceived performance.	
+What is pagination?	Loading data in chunks rather than all at once. It reduces memory and bandwidth usage.	
+What is diffable data source?	A UIKit API for applying list changes safely with animations. It reduces update bugs.	
+What is Combine?	Apple's reactive framework for streams of values. It integrates with SwiftUI for state updates.	
+What is a debounce?	Waiting for input to stop before acting. It reduces network calls in search fields.	
+What is throttling?	Limiting actions to a max rate. It protects APIs and keeps UI responsive.	
+What is feature flagging?	Toggling features remotely or per user. It enables safe rollouts and A/B tests.	
+What is remote config?	Server-controlled settings for the app. It allows rapid changes without app updates.	
+What is analytics instrumentation?	Logging events and properties for user behavior. Keep event names consistent and privacy-safe.	
+What is crash reporting?	Capturing crashes with symbols and breadcrumbs. It speeds up production debugging.	
+What is symbolication?	Converting memory addresses to readable stack traces. It requires dSYM files.	
+What is build configuration?	Settings like Debug vs Release. Release builds are optimized and should be profiled.	
+What is code size optimization?	Removing unused code and assets. Smaller apps load faster and update quicker.	
+What is state restoration?	Returning users to their last screen after a relaunch. It improves continuity.	
+What is security for local data?	Encrypt sensitive data and use the Keychain. Avoid storing secrets in UserDefaults.	
+What is app review risk?	Apple rejects apps for policy violations or unstable behavior. Read guidelines before release.	
+What is TestFlight?	Apple's beta distribution system. It lets you test with internal and external users.	
+What is CI for iOS?	Automated builds and tests on each commit. It catches regressions early.	
+Why use UI tests?	They validate flows end-to-end on real UI. They are slower but catch integration bugs.	
+What is localization QA?	Verifying layouts and strings across languages. Text expansion can break layouts.	
+What is accessibility QA?	Checking VoiceOver order and tap targets. It ensures usability for all users.	
+What is cold start time?	Time from launch to usable UI. Optimize by deferring non-critical work.	
+What is caching API responses?	Store responses to reduce latency and offline failures. Invalidate on schema changes.	
+What is data migration?	Handling changes to local storage schemas. Plan migration logic before shipping updates.	

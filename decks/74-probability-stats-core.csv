@@ -1,0 +1,69 @@
+What is a random variable?	A variable that takes values based on chance. It can be discrete or continuous.	
+What is a probability distribution?	A function describing the likelihood of outcomes. Examples include normal and binomial.	
+What is expected value?	The long-run average outcome. It is a weighted average of all possible values.	
+What is variance?	A measure of spread around the mean. Higher variance means more variability.	
+What is standard deviation?	The square root of variance. It is in the same units as the data.	
+What is covariance?	A measure of how two variables move together. It is used in correlation.	
+What is correlation?	A normalized measure of linear relationship between two variables. It ranges from -1 to 1.	
+What is a Bernoulli distribution?	A distribution for a single yes/no outcome. It has parameter p for success.	
+What is a binomial distribution?	The number of successes in n independent Bernoulli trials. It models counts like clicks.	
+What is a geometric distribution?	The number of trials until the first success. It models "time to first event".	
+What is a Poisson distribution?	The number of events in a fixed interval. It models rare events like arrivals.	
+What is a uniform distribution?	All outcomes are equally likely. It is a simple baseline model.	
+What is a normal distribution?	A bell-shaped distribution defined by mean and variance. Many natural processes approximate it.	
+What is the law of large numbers?	The average of many samples approaches the expected value. It justifies long-run averages.	
+What is the central limit theorem?	The sum of many independent variables tends to a normal distribution. It enables many statistical tests.	
+What is a sample?	A subset of data drawn from a population. Sampling introduces uncertainty.	
+What is a population?	The full set of outcomes or items of interest. Samples estimate population properties.	
+What is a parameter?	A true population value like mean or variance. We estimate parameters from data.	
+What is a statistic?	A quantity computed from a sample. It is used to estimate parameters.	
+What is a sample mean?	The average of sample values. It estimates the population mean.	
+What is a sample variance?	The variance computed from a sample. It estimates population variance.	
+What is an estimator?	A rule for calculating a parameter from data. Good estimators are unbiased and consistent.	
+What is bias in an estimator?	Systematic deviation from the true value. Unbiased estimators have zero bias.	
+What is consistency?	An estimator converges to the true value as sample size grows. It is a key property.	
+What is a confidence interval?	A range that likely contains the true parameter. It expresses uncertainty.	
+What is hypothesis testing?	A method for evaluating claims with data. It compares a null and alternative hypothesis.	
+What is a null hypothesis?	The default assumption, often "no effect." Tests seek evidence against it.	
+What is a p-value?	The probability of observing data as extreme as seen if the null is true. Smaller p-values suggest evidence.	
+What is significance level?	The threshold for rejecting the null, like 0.05. It sets the false positive rate.	
+What is a Type I error?	Rejecting a true null (false positive). Its rate is alpha.	
+What is a Type II error?	Failing to reject a false null (false negative). Its rate is beta.	
+What is statistical power?	The probability of detecting a real effect. Higher power reduces Type II errors.	
+What is a t-test?	A test for comparing means. It is used for small samples when variance is unknown.	
+What is a chi-square test?	A test for categorical data independence. It compares observed vs expected counts.	
+What is ANOVA?	Analysis of variance compares means across multiple groups. It generalizes t-tests.	
+What is a confidence level?	The long-run proportion of intervals that contain the true value. Common levels are 95% or 99%.	
+What is a z-score?	The number of standard deviations from the mean. It standardizes values.	
+What is a percentile?	The value below which a percentage of data falls. It describes distribution shape.	
+What is a quantile?	A cut point that divides data into equal-sized groups. Quartiles are common quantiles.	
+What is a cumulative distribution function (CDF)?	The probability a variable is less than or equal to a value. It fully defines a distribution.	
+What is a probability mass function (PMF)?	The probability of each value for a discrete variable. It sums to 1.	
+What is a probability density function (PDF)?	A function whose area gives probability for continuous variables. It can exceed 1 in value.	
+What is Bayes' theorem?	A rule for updating probabilities with new evidence. It connects prior, likelihood, and posterior.	
+What is conditional probability?	The probability of A given B. It is written P(A|B).	
+What is independence?	Two events are independent if one does not affect the other. Then P(A and B) = P(A)P(B).	
+What is mutual exclusivity?	Events cannot both happen. Then P(A and B) = 0.	
+What is a Markov chain?	A process where the next state depends only on the current state. It models transitions over time.	
+What is a stationary distribution?	A stable distribution of states in a Markov chain. It describes long-run behavior.	
+What is the law of total probability?	A way to compute P(A) by conditioning on partitions. It breaks problems into cases.	
+What is variance decomposition?	The total variance equals expected conditional variance plus variance of conditional means. It is useful in analysis.	
+What is an expected value of a function?	The average of f(X) weighted by probabilities. It generalizes mean.	
+What is moment?	An expected value of powers of a variable. Moments describe distribution shape.	
+What is the moment generating function (MGF)?	A function that encodes all moments. It helps identify distributions.	
+What is a covariance matrix?	A matrix of covariances between variables. It is used in multivariate analysis.	
+What is correlation vs causation?	Correlation shows association, not cause. Causal claims require stronger evidence.	
+What is regression to the mean?	Extreme values tend to be followed by less extreme values. It can mislead interpretations.	
+What is a sample size calculation?	Estimating how much data is needed for a test. It depends on effect size and power.	
+What is effect size?	The magnitude of a difference or relationship. It matters more than p-value alone.	
+What is a confidence band?	A range of intervals across values, like in regression. It visualizes uncertainty.	
+What is bootstrapping?	Resampling data to estimate distributions. It avoids strong parametric assumptions.	
+What is a Monte Carlo simulation?	Using random sampling to estimate outcomes. It helps when analytic solutions are hard.	
+What is a random seed?	A value that initializes a random generator. It enables reproducible simulations.	
+What is sampling bias?	When the sample does not represent the population. It leads to misleading conclusions.	
+What is survivorship bias?	Only including items that remain. It overstates performance and reduces realism.	
+What is measurement error?	Noise introduced by imperfect data collection. It can bias estimates.	
+What is missing data handling?	Strategies like imputation or deletion. The choice affects results.	
+What is statistical significance vs practical significance?	A small effect can be statistically significant with enough data. Practical impact matters more.	
+What is a p-hacking risk?	Testing many hypotheses until something is significant. It inflates false positives.	
+What is a multiple comparisons correction?	Adjusting thresholds when testing many hypotheses. It controls false discovery rate.	

@@ -1,0 +1,50 @@
+What is NLP?	Natural Language Processing is the field of working with human language data. It includes tasks like classification and generation.	
+What is tokenization?	Splitting text into tokens such as words or subwords. Tokenization affects model inputs and performance.	
+What is a vocabulary?	The set of tokens a model can represent. Vocabulary size balances coverage and efficiency.	
+What is subword tokenization?	Splitting words into smaller units like BPE or WordPiece. It handles rare words and reduces vocab size.	
+What is a stop word?	Common words like "the" or "and" that may be filtered in some models. They can remove noise but also meaning.	
+What is stemming?	Reducing words to their root form. It improves recall but can lose nuance.	
+What is lemmatization?	Mapping words to dictionary forms using grammar. It is more accurate than stemming.	
+What is a bag-of-words model?	Representing text by token counts without order. It is simple but ignores word order.	
+What is TF-IDF?	A weighting scheme for word importance. It balances term frequency with rarity.	
+What is a word embedding?	A dense vector representation of words. Similar words have nearby vectors.	
+What is word2vec?	An embedding method using skip-gram or CBOW. It learns word vectors from context.	
+What is GloVe?	An embedding method based on global co-occurrence counts. It captures word relationships.	
+What is a sentence embedding?	A vector representing an entire sentence. It is used for semantic similarity and retrieval.	
+What is a sequence model?	A model that processes tokens in order. It captures context and word order.	
+What is an RNN?	A recurrent neural network that maintains hidden state across tokens. It handles sequences but can be slow.	
+What is an LSTM?	A type of RNN designed to handle long-term dependencies. It uses gates to control memory.	
+What is a GRU?	A simpler alternative to LSTM with fewer gates. It is faster and often comparable.	
+What is attention?	A mechanism that lets models focus on relevant tokens. It improves handling of long sequences.	
+What is self-attention?	Attention within a sequence to relate tokens to each other. It is the core of transformers.	
+What is a transformer?	A model architecture based on self-attention. It enables parallelism and strong performance.	
+What is positional encoding?	Adding position information to tokens in transformers. It helps the model understand order.	
+What is language modeling?	Predicting the next token in a sequence. It is a common pretraining objective.	
+What is fine-tuning?	Adapting a pretrained model to a specific task. It reduces data requirements.	
+What is text classification?	Assigning a label to text, like sentiment. It is a core NLP task.	
+What is named entity recognition (NER)?	Identifying entities like people and locations. It supports extraction and search.	
+What is part-of-speech tagging?	Labeling words by grammatical role. It helps downstream tasks and parsing.	
+What is dependency parsing?	Identifying grammatical relationships between words. It reveals sentence structure.	
+What is topic modeling?	Discovering themes in documents. It is an unsupervised technique.	
+What is machine translation?	Translating text between languages. Neural models dominate modern translation.	
+What is summarization?	Producing a shorter version of text. It can be extractive or abstractive.	
+What is question answering?	Answering questions based on text or knowledge. It is a key application of NLP.	
+What is semantic similarity?	Measuring meaning overlap between texts. It is used in search and clustering.	
+What is token limit?	The maximum number of tokens a model can process. Longer inputs may be truncated.	
+What is OOV (out-of-vocabulary)?	Words not in the model's vocabulary. Subword tokenization reduces OOV issues.	
+What is a corpus?	A collection of text documents. Corpus quality affects model performance.	
+What is data cleaning in NLP?	Removing noise like HTML, duplicates, or bad encoding. It improves model training.	
+What is language detection?	Identifying the language of text. It is used for routing and filtering.	
+What is lexical vs semantic search?	Lexical uses exact token matches; semantic uses embeddings. Both are useful.	
+What is evaluation for NLP classification?	Metrics like accuracy, F1, and confusion matrix. They capture different error types.	
+What is BLEU?	A metric for machine translation quality. It compares overlap with reference translations.	
+What is ROUGE?	Metrics for summarization quality. They measure overlap of n-grams.	
+What is dataset bias?	When training data overrepresents certain patterns. It can harm generalization.	
+What is prompt engineering?	Crafting inputs to guide model behavior. It matters for instruction-based models.	
+What is a tokenizer mismatch?	When training and inference use different tokenizers. It can break model behavior.	
+What is a vocabulary size tradeoff?	Larger vocab reduces splits but increases model size. Smaller vocab improves efficiency but splits more.	
+What is contextual embedding?	Embeddings that depend on surrounding words. Transformers produce contextual embeddings.	
+What is sequence length tradeoff?	Longer sequences capture more context but increase compute. Choose based on task needs.	
+What is sentence segmentation?	Splitting text into sentences. It improves downstream tasks like summarization and parsing.	
+What is class imbalance in NLP?	When labels are unevenly distributed. It can skew classifiers and requires balancing techniques.	
+What is data augmentation in NLP?	Generating extra training examples with paraphrases or noise. It can improve robustness.	

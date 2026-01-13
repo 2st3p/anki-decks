@@ -1,0 +1,56 @@
+What is observability?	The ability to understand a system's internal state from its outputs. It relies on logs, metrics, and traces.	
+What is reliability?	The ability of a system to perform correctly over time. Reliability depends on design, operations, and monitoring.	
+What is a metric?	A numeric measurement over time, like latency or error rate. Metrics are used for dashboards and alerts.	
+What is a log?	A record of events with context. Logs help debug issues and audit behavior.	
+What is a trace?	A record of a request as it flows through services. Traces show where time is spent.	
+What is distributed tracing?	Tracing across multiple services using a shared request id. It reveals cross-service latency.	
+What is a span?	A timed operation within a trace. Spans nest to show hierarchical work.	
+What is structured logging?	Logging key-value data instead of plain text. It makes logs searchable and machine-readable.	
+What is log correlation?	Linking logs with a request or trace id. It speeds root cause analysis.	
+What is a dashboard?	A visual summary of key metrics. Dashboards provide quick situational awareness.	
+What is an alert?	A notification triggered when a metric crosses a threshold. Alerts should be actionable and meaningful.	
+What is alert fatigue?	Too many alerts causing engineers to ignore them. Good alerting focuses on user impact.	
+What is an SLI?	A Service Level Indicator, a measurable metric like availability or latency. SLIs quantify performance.	
+What is an SLO?	A Service Level Objective, a target value for an SLI. It defines acceptable performance.	
+What is an SLA?	A Service Level Agreement, a customer-facing commitment. It often includes penalties for missing targets.	
+What is an error budget?	The allowable amount of unreliability within an SLO. It balances speed and stability.	
+What is MTTR?	Mean Time To Recovery, the average time to restore service. Lower MTTR improves reliability.	
+What is MTBF?	Mean Time Between Failures, the average time between incidents. Higher MTBF indicates stability.	
+What is incident response?	The process of detecting, triaging, and resolving outages. Clear roles and runbooks improve speed.	
+What is an on-call rotation?	A schedule for who responds to incidents. It ensures coverage and reduces burnout.	
+What is a runbook?	Step-by-step procedures for common issues. Runbooks reduce guesswork under pressure.	
+What is a postmortem?	A write-up after an incident documenting cause, impact, and lessons. It drives long-term improvements.	
+What is a blameless culture?	Focusing on systems and processes instead of individual blame. It encourages honest reporting and fixes.	
+What is a canary?	A small deployment used to detect issues before full rollout. It reduces risk of broad failures.	
+What is a rollback?	Reverting to a previous version after a bad deploy. It is a key mitigation strategy.	
+What is a feature flag in reliability?	A switch to disable risky features quickly. It can reduce incident impact.	
+What is capacity planning?	Ensuring enough resources to handle expected load. It avoids outages from overload.	
+What is load testing?	Simulating traffic to measure system limits. It reveals bottlenecks before production.	
+What is chaos engineering?	Intentionally introducing failures to test resilience. It exposes weaknesses in a controlled way.	
+What is a health check?	A probe to determine if a service is functioning. Orchestrators use it to route traffic.	
+What is a readiness check?	A check that a service is ready to accept traffic. It prevents premature routing.	
+What is a liveness check?	A check that a service is alive. Failure often triggers restarts.	
+What is redundancy?	Having multiple instances to survive failures. It improves availability.	
+What is failover?	Switching to a backup when a primary fails. It requires detection and coordination.	
+What is graceful degradation?	Reducing functionality to keep core services running. It preserves user experience under stress.	
+What is a cascading failure?	One failure triggers others across the system. Isolation patterns prevent this.	
+What is rate limiting in reliability?	Limiting traffic to protect critical paths. It keeps the system responsive under load.	
+What is backpressure?	Slowing producers when consumers are overwhelmed. It prevents queue growth and crashes.	
+What is observability gap?	When metrics or logs do not explain failures. Closing the gap requires better instrumentation.	
+What is cardinality in metrics?	The number of unique label combinations. High cardinality can overwhelm monitoring systems.	
+What is sampling in tracing?	Recording only a fraction of requests to reduce overhead. Sampling must preserve important traces.	
+What is log retention?	How long logs are stored. Retention balances cost with investigation needs.	
+What is an SLO burn rate?	How quickly error budget is consumed. It guides alerting and release decisions.	
+What is a golden signal?	Key metrics like latency, traffic, errors, and saturation. These summarize system health.	
+What is saturation?	How full a resource is (CPU, memory, threads). High saturation predicts latency spikes.	
+What is a brownout?	Partial service degradation instead of full outage. It keeps some functionality available.	
+What is a reliability review?	A structured review of system risks and mitigations. It improves resilience before launch.	
+What is an availability target?	A percentage uptime goal, like 99.9 percent. Higher targets require more redundancy.	
+What is time-series data?	Data points indexed by time, used for metrics. It enables trend analysis and alerting.	
+What is alert routing?	Sending alerts to the right team or on-call person. It reduces response time.	
+What is on-call load?	The volume and severity of pages. Keeping it manageable prevents burnout and mistakes.	
+What is error budgeting policy?	A rule for when to slow releases based on error budget usage. It balances speed and reliability.	
+What is a service level indicator example?	p95 latency under 300 ms or error rate below 0.1 percent. Examples make SLOs concrete.	
+What is a synthetic check?	Automated probes that simulate user actions. They catch issues even without real traffic.	
+What is real user monitoring (RUM)?	Collecting metrics from actual user sessions. It reveals true user experience.	
+What is incident severity?	A classification of impact. It guides response urgency and communication.	

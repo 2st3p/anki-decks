@@ -1,0 +1,50 @@
+What is personalization in distribution?	Tailoring content delivery based on user context. It improves relevance but increases complexity.	
+What is a user profile for personalization?	Data about preferences, history, and context. It drives targeting and ranking.	
+What is segmentation?	Grouping users by traits or behavior. It enables simpler targeting rules.	
+What is real-time personalization?	Using current session signals to adjust content. It requires low-latency systems.	
+What is a feature store for personalization?	A system that manages user and content features. It ensures consistency across models.	
+What is content ranking?	Ordering items to maximize relevance or engagement. It is a core personalization step.	
+What is a recommendation slot?	A position where personalized content is injected. Slot decisions affect overall experience.	
+What is exploration vs exploitation?	Balancing known good content with new options. It improves learning and prevents stagnation.	
+What is a bandit algorithm?	A method to adaptively choose content based on feedback. It trades off learning and reward.	
+What is a feedback loop?	User interactions influence future recommendations. It can improve relevance but risks filter bubbles.	
+What is diversity in recommendations?	Ensuring varied content to avoid repetition. Diversity improves user satisfaction and discovery.	
+What is freshness in distribution?	Prioritizing recent content. It keeps feeds current but can reduce evergreen content exposure.	
+What is content decay?	Reducing score over time. It prevents stale items from dominating.	
+What is a personalization cache?	Storing computed recommendations. It improves latency but can go stale quickly.	
+What is a cold start for users?	Lack of history for new users. Use popular content or onboarding signals.	
+What is a cold start for items?	New content lacks engagement data. Use metadata and creator signals for initial ranking.	
+What is AB testing in distribution?	Comparing variants of ranking or UI. It measures impact on engagement and retention.	
+What is experimentation guardrail?	Metrics that should not degrade, like crash rate or user trust. They prevent harmful changes.	
+What is an experiment ramp?	Gradually increasing exposure to a variant. It reduces risk during rollout.	
+What is experiment logging?	Recording exposure, treatment, and outcomes. It enables correct analysis.	
+What is selection bias in experiments?	Non-random exposure skews results. Proper randomization is essential.	
+What is novelty effect?	Temporary behavior changes due to newness. It can inflate short-term metrics.	
+What is long-term impact?	Effects that appear over weeks or months. Measure retention and satisfaction, not just clicks.	
+What is an analytics feedback loop?	Using metrics to adjust distribution rules. It can optimize performance but can also amplify bias.	
+What is a KPI for distribution?	Metrics like CTR, watch time, or retention. KPIs guide tradeoffs between goals.	
+What is a content policy rule?	Constraints that limit distribution of certain content. Policies protect safety and quality.	
+What is throttling for creators?	Limiting exposure to prevent spam or low-quality floods. It balances ecosystem health.	
+What is supply vs demand balancing?	Matching available content with user interest. It improves engagement and satisfaction.	
+What is multi-armed bandit in feeds?	Choosing content variants dynamically. It speeds learning compared to static tests.	
+What is ranking transparency?	Explaining why content appears. It builds trust and can reduce confusion.	
+What is personalization privacy risk?	Using sensitive data can harm user trust. Use minimal data and clear consent.	
+What is differential privacy?	A technique to limit data leakage. It can support analytics without exposing individuals.	
+What is feature drift in personalization?	Feature distributions change over time. It can degrade model performance.	
+What is model retraining cadence?	How often models are updated. Too slow causes drift; too fast risks instability.	
+What is real-time scoring?	Generating scores on the fly for each request. It improves relevance but increases latency.	
+What is batch scoring?	Precomputing scores periodically. It reduces latency but is less fresh.	
+What is a cache invalidation policy for personalized content?	Short TTLs and user-aware keys. It reduces stale personalization.	
+What is multi-objective ranking?	Optimizing for multiple goals like engagement and diversity. It requires careful weighting.	
+What is a feedback loop risk?	Models reinforce existing biases, reducing diversity. Regular audits and constraints help.	
+What is a safety filter?	A rule-based or ML filter to remove harmful content. It protects user trust.	
+What is content quality scoring?	Estimating quality based on signals. It prevents low-quality content from surfacing.	
+What is a trust and safety escalation?	Human review for borderline content. It complements automated systems.	
+What is real-time analytics?	Near-instant metrics on content performance. It enables faster iteration.	
+What is experimentation leakage?	Users exposed to multiple variants or contamination. It weakens experiment validity.	
+What is a ranking override?	Manual boosts or blocks for critical content. It supports editorial needs.	
+What is user feedback collection?	Explicit ratings or hide actions. It provides strong signals for personalization.	
+What is session-based personalization?	Using signals within a session rather than long-term history. It reduces privacy risk.	
+What is coverage in distribution?	The share of content that gets any exposure. Low coverage can starve long-tail creators.	
+What is calibration in ranking?	Ensuring predicted scores reflect real outcomes. Calibrated scores help tune thresholds reliably.	
+What is personalization fairness?	Avoiding systematic underexposure of certain groups. Fairness checks help maintain trust.	

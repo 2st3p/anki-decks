@@ -1,0 +1,65 @@
+What is a shell?	A command-line interface that runs programs and scripts. It is the glue for automation and workflows.	
+What is a terminal?	The program that hosts the shell. It provides input/output, history, and configuration.	
+What is a CLI?	A command-line interface where commands are typed and executed. CLIs are fast, scriptable, and composable.	
+What is a working directory?	The current folder where commands run. Many bugs come from assuming the wrong working directory.	
+Absolute vs relative paths?	Absolute paths start at the filesystem root; relative paths start at the working directory. Misusing them causes file not found errors.	
+What is PATH?	An environment variable listing directories to search for executables. If a command is not found, PATH is the first check.	
+What are environment variables?	Key-value settings passed to processes. They are commonly used for configuration and secrets.	
+What is stdout vs stderr?	stdout is normal output; stderr is error output. Separating them enables better logging and piping.	
+What is exit code?	A numeric status returned by a command. Zero means success, non-zero means failure.	
+What is piping?	Connecting stdout of one command to stdin of another with `|`. It enables powerful composition.	
+What is redirection?	Sending output to a file or input from a file. Example: `>` overwrites, `>>` appends.	
+What is quoting?	Quoting prevents the shell from expanding characters. It is essential for paths with spaces.	
+What is globbing?	The shell expands patterns like `*.txt`. Globs are not regex, but they are convenient.	
+What is a shell script?	A file of commands executed by the shell. Scripts automate repeatable tasks.	
+What is shebang?	The `#!` line at the top of a script that selects the interpreter. Example: `#!/usr/bin/env bash`.	
+What is a package manager?	A tool to install and update dependencies. Examples include npm, pip, brew, apt.	
+What is a dependency?	External code your project relies on. Dependency versions affect stability and reproducibility.	
+What is semantic versioning?	Versioning format MAJOR.MINOR.PATCH. Major breaks compatibility, minor adds features, patch fixes bugs.	
+What is a lockfile?	A file that pins exact dependency versions. It enables repeatable installs across machines.	
+What is a virtual environment?	An isolated environment for dependencies, common in Python. It prevents version conflicts.	
+What is Node's npm?	The package manager for JavaScript. It uses package.json to define dependencies and scripts.	
+What is package.json?	The manifest file for JS projects. It defines dependencies, scripts, and metadata.	
+What is a build?	A process that compiles or bundles code into deployable artifacts. Builds make code ready to run or ship.	
+What is a test runner?	A tool that discovers and executes tests. Examples: pytest, jest, go test.	
+What is linting?	Static analysis to catch style and logic issues. Linters enforce consistency and reduce bugs.	
+What is formatting?	Automatic code layout changes. Formatters reduce bike-shedding and improve readability.	
+What is git?	A distributed version control system. It tracks changes and enables collaboration.	
+What is a repository?	A project tracked by git with a .git folder. It stores history and metadata.	
+What is a commit?	A snapshot of changes with a message. Commits are the atomic unit of version history.	
+What is a branch?	A line of development with its own history. Branches enable parallel work.	
+What is a merge?	Combining changes from one branch into another. Merge conflicts require manual resolution.	
+What is a rebase?	Moving or replaying commits onto a new base. It creates a linear history but rewrites commits.	
+What is a remote?	A named reference to another repository, usually on a server. `origin` is the default name.	
+What is fetch vs pull?	Fetch downloads commits; pull fetches and merges or rebases. Use fetch when you want control.	
+What is push?	Sending local commits to a remote. It shares your work with others and CI.	
+What is staging?	The index where you select changes to include in a commit. Staging enables clean, focused commits.	
+What is .gitignore?	A file that tells git which files to ignore. It prevents committing build artifacts and secrets.	
+What is a diff?	A view of changes between versions. It helps review and understand code updates.	
+What is a patch?	A file containing diffs. Patches can be applied to reproduce changes.	
+What is a tag?	A named pointer to a commit, often for releases. Tags help mark stable versions.	
+What is CI?	Continuous integration runs automated tests on every change. It protects main from regressions.	
+What is CD?	Continuous delivery or deployment. It automates shipping changes to production.	
+What is a container?	A lightweight isolated runtime environment. Containers bundle code with dependencies.	
+What is Docker?	A tool for building and running containers. It uses Dockerfiles to define images.	
+What is a script entry?	A named command in package.json or similar config. It standardizes common tasks like test or build.	
+What is a makefile?	A file defining build targets and dependencies. It is used to automate builds in many ecosystems.	
+What is a task runner?	A tool to define and run custom tasks. Examples include Make, npm scripts, or justfiles.	
+What is a REPL?	An interactive shell to evaluate code. It is useful for quick experiments.	
+What is grep?	A tool to search for text in files. It is essential for codebase navigation.	
+What is ripgrep (rg)?	A fast search tool for text and patterns. It is often used instead of grep for large repos.	
+What is find?	A tool to locate files by name, type, or time. It is useful for cleanup and refactors.	
+What is head/tail?	Utilities to view the start or end of a file. They are useful for logs and large files.	
+What is chmod?	A command to change file permissions. It controls who can read, write, or execute a file.	
+What is chown?	A command to change file ownership. It is used in multi-user systems and deployments.	
+What is SSH?	Secure Shell for remote access and secure command execution. It is the standard for server management.	
+What is a config file?	A file that controls program behavior without changing code. Examples include .env and YAML files.	
+What is a log file?	A file storing runtime events. Logs are critical for debugging and monitoring.	
+What is standard input?	Data provided to a program via stdin. It enables pipelines and scripting.	
+What is a subprocess?	A child process launched by another program. Many tools orchestrate work by spawning subprocesses.	
+What is a build artifact?	The output of a build, like binaries or bundles. Artifacts are what you deploy.	
+What is version pinning?	Fixing dependency versions to avoid breaking changes. It improves reproducibility.	
+What is a README?	The primary documentation file for a repo. It explains setup, usage, and purpose.	
+What is an issue tracker?	A system to record bugs and tasks. It provides visibility and prioritization.	
+What is a changelog?	A record of changes across versions. It helps users understand upgrades.	
+What is a dotfile?	A hidden configuration file like .bashrc or .gitconfig. Dotfiles shape your tooling experience.	

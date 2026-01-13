@@ -1,0 +1,50 @@
+What is automation?	Using software to perform tasks repeatedly with minimal human input. Automation reduces errors and saves time.	
+What is a script?	A file of commands that run in sequence. Scripts are the basic unit of automation.	
+What is a cron job?	A scheduled task that runs at fixed times. Cron is used for periodic automation on Unix systems.	
+What is a scheduler?	A system that triggers tasks based on time or events. It ensures reliable execution.	
+What is a CLI tool?	A command-line program designed for automation. CLIs are easy to chain and script.	
+What is a pipeline?	A chain of commands where output feeds into input. Pipelines allow complex workflows from simple tools.	
+What is idempotency in automation?	Running a task multiple times produces the same outcome. It prevents duplicates and errors.	
+What is a configuration file?	A file that defines behavior without code changes. It makes automation flexible and reusable.	
+What is parameterization?	Passing inputs to scripts to change behavior. It avoids hardcoding values.	
+What is a template?	A reusable structure with placeholders. Templates help generate consistent outputs.	
+What is a log file?	A record of what automation did. Logs enable debugging and audit trails.	
+What is exit code handling?	Using non-zero exit codes to detect failures. Scripts can stop or retry based on exit codes.	
+What is error handling in scripts?	Checking for failures and handling them gracefully. It avoids partial or silent failures.	
+What is a dry run?	A mode that shows what would happen without making changes. It is safer for destructive tasks.	
+What is a backup step?	Saving data before changes. It provides a safety net for automation failures.	
+What is input validation for scripts?	Checking parameters for correctness. It prevents accidental misuse.	
+What is environment isolation?	Running automation in a controlled environment like a virtualenv. It prevents dependency conflicts.	
+What is a wrapper script?	A script that calls other tools with defaults. It standardizes usage across a team.	
+What is a Makefile for automation?	A file that defines tasks with dependencies. It is a simple task runner.	
+What is a task runner?	A tool that defines and executes named tasks. It improves consistency and discoverability.	
+What is a scheduler vs trigger?	A scheduler runs at set times; a trigger runs on events. Both can start workflows.	
+What is file watching?	Running a task when files change. It automates rebuilds and tests.	
+What is batch processing?	Processing items in groups. It reduces overhead and improves throughput.	
+What is a queue in automation?	A buffer to hold tasks until a worker can process them. It decouples producers and consumers.	
+What is a retry strategy?	Re-running tasks after failures with backoff. It handles transient errors.	
+What is rate limiting in automation?	Limiting task frequency to avoid overload. It is important for APIs and external services.	
+What is a webhook?	An HTTP callback triggered by events. It enables event-driven automation.	
+What is a polling job?	Repeatedly checking for changes. It is simple but less efficient than webhooks.	
+What is a simple ETL?	Extract, transform, load data in a pipeline. It is common for reporting and data sync.	
+What is data validation in ETL?	Checking data for correctness before loading. It prevents bad downstream data.	
+What is a scheduled report?	A job that generates and sends reports regularly. It saves manual work for recurring insights.	
+What is a file transfer automation?	Moving files between systems on a schedule. It needs checksums and retries for reliability.	
+What is a CLI authentication flow?	Using tokens or config files for automation. Avoid interactive login for scheduled tasks.	
+What is secrets handling in scripts?	Using env vars or secret stores instead of hardcoding. It reduces credential leaks.	
+What is a wrapper around an API?	A script that calls an API with proper auth and retries. It simplifies repeated tasks.	
+What is a data cleanup script?	Automation that removes duplicates or fixes errors. It should be safe and reversible.	
+What is logging levels?	Info, warning, error, debug to categorize output. Levels help filter noise.	
+What is a notification hook?	Alerts when a job succeeds or fails. It improves visibility for automation.	
+What is monitoring for automation?	Tracking job duration, failures, and volume. It catches issues early.	
+What is a single source of truth?	A canonical data source used by automation. It prevents conflicting updates.	
+What is a lock file?	A file that prevents multiple runs at once. It avoids race conditions.	
+What is a state file?	A file that tracks progress of automation. It enables resumability and incremental work.	
+What is a simple scheduler alternative?	Tools like `at`, `launchd`, or Task Scheduler. Choose based on OS and needs.	
+What is a reproducible automation?	A script that runs the same way across machines. Use pinned dependencies and clear configs.	
+What is a test run for automation?	Running on a small sample or staging system. It reduces risk before full execution.	
+What is version control for scripts?	Storing automation in git to track changes. It enables review and rollback.	
+What is documentation for automation?	Clear instructions for usage and expected outputs. It reduces misuse and support cost.	
+What is a safety guard?	Checks that prevent destructive actions on the wrong environment. Examples include environment flags and confirmations.	
+What is a manual override?	A way to stop or modify automation in emergencies. It provides human control when needed.	
+What is a runbook?	Step-by-step guidance for operating or recovering automation. It reduces errors during incidents.	

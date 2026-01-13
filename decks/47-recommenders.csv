@@ -1,0 +1,50 @@
+What is a recommender system?	A system that suggests items to users. It improves discovery and engagement.	
+What is collaborative filtering?	Recommending items based on user behavior patterns. It uses similarities between users or items.	
+What is user-based collaborative filtering?	Finding users similar to a target user and recommending items they liked. It can be sparse at scale.	
+What is item-based collaborative filtering?	Recommending items similar to those the user liked. It scales better than user-based methods.	
+What is content-based recommendation?	Recommending items similar to the content a user likes. It uses item features rather than user behavior.	
+What is matrix factorization?	Decomposing user-item interaction matrices into latent factors. It is a core collaborative filtering technique.	
+What is implicit feedback?	Signals like clicks or views rather than explicit ratings. It requires careful modeling.	
+What is explicit feedback?	Direct ratings or likes. It provides strong signals but is less common.	
+What is a cold start problem?	New users or items have little data. Use popular items or content features to bootstrap.	
+What is a popularity bias?	Recommenders can overemphasize popular items. It reduces discovery and diversity.	
+What is diversity in recommendations?	Ensuring a mix of items rather than near-duplicates. It improves user satisfaction.	
+What is novelty?	Recommending items new to the user. It helps discovery and long-term engagement.	
+What is serendipity?	Unexpected but relevant recommendations. It creates delight and retention.	
+What is a recommendation pipeline?	Stages like candidate generation, scoring, and ranking. It balances speed and quality.	
+What is candidate generation?	Retrieving a broad set of possible items quickly. It sets the ceiling for ranking quality.	
+What is reranking?	A more expensive model that orders top candidates. It improves final relevance.	
+What is a two-tower model?	A model that embeds users and items separately for fast retrieval. It is common in large-scale systems.	
+What is a similarity metric for recommenders?	Measures like cosine similarity or dot product. It determines item closeness.	
+What is a user embedding?	A vector representation of user preferences. It is learned from interactions.	
+What is an item embedding?	A vector representation of items. Similar items have nearby vectors.	
+What is a session-based recommender?	Recommendations based on current session behavior. It helps for anonymous users.	
+What is a context-aware recommender?	Uses context like time, device, or location. It improves relevance for situational needs.	
+What is a feedback loop risk?	Recommendations influence behavior, which then shapes training data. It can reinforce bias.	
+What is a ranking metric for recommenders?	Metrics like NDCG, MAP, or precision@k. They evaluate ordering quality.	
+What is a business constraint?	Rules like inventory or policy limits. Recommendations must respect constraints.	
+What is an exploration strategy?	Injecting new or uncertain items to learn. It prevents stagnation.	
+What is a bandit algorithm in recommenders?	A method to balance exploration and exploitation. It adapts based on feedback.	
+What is real-time personalization?	Updating recommendations with live signals. It improves responsiveness.	
+What is batch personalization?	Precomputing recommendations periodically. It is cheaper but less fresh.	
+What is filtering with constraints?	Removing items that are not available or allowed. It is required for correctness.	
+What is a re-ranking feature?	Inputs like recency, popularity, or user activity. Features drive ranking quality.	
+What is a multi-objective recommender?	Optimizing for multiple goals, like engagement and diversity. It requires careful weighting.	
+What is evaluation offline vs online?	Offline uses historical data; online uses live experiments. Both are needed for confidence.	
+What is an A/B test for recommenders?	Comparing recommendation algorithms in production. It measures real user impact.	
+What is a click-through rate metric?	The fraction of recommended items clicked. It is common but incomplete.	
+What is long-term value in recommendations?	Metrics like retention or satisfaction. Short-term clicks can be misleading.	
+What is a recommendation explanation?	A brief reason for why an item was suggested. It improves trust and engagement.	
+What is a negative feedback signal?	Actions like hide or dislike. It helps avoid poor recommendations.	
+What is a user profile store?	Storage of user preferences and history. It powers personalization.	
+What is a feature store for recommenders?	Managing features for training and serving. It improves consistency.	
+What is a cold start mitigation?	Using content features, popularity, or onboarding questions. It helps new users get value quickly.	
+What is a fairness concern in recommendations?	Bias against certain creators or topics. Audits and constraints reduce unfair outcomes.	
+What is abuse in recommenders?	Gaming the system to boost content. Detecting manipulation is essential.	
+What is a candidate cache?	Caching candidate lists for speed. It improves latency but can go stale.	
+What is exposure bias?	Training data reflects what was shown, not all possibilities. It can skew model learning.	
+What is slate optimization?	Choosing a whole set of items, not just top-1. It balances diversity and user satisfaction.	
+What is time-decay in recommenders?	Reducing the weight of old interactions. It keeps recommendations aligned to current interests.	
+What is coverage?	The fraction of catalog items that ever get recommended. Low coverage can starve long-tail items.	
+What is calibration?	Aligning predicted scores with actual outcomes. It makes ranking scores more trustworthy.	
+What is counterfactual evaluation?	Estimating performance of a new model using old logs. It reduces reliance on risky online tests.	

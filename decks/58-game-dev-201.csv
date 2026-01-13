@@ -1,0 +1,69 @@
+What is a game engine?	A framework that handles rendering, physics, audio, input, and tooling. Examples include Unity, Unreal, and Godot.	
+When use an engine vs custom code?	Engines speed up development and tooling. Custom engines offer tighter control for specialized needs.	
+What is a rendering pipeline?	The sequence of GPU steps to draw a frame. Modern pipelines use deferred or forward rendering.	
+What is forward rendering?	Each object is lit and drawn in one pass. It is simpler but can be expensive with many lights.	
+What is deferred rendering?	Lighting happens after geometry is drawn. It scales better with many lights but uses more memory.	
+What is a shader program?	GPU code that controls how vertices and pixels are processed. Shaders enable lighting, effects, and stylization.	
+What is a material?	A bundle of shader settings and textures. It defines how a surface looks.	
+What is normal mapping?	A technique to fake surface detail using a normal map. It adds depth without extra geometry.	
+What is a particle system?	A system for effects like smoke, fire, or sparks. It uses many small sprites or meshes.	
+What is post-processing?	Effects applied after rendering, like bloom or color grading. It shapes the game's visual style.	
+What is level of detail (LOD)?	Using simpler models at farther distances. It reduces GPU load with minimal visual impact.	
+What is occlusion culling?	Skipping rendering for objects hidden by others. It improves performance in dense scenes.	
+What is batching in 3D?	Grouping similar objects into fewer draw calls. It is essential for large scenes.	
+What is a navmesh?	A navigation mesh used for AI pathfinding. It defines walkable areas in a level.	
+What is behavior tree AI?	A hierarchical decision system for NPCs. It is more flexible than simple FSMs.	
+What is an animation rig?	A skeleton that drives model movement. Animations are applied to the rig's bones.	
+What is animation blending?	Smoothly transitioning between animations, like walk to run. It avoids abrupt movement.	
+What is inverse kinematics (IK)?	Adjusting joints to reach a target position. It improves foot placement and aiming.	
+What is networked multiplayer?	Multiple players connected over a network. It introduces latency and synchronization challenges.	
+What is an authoritative server?	The server is the source of truth for game state. It prevents cheating and keeps players in sync.	
+What is client-side prediction?	The client simulates ahead to hide latency. Server corrections later reconcile differences.	
+What is server reconciliation?	Applying server state to fix client drift. It keeps long-term state accurate.	
+What is lag compensation?	Rewinding time on the server to evaluate actions. It makes hits feel fair despite latency.	
+What is interpolation in multiplayer?	Smoothing remote player movement by blending between snapshots. It reduces jitter.	
+What is extrapolation?	Predicting movement beyond the last update. It can reduce stutter but risks error.	
+What is tick rate?	How often the server updates game state. Higher tick rates reduce latency but cost more CPU.	
+What is a snapshot?	A state update sent to clients. Snapshots can be delta-compressed to save bandwidth.	
+What is delta compression?	Sending only changes since the last state. It reduces network bandwidth.	
+What is interest management?	Sending each client only relevant nearby updates. It keeps bandwidth manageable.	
+What is cheating prevention?	Server authority, input validation, and anti-tamper checks. Never trust the client for core state.	
+What is deterministic lockstep?	All clients run the same simulation and exchange inputs. It reduces bandwidth but needs determinism.	
+What is rollback netcode?	Clients simulate locally and roll back when inputs arrive late. It improves responsiveness for fighters.	
+What is a build pipeline?	Automated steps to compile, package, and deploy the game. It reduces release errors.	
+What is an asset pipeline?	Tools that import, optimize, and manage art/audio. It ensures assets are consistent and performant.	
+What is compression in games?	Reducing asset sizes for faster loads. Examples include texture compression formats like ASTC.	
+What is streaming assets?	Loading assets on demand as the player moves. It reduces memory usage and load times.	
+What is a save file format?	A structured way to persist player data. Versioning is critical for updates.	
+What is telemetry in games?	Logging player behavior and performance. It informs balancing and retention work.	
+What is live ops?	Ongoing content updates, events, and tuning after launch. It keeps players engaged.	
+What is matchmaking?	Pairing players based on skill, region, or latency. Good matchmaking improves retention.	
+What is MMR?	Matchmaking rating used to estimate skill. It updates after wins and losses.	
+What is a dedicated server?	A server that hosts game sessions without a player client. It is more stable and fair.	
+What is peer-to-peer multiplayer?	Players connect directly without a central server. It is cheaper but harder to secure.	
+What is host migration?	Moving session authority when the host leaves. It keeps matches alive.	
+What is fog of war?	Limiting information to what a player can see. It adds strategy and uncertainty.	
+What is procedural generation?	Generating content algorithmically. It increases variety with less manual design.	
+What is a seed in procedural gen?	A value that produces repeatable random results. Seeds allow reproducible worlds.	
+What is balancing?	Adjusting game mechanics so choices are viable. It relies on data and playtesting.	
+What is playtesting?	Observing players to find confusion and bugs. It is essential for tuning difficulty.	
+What is platform-specific optimization?	Tuning for hardware constraints like console memory or mobile GPU. It prevents frame drops.	
+What is garbage collection tuning?	Managing allocations to avoid GC spikes. Reuse objects to reduce churn.	
+What is a frame spike?	A sudden long frame that causes hitching. It often comes from asset loading or GC.	
+What is profiling?	Measuring CPU/GPU costs to find bottlenecks. Use engine profilers and platform tools.	
+What is a build target?	A platform configuration like Windows, iOS, or console. Each target has different constraints.	
+What is certification?	Platform approval requirements for consoles or app stores. Failing cert blocks release.	
+What is accessibility in games?	Options like remappable controls or subtitles. It broadens your audience.	
+What is input remapping?	Allowing players to customize controls. It improves comfort and accessibility.	
+What is difficulty scaling?	Adjusting challenge based on player skill. It keeps the game engaging for more players.	
+What is a live event pipeline?	Tools to schedule timed content. It supports seasonal events and promotions.	
+What is content update packaging?	Shipping patches efficiently without full downloads. Delta patches reduce user friction.	
+What is cross-play?	Allowing players on different platforms to play together. It increases population but needs input balance.	
+What is cross-progression?	Sharing progress across devices. It requires account systems and cloud saves.	
+What is monetization design?	Pricing strategies like cosmetics or battle passes. Balance revenue with player trust.	
+What is economy design?	In-game currencies and sinks. A stable economy prevents inflation and frustration.	
+What is content gating?	Unlocking content based on progress or purchases. It shapes pacing and retention.	
+What is a crash dump?	A snapshot of program state after a crash. It is key for debugging hard-to-repro issues.	
+What is deterministic physics?	Physics that produces identical results across machines. It simplifies multiplayer sync.	
+What is server scaling for games?	Adding servers to handle more players and matches. You need fast matchmaking and autoscaling.	
+What is anti-cheat tooling?	Systems that detect tampering or suspicious behavior. Combine client checks with server validation.	

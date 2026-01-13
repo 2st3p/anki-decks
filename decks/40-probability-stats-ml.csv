@@ -1,0 +1,55 @@
+What is probability?	A measure of uncertainty between 0 and 1. It models likelihood of events.	
+What is a random variable?	A variable representing outcomes of a random process. It can be discrete or continuous.	
+What is a probability distribution?	A function that assigns probabilities to outcomes. It describes the behavior of a random variable.	
+What is a discrete distribution?	A distribution over countable outcomes. Examples include Bernoulli and Poisson.	
+What is a continuous distribution?	A distribution over real values. Examples include Normal and Exponential.	
+What is expectation?	The average value of a random variable. It is a weighted sum over outcomes.	
+What is variance?	A measure of spread around the mean. Higher variance means more dispersion.	
+What is standard deviation?	The square root of variance. It is in the same units as the data.	
+What is covariance?	A measure of how two variables change together. Positive covariance means they increase together.	
+What is correlation?	Normalized covariance between -1 and 1. It shows strength and direction of linear relationship.	
+What is independence?	Two events are independent if one does not affect the probability of the other. Independence simplifies modeling.	
+What is conditional probability?	Probability of A given B, written P(A|B). It captures dependence between events.	
+What is Bayes' theorem?	P(A|B) = P(B|A)P(A) / P(B). It updates beliefs based on evidence.	
+What is prior vs posterior?	Prior is belief before evidence; posterior is after evidence. Bayes ties them together.	
+What is likelihood?	The probability of data given a model. It is central to statistical inference.	
+What is a Bernoulli distribution?	A distribution with two outcomes, 0 or 1. It models yes/no events.	
+What is a Binomial distribution?	The number of successes in n Bernoulli trials. It models counts of independent events.	
+What is a Poisson distribution?	The number of events in a fixed interval. It models rare events over time.	
+What is a Normal distribution?	A bell-shaped distribution defined by mean and variance. Many natural phenomena approximate it.	
+What is the Central Limit Theorem?	The sum of many independent variables tends to a normal distribution. It justifies normal-based inference.	
+What is a sampling distribution?	The distribution of a statistic from repeated samples. It describes estimator variability.	
+What is a confidence interval?	A range that likely contains the true parameter. It reflects uncertainty from sampling.	
+What is hypothesis testing?	A framework to decide if data supports a claim. It compares null and alternative hypotheses.	
+What is a null hypothesis?	The default assumption of no effect. Tests evaluate evidence against it.	
+What is a p-value?	Probability of observing data at least as extreme under the null. Small p-values suggest evidence against the null.	
+What is Type I error?	Rejecting a true null hypothesis (false positive). Its rate is alpha.	
+What is Type II error?	Failing to reject a false null (false negative). Its rate is beta.	
+What is statistical power?	The probability of detecting a real effect. Higher power reduces false negatives.	
+What is a z-score?	The number of standard deviations from the mean. It standardizes values for comparison.	
+What is a t-test?	A test comparing means under normality assumptions. It is used when sample sizes are small.	
+What is a chi-square test?	A test for independence of categorical variables. It compares observed and expected counts.	
+What is a p-hacking risk?	Manipulating analysis to achieve significance. It undermines trust in results.	
+What is multiple testing correction?	Adjusting significance when running many tests. It controls false positives.	
+What is a bootstrap?	Resampling data to estimate uncertainty. It is useful when analytical formulas are hard.	
+What is bias vs variance?	Bias is error from incorrect assumptions; variance is error from sensitivity to data. ML models trade off both.	
+What is overfitting?	A model that fits noise rather than signal. It performs poorly on new data.	
+What is underfitting?	A model too simple to capture patterns. It has high bias.	
+What is a loss function?	A measure of error used to train models. Minimizing loss improves predictions.	
+What is maximum likelihood estimation?	Choosing parameters that maximize the likelihood of data. It is a common estimation method.	
+What is maximum a posteriori (MAP)?	Estimation that combines likelihood with prior. It is a Bayesian alternative to MLE.	
+What is a distribution shift?	When training and serving data differ. It can cause model performance to drop.	
+What is a confusion matrix?	A table of true positives, false positives, true negatives, and false negatives. It summarizes classification performance.	
+What is precision and recall in ML?	Precision is correct positives among predicted positives; recall is correct positives among actual positives. They trade off.	
+What is ROC-AUC?	A metric measuring ranking quality across thresholds. It is useful for imbalanced data.	
+What is calibration?	Whether predicted probabilities reflect true likelihood. Calibrated models are important for decision-making.	
+What is a baseline model?	A simple model for comparison. Baselines ensure improvements are meaningful.	
+What is a feature distribution?	The statistical properties of input features. Monitoring them detects drift.	
+What is a random seed?	A value that initializes random number generation. It makes experiments reproducible.	
+What is a sample bias?	A non-representative sample of data. It leads to misleading conclusions.	
+What is a confounder?	A variable that influences both input and outcome. It can cause spurious correlations.	
+What is causation vs correlation?	Correlation shows association, not cause. Causal inference requires stronger assumptions or experiments.	
+What is a distribution tail?	Extreme values in a distribution. Tails affect risk and model robustness.	
+What is log-likelihood?	The log of likelihood, used for numerical stability. It turns products into sums.	
+What is entropy?	A measure of uncertainty in a distribution. It is used in information theory and ML.	
+What is KL divergence?	A measure of difference between distributions. It appears in variational inference and model evaluation.	

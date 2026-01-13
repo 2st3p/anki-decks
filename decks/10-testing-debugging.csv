@@ -1,0 +1,57 @@
+What is testing?	Running code to verify behavior matches expectations. Good tests prevent regressions and build confidence.	
+What is a unit test?	A test of a small, isolated unit like a function. Unit tests should be fast and deterministic.	
+What is an integration test?	A test of multiple components working together. It catches issues at boundaries and interfaces.	
+What is an end-to-end test?	A test that exercises the full system from user input to output. It is valuable but slower and more brittle.	
+What is a smoke test?	A quick check that basic functionality works. It is often used after deployment.	
+What is a regression test?	A test added after a bug fix to prevent recurrence. It protects against backsliding.	
+What is a test pyramid?	A strategy with many unit tests, fewer integration tests, and few end-to-end tests. It balances speed and coverage.	
+What is a flaky test?	A test that sometimes fails without code changes. Flakes erode trust and must be fixed quickly.	
+What is test determinism?	Tests should give the same result for the same code. Randomness should be seeded or controlled.	
+What is a fixture?	Setup data or environment needed for tests. Good fixtures are minimal and explicit.	
+What is mocking?	Replacing a real dependency with a fake to isolate behavior. It is useful but can hide integration issues.	
+What is a stub?	A simple replacement that returns fixed data. Stubs are easier than mocks but less flexible.	
+What is a fake?	A working but simplified implementation, like an in-memory database. Fakes are useful for integration tests.	
+What is a spy?	A wrapper that records how a function was called. Spies help verify side effects.	
+What is code coverage?	A measure of which lines or branches ran in tests. Coverage is useful but not a substitute for good assertions.	
+What is an assertion?	A check that expected behavior is true. Clear assertions make failures easy to diagnose.	
+What is test-driven development (TDD)?	Write a failing test, implement, then refactor. It encourages small, verifiable steps.	
+What is property-based testing?	Testing that a property holds for many random inputs. It finds edge cases you did not think of.	
+What is a boundary condition?	An edge case at the limits of input. Many bugs appear at boundaries.	
+What is a golden test?	Comparing output to a known-good snapshot. It is useful for formatting and large outputs.	
+What is a snapshot test risk?	Snapshots can hide regressions if updated blindly. They should be reviewed like code changes.	
+What is a canary test?	A small test run on a subset of users or systems. It detects issues before full rollout.	
+What is a test harness?	The environment that runs tests and collects results. It can include setup, teardown, and reporting.	
+What is continuous integration (CI)?	Automated testing and checks on every change. CI prevents broken code from landing.	
+What is a reproducible bug report?	Clear steps to reproduce, expected vs actual behavior, and environment info. Reproducibility speeds fixes.	
+What is debugging?	The process of isolating and fixing the cause of a bug. It combines reasoning, experiments, and tools.	
+What is a minimal repro?	The smallest code or input that still shows the bug. It helps pinpoint the root cause.	
+What is bisecting?	Narrowing the cause by repeatedly halving the search space. `git bisect` is a common tool.	
+What is logging?	Emitting runtime signals to observe behavior. Logs help debug issues in production.	
+What is structured logging?	Logging key-value data instead of plain text. It enables reliable searching and analytics.	
+What is a stack trace?	A list of function calls leading to an error. It points to where the failure occurred.	
+What is a debugger breakpoint?	A pause point in code to inspect state. Breakpoints let you step through behavior.	
+What is step over vs step into?	Step into enters a function call; step over executes it as a unit. It helps control debugging granularity.	
+What is watch expression?	A variable or expression monitored during debugging. It helps track changing state.	
+What is a hypothesis in debugging?	A testable guess about the cause. Forming and testing hypotheses prevents random tinkering.	
+What is a rollback plan?	A way to safely undo changes if a fix fails. It reduces risk during hot fixes.	
+What is feature flagging?	Toggling features on/off without code changes. It enables safer releases and experiments.	
+What is a postmortem?	A write-up after an incident that documents cause, impact, and fixes. It improves reliability and learning.	
+What is mutation testing?	Introducing small changes to code to see if tests catch them. It measures test strength.	
+What is a test double?	A generic term for mocks, stubs, fakes, and spies. It replaces real dependencies for testing.	
+What is contract testing?	Verifying APIs between services meet agreed expectations. It reduces integration surprises.	
+What is a flaky test mitigation?	Fix the root cause, remove timing assumptions, or isolate external dependencies. Retrying is a last resort.	
+What is deterministic time in tests?	Controlling clocks so time-based logic is predictable. Many languages offer fake timers.	
+What is a data-driven test?	A test that runs the same logic across many inputs. It reduces duplicate test code.	
+What is error classification?	Separating user errors, system errors, and transient errors. This guides handling and retries.	
+What is a retry policy?	Rules for retrying failed operations. Retries need backoff and limits to avoid storms.	
+What is a circuit breaker?	A pattern that stops calls to a failing dependency. It prevents cascading failures.	
+What is a timeout?	A limit on how long an operation can take. Timeouts prevent indefinite hangs.	
+What is a deterministic seed?	A fixed seed for randomness to reproduce failures. It makes tests repeatable.	
+What is a dependency injection?	Providing dependencies from outside for easier testing. It makes components replaceable.	
+What is a debugging checklist?	A repeatable set of steps to isolate issues. Check inputs, environment, recent changes, and logs first.	
+What is user-visible logging?	Error messages that explain what went wrong and how to fix it. Clear messages reduce support load.	
+What is a test environment?	A controlled setup for running tests, often with isolated databases and services. It should resemble production without risk.	
+What is a reproducibility gap?	When a bug only appears in production. It often comes from missing data, config, or concurrency differences.	
+What is instrumentation?	Adding metrics and traces to observe behavior. It complements logs for debugging.	
+What is assert vs exception?	Assertions check programmer assumptions; exceptions handle expected runtime errors. Use asserts for invariants.	
+What is a root cause analysis?	Identifying the underlying cause, not just symptoms. It prevents recurring incidents.	

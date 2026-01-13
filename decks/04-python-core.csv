@@ -1,0 +1,68 @@
+What is Python?	A high-level, dynamically typed language focused on readability. It is widely used for scripting, data, and backend services.	
+What is the Python philosophy?	Readability and simplicity over cleverness. The Zen of Python guides consistent style and clarity.	
+Why does Python use indentation?	Indentation defines blocks instead of braces. This enforces a clean, consistent structure.	
+What are Python's basic types?	int, float, bool, str, list, tuple, dict, set. These cover most everyday data needs.	
+What is a list?	A mutable ordered collection. Lists support indexing, slicing, and many built-in methods.	
+What is a tuple?	An immutable ordered collection. Tuples are useful for fixed-size records and dictionary keys.	
+What is a dict?	A key-value map with fast lookups. Dicts preserve insertion order in modern Python.	
+What is a set?	An unordered collection of unique elements. Sets are great for deduping and membership checks.	
+What is a string in Python?	An immutable sequence of Unicode characters. Many string operations return new strings.	
+What is slicing?	Extracting a subsequence using [start:end:step]. It is concise but easy to off-by-one.	
+What is a list comprehension?	A compact syntax to build lists from iterables. Example: `[x*x for x in nums if x > 0]`.	
+What is a dict comprehension?	A compact syntax to build dicts. Example: `{k: v for k, v in pairs}`.	
+What is a generator?	A function that yields values lazily. Generators save memory for large sequences.	
+What is `yield`?	It produces a value and pauses function execution. The next call resumes from that point.	
+What is an iterator?	An object that produces values one at a time with `__next__`. Iterators power for-loops.	
+What is `for` in Python?	Python's `for` iterates over any iterable, not just numeric ranges. It uses the iterator protocol.	
+What is `range`?	A lazy sequence of integers. It is memory-efficient for loops.	
+What is truthiness in Python?	Empty collections, 0, None, and False are falsy. Most other values are truthy.	
+What is None?	The singleton value representing "no value". It is commonly used for defaults.	
+What is multiple assignment?	Assigning multiple variables at once, e.g., `a, b = b, a`. It is clean for swaps.	
+What is unpacking?	Expanding an iterable into variables or function arguments. Example: `func(*args, **kwargs)`.	
+What is a function in Python?	A reusable block defined with `def`. Functions are first-class values and can be passed around.	
+What are default arguments?	Values used when no argument is provided. Defaults are evaluated once, so avoid mutable defaults.	
+What are *args and **kwargs?	*args collects extra positional arguments; **kwargs collects keyword arguments. They enable flexible APIs.	
+What is a lambda?	A small anonymous function. It is useful for short callbacks but limited to one expression.	
+What is scope in Python?	LEGB rule: Local, Enclosing, Global, Built-in. Understanding it avoids name conflicts.	
+What is a module?	A Python file that defines functions and variables. Modules organize code and are imported with `import`.	
+What is a package?	A directory of modules (usually with `__init__.py`). Packages group related functionality.	
+What is pip?	Python's package installer. It fetches and installs libraries from package indexes.	
+What is a virtual environment?	An isolated Python environment for dependencies. It prevents conflicts between projects.	
+What is a class?	A blueprint for objects with data and behavior. Classes support inheritance and method overriding.	
+What is `__init__`?	The constructor method called on object creation. It sets initial state.	
+What are dunder methods?	Methods like `__str__` or `__len__` that define behavior for built-in operations. They make objects integrate with Python syntax.	
+What is inheritance?	A class can extend another class, reusing and modifying behavior. Prefer composition when inheritance becomes complex.	
+What is a class method?	A method that receives the class (`cls`) instead of the instance. It is used for alternate constructors.	
+What is a static method?	A method that does not receive `self` or `cls`. It is namespaced utility logic.	
+What is a property?	A method accessed like an attribute using `@property`. It allows validation or computed values.	
+What is exception handling?	Use try/except to catch errors and recover. Always catch specific exceptions when possible.	
+What is `finally`?	A block that runs no matter what. It is used for cleanup like closing files.	
+What is `with`?	A context manager that ensures setup and cleanup. Example: `with open(...) as f:` closes the file.	
+What is file I/O?	Reading and writing files using `open`, `read`, `write`. Always close files or use `with`.	
+What is `json` in Python?	The built-in module for encoding and decoding JSON. Use `json.loads` and `json.dumps`.	
+What is type hinting?	Optional annotations for types, like `def f(x: int) -> str`. It improves readability and tooling support.	
+What is a dataclass?	A decorator that auto-generates init and repr for simple data containers. It reduces boilerplate.	
+What is a list vs tuple tradeoff?	Lists are mutable and flexible; tuples are immutable and hashable. Choose tuples for fixed records.	
+What is a shallow copy vs deep copy?	Shallow copies share nested objects; deep copies clone them. Use `copy` module when needed.	
+What is a mutable default argument pitfall?	Defaults are evaluated once, so shared lists persist across calls. Use None and set inside the function.	
+What is a comprehension vs generator expression?	Comprehensions build a full list; generator expressions yield lazily. Use generators for large data.	
+What is `enumerate`?	It yields index and value pairs while iterating. It avoids manual index management.	
+What is `zip`?	It combines multiple iterables element by element. It is useful for parallel iteration.	
+What is slicing assignment?	Replacing a slice in a list. It can insert or remove multiple items at once.	
+What is sorting in Python?	`sorted` returns a new list, `list.sort` modifies in place. Both accept a key function.	
+What is `key` in sorting?	A function that produces a value to sort by. It avoids custom comparator complexity.	
+What is `__repr__`?	A developer-friendly string representation. It helps with debugging and logs.	
+What is `__str__`?	A user-friendly string representation. It is shown by `print`.	
+What is `__iter__`?	The method that makes an object iterable. Implement it to support loops.	
+What is `__len__`?	The method that returns length. It enables `len(obj)`.	
+What is `async` in Python?	Syntax for asynchronous programming with `async def` and `await`. It is used for I/O-bound concurrency.	
+What is `asyncio`?	The standard library for async event loops and coroutines. It supports tasks, futures, and async I/O.	
+What is a generator vs coroutine?	Generators yield values; coroutines await results. Coroutines are designed for async workflows.	
+What is `pip freeze`?	A command that lists installed packages with versions. It helps create reproducible environments.	
+What is a requirements.txt?	A list of dependencies with versions. It enables consistent installs across machines.	
+What is the GIL?	The Global Interpreter Lock in CPython allows only one thread to execute Python bytecode at a time. It affects CPU-bound threading.	
+When use multiprocessing?	For CPU-bound tasks to bypass the GIL. Processes are heavier but truly parallel.	
+What is `__main__`?	The entry point when a script is run directly. It allows a file to be used as both script and module.	
+What is `if __name__ == "__main__"`?	It prevents code from running on import. It is standard for scripts and tests.	
+What is a virtualenv vs venv?	`venv` is built-in; `virtualenv` is a third-party tool with extra features. Both isolate dependencies.	
+What is pip vs conda?	pip installs Python packages; conda manages packages and environments, often including non-Python dependencies.	

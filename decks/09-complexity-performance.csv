@@ -1,0 +1,57 @@
+What is Big-O notation?	A way to describe upper bounds on growth rate. It ignores constants to compare scalability.	
+What is Big-Theta?	A tight bound that describes exact growth class. It gives both upper and lower bounds.	
+What is Big-Omega?	A lower bound on growth rate. It describes the best-case or minimum growth.	
+What is constant time O(1)?	Runtime does not grow with input size. Example: array index access.	
+What is logarithmic time O(log n)?	Runtime grows with the log of input size. Binary search is the classic example.	
+What is linear time O(n)?	Runtime grows proportionally with input size. Scanning a list is O(n).	
+What is linearithmic time O(n log n)?	Common in efficient sorting like mergesort and heapsort. It is often the best achievable for comparison sorts.	
+What is quadratic time O(n^2)?	Runtime grows with the square of input size. Nested loops often lead to O(n^2).	
+What is exponential time O(2^n)?	Runtime doubles with each additional input. It becomes infeasible quickly.	
+What is factorial time O(n!)?	Runtime grows with permutations. It is only feasible for very small n.	
+Best vs average vs worst case?	Best case is ideal, worst case is guaranteed bound, average is expected. Real workloads often align with average or worst.	
+What is amortized complexity?	The average cost over a sequence of operations. It explains why dynamic array append is O(1) on average.	
+What is space complexity?	The amount of memory used as input grows. Space can be traded for speed.	
+What is time-space tradeoff?	Using more memory to reduce runtime, or vice versa. Caching is a common example.	
+What is constant factor?	The hidden multiplier ignored by Big-O. It still matters for small inputs and real performance.	
+What is algorithmic complexity vs implementation cost?	Asymptotic complexity describes growth, but implementation details can dominate at small sizes. Both matter in practice.	
+What is input size?	The measure of problem size that drives complexity. For strings it may be length; for graphs it may be nodes and edges.	
+What is a tight loop?	A small loop that runs many times. Micro-optimizations matter more here than in high-level code.	
+What is CPU-bound?	Performance limited by computation. Faster algorithms or parallelism help most.	
+What is IO-bound?	Performance limited by disk or network latency. Caching and batching help most.	
+What is latency?	Time to complete one operation. It affects user-perceived speed.	
+What is throughput?	Operations per second. It matters for system capacity and load handling.	
+What is tail latency?	High-end response times (e.g., p95, p99). Tail latency impacts user experience and SLA compliance.	
+What is caching?	Storing computed results to avoid repeated work. Good caching depends on locality and invalidation.	
+What is cache locality?	Reuse of nearby data in time and space. It improves CPU cache effectiveness.	
+What is memory locality?	Accessing data stored close together. Arrays are more local than linked lists.	
+What is branch prediction?	CPU guesses which path a branch will take. Mispredictions stall pipelines and slow code.	
+What is vectorization?	Using SIMD instructions to process multiple data items at once. It can speed up numeric workloads.	
+What is Amdahl's Law?	The speedup from parallelism is limited by the serial portion. It warns against overestimating parallel gains.	
+What is profiling?	Measuring where time is spent. Optimize the hotspot, not the guess.	
+What is benchmarking?	Measuring performance under controlled conditions. Benchmarks should be realistic and repeatable.	
+What is algorithmic complexity for graphs?	It often depends on V and E. Example: BFS is O(V + E).	
+What is scalability?	How performance changes as workload grows. Good scalability keeps cost proportional to growth.	
+What is constant memory?	Memory usage does not grow with input size. It is ideal for streaming and embedded systems.	
+What is streaming algorithm?	Processes data in one pass with limited memory. It trades exactness for speed or memory.	
+What is a bottleneck?	The slowest part that limits system performance. Fixing non-bottlenecks rarely helps.	
+What is contention?	Multiple tasks compete for the same resource. It causes slowdowns and tail latency spikes.	
+What is lock contention?	Threads waiting for a lock reduce parallelism. Finer-grained locks or lock-free designs can help.	
+What is batching?	Grouping work to reduce overhead. It improves throughput but can increase latency.	
+What is backpressure?	A signal to slow down when consumers are overloaded. It prevents cascading failures.	
+What is asynchronous processing?	Work is decoupled from request flow. It improves responsiveness for long tasks.	
+What is queueing delay?	Time waiting before service. It increases rapidly as utilization approaches 100 percent.	
+What is the utilization law?	As utilization increases, latency increases non-linearly. This drives capacity planning.	
+What is a critical path?	The sequence of dependent steps that determines total time. Optimize the critical path first.	
+What is algorithmic lower bound?	The minimum time any algorithm can achieve for a problem. It sets realistic expectations.	
+What is comparison sort lower bound?	Sorting by comparisons requires at least O(n log n) comparisons. This is a theoretical limit.	
+What is memory overhead?	Extra memory used for data structure bookkeeping. It can dominate for small objects.	
+What is cache invalidation?	Updating or removing stale cache entries. It is one of the hardest problems in systems.	
+What is space-time tradeoff in indexing?	Indexes speed up queries but consume memory and slow writes. Balance depends on workload.	
+What is time complexity for hash lookup?	Average O(1), worst O(n). Good hash functions and resizing keep performance stable.	
+What is a hot path?	Code that executes frequently and affects overall performance. It is a prime target for optimization.	
+What is algorithmic vs constant-factor optimization?	Big-O changes often matter more at scale, but constant factors dominate at small sizes. Use profiling to decide.	
+What is GC pause impact?	Garbage collection can pause execution, affecting latency. Tuning and allocation patterns help.	
+What is memory bandwidth?	The rate at which data can be read from memory. Some algorithms are bandwidth-bound.	
+What is I/O amplification?	Extra work caused by reading or writing more data than needed. It can slow storage-heavy systems.	
+What is a cache hit rate?	The fraction of accesses served by cache. Higher hit rates reduce latency and cost.	
+What is an SLA vs SLO?	SLO is an internal target; SLA is a customer-facing commitment. Performance planning uses both.	

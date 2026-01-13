@@ -1,0 +1,50 @@
+What is feed ranking in social platforms?	Ordering content based on relevance, freshness, and engagement. It maximizes time spent and satisfaction.	
+What is a ranking model?	A scoring system, often ML-based, that predicts engagement. It uses user, content, and context features.	
+What is click or view prediction?	A model estimating likelihood of engagement. It guides ranking and notifications.	
+What is engagement bait?	Content designed to trick users into interactions. It should be downranked to protect quality.	
+What is content quality score?	A signal combining content metrics and policy checks. It helps rank high-quality content.	
+What is creator reputation?	A trust signal based on history. It affects distribution and moderation decisions.	
+What is freshness vs relevance tradeoff?	New content can be timely but less relevant. Ranking balances these signals.	
+What is a re-ranking stage?	A more expensive model that reorders top candidates. It improves quality for visible items.	
+What is exploration in feeds?	Showing new or diverse content to learn preferences. It prevents filter bubbles.	
+What is exploitation in feeds?	Showing known high-performing content. It maximizes short-term engagement.	
+What is diversity constraint?	A rule to limit similar items in a feed. It improves user satisfaction and discovery.	
+What is spam?	Low-quality or deceptive content aimed at manipulation. It degrades user experience and trust.	
+What is abuse detection?	Identifying harmful behavior like harassment or scams. It uses rules and ML.	
+What is a spam classifier?	A model that flags spam content or accounts. It reduces manual review workload.	
+What is coordinated inauthentic behavior?	Groups of accounts acting together to manipulate. Detection requires graph and behavioral signals.	
+What is bot detection?	Identifying automated accounts by behavior patterns. It prevents manipulation and spam.	
+What is content moderation pipeline?	Automated filters plus human review. It balances scale with accuracy.	
+What is a policy enforcement action?	Removing content, reducing reach, or suspending accounts. Actions must be consistent and explainable.	
+What is appeals process?	A way for users to contest moderation decisions. It improves trust and reduces errors.	
+What is false positive in moderation?	Legitimate content incorrectly flagged. It harms trust and creators.	
+What is false negative in moderation?	Harmful content not detected. It damages user safety and platform reputation.	
+What is safety by design?	Designing features to reduce harm upfront. It is more effective than reactive fixes.	
+What is rate limiting for abuse?	Limiting actions like follows or posts. It reduces spam and harassment.	
+What is a trust score?	A score estimating account reliability. It affects visibility and enforcement.	
+What is network integrity?	Protecting the platform from manipulation. It includes anti-spam and anti-fraud efforts.	
+What is a content takedown SLA?	Target time to remove harmful content. It defines operational expectations.	
+What is a policy update rollout?	Communicating and enforcing new rules gradually. It avoids confusion and backlash.	
+What is user reporting abuse?	Allowing users to flag content. Reports feed into review systems and models.	
+What is a toxic content classifier?	A model that detects harassment or hate speech. It helps scale moderation.	
+What is shadow banning in ranking?	Reducing visibility without notifying users. It is controversial and must be used carefully.	
+What is downranking?	Reducing ranking score for low-quality or risky content. It is less severe than removal.	
+What is content labeling?	Adding warnings or context. It can reduce harm while preserving speech.	
+What is recommendation abuse?	Manipulating ranking signals to boost content. Detection requires robust anti-gaming measures.	
+What is view fraud?	Artificially inflating views. It harms analytics and monetization.	
+What is creator incentives risk?	Incentives can drive spam or low-quality content. Align incentives with quality.	
+What is a safety metric?	Measurements like report rate, harmful impressions, or policy violations. They track safety performance.	
+What is a takedown backlog?	A queue of flagged items awaiting review. It should be kept low for timely enforcement.	
+What is real-time moderation?	Automated blocking before content is published. It reduces harm but risks false positives.	
+What is post-publication moderation?	Detecting and removing content after it goes live. It is more flexible but allows exposure.	
+What is community moderation?	Empowering users to moderate content. It scales but needs guardrails.	
+What is abuse prevention design?	UX and rules that make abuse harder. It is more effective than detection alone.	
+What is safety auditing?	Reviewing systems and outcomes for harm. It improves policy and model quality.	
+What is user trust metric?	Indicators like report rates or user surveys. Trust is critical for long-term retention.	
+What is transparency reporting?	Public reports on moderation actions and enforcement. It builds trust and accountability.	
+What is a content strike system?	Progressive penalties for repeated violations. It balances fairness and deterrence.	
+What is harmful impressions?	The number of harmful items viewed by users. It is a key safety guardrail metric.	
+What is classifier calibration?	Aligning model scores with true probabilities. Better calibration improves threshold decisions.	
+What is appeal success rate?	The share of moderated items reversed on appeal. High rates signal over-enforcement.	
+What is repeat offender rate?	How often users violate policies again. It informs deterrence and education tactics.	
+What is friction as a safety tool?	Adding steps like warnings or delays to slow harmful actions. It reduces abuse without hard bans.	

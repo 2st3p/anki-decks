@@ -1,0 +1,64 @@
+What is a set?	A collection of distinct elements. Sets are defined by membership, not order.	
+What is an element of a set?	A value that belongs to a set, written as x in A. Membership is the most basic set relation.	
+What is the empty set?	The set with no elements, written {} or empty. It is a subset of every set.	
+What is a subset?	A set A is a subset of B if every element of A is in B. Proper subsets are smaller than the original set.	
+What is set equality?	Two sets are equal if they contain the same elements. Order and duplicates do not matter.	
+What is union?	The set of elements in A or B. It combines all elements without duplicates.	
+What is intersection?	The set of elements in both A and B. It captures shared elements.	
+What is set difference?	Elements in A but not in B. It is not commutative.	
+What is complement?	Elements not in a set, relative to a universal set. It depends on the universe you choose.	
+What is a Cartesian product?	The set of ordered pairs (a, b) where a in A and b in B. It models pairs and relations.	
+What is an ordered pair?	A pair where order matters: (a, b) != (b, a) unless a = b. It is the basis of relations.	
+What is a relation?	A set of ordered pairs. Relations model connections between elements of sets.	
+What is a function?	A relation that maps each input to exactly one output. Functions are deterministic mappings.	
+Domain vs codomain?	Domain is the set of inputs; codomain is the set of possible outputs. The range is the actual outputs produced.	
+What is an injective function?	A one-to-one function: different inputs map to different outputs. It preserves uniqueness.	
+What is a surjective function?	A onto function: every element of the codomain is mapped to by some input. It covers the output space.	
+What is a bijective function?	Both injective and surjective; it has a perfect one-to-one correspondence. Bijections have inverse functions.	
+What is function composition?	Applying one function to the result of another: f(g(x)). It combines transformations.	
+What is an inverse function?	A function that undoes another: f(f^{-1}(x)) = x. Only bijections have inverses.	
+What is a predicate?	A statement that can be true or false depending on variables. Predicates are central to logic.	
+What is a proposition?	A statement that is either true or false. Propositions are the atoms of logic.	
+What is a truth table?	A table that shows the output of a logical expression for all inputs. It is used to verify equivalence.	
+What does AND mean?	A conjunction is true only if both parts are true. It models simultaneous conditions.	
+What does OR mean?	A disjunction is true if at least one part is true. In logic, OR is inclusive by default.	
+What does NOT mean?	Negation flips a truth value. It is used to express the opposite of a statement.	
+What does implication mean?	"If P then Q" is false only when P is true and Q is false. It is not the same as causation.	
+What does biconditional mean?	P iff Q is true when both are true or both are false. It expresses equivalence.	
+What is De Morgan's Law?	Not (A and B) equals (not A) or (not B), and vice versa. It is essential for simplifying logic.	
+What is a tautology?	A statement that is always true regardless of inputs. It represents logical certainty.	
+What is a contradiction?	A statement that is always false. It can signal inconsistent assumptions.	
+What is logical equivalence?	Two statements that have the same truth table. They can replace each other in proofs.	
+What is a quantifier?	A symbol that specifies "for all" (universal) or "there exists" (existential). Quantifiers add precision.	
+What does forall mean?	The universal quantifier states that a predicate holds for every element. Example: for all x in A, P(x).	
+What does exists mean?	The existential quantifier states that a predicate holds for at least one element. Example: exists x in A such that P(x).	
+What is a proof?	A logical argument that a statement is true. Proofs build confidence and expose assumptions.	
+What is a direct proof?	Starting from axioms and known facts to derive the conclusion. It is the most straightforward proof style.	
+What is proof by contrapositive?	Prove "if P then Q" by showing "if not Q then not P". It can be simpler than direct proof.	
+What is proof by contradiction?	Assume the opposite of the claim and derive a contradiction. It is powerful but can be subtle.	
+What is mathematical induction?	Prove a base case, then show n -> n+1. It is used for statements over the integers.	
+What is strong induction?	The inductive step assumes the claim holds for all smaller values. It handles problems with multiple dependencies.	
+What is a combinatorial proof?	A proof that counts a set in two different ways. It often reveals deeper structure.	
+What is a factorial?	n! is the product of 1 through n. It counts permutations of n distinct items.	
+What is a permutation?	An ordered arrangement of items. Order matters and there are n! permutations of n items.	
+What is a combination?	A selection of items where order does not matter. It is computed with "n choose k".	
+What is binomial coefficient?	The number of combinations of k items from n: C(n, k). It appears in Pascal's triangle.	
+What is the pigeonhole principle?	If n+1 items are placed into n boxes, some box has at least 2 items. It proves existence results.	
+What is a graph in math?	A set of vertices connected by edges. Graphs model networks and relationships.	
+What is an adjacency matrix?	A matrix that indicates which vertices are connected. It is useful for dense graphs.	
+What is an adjacency list?	A list of neighbors for each vertex. It is efficient for sparse graphs.	
+What is a tree in graph theory?	A connected acyclic graph. Trees have unique paths between nodes.	
+What is a cycle?	A path that starts and ends at the same vertex. Cycles matter for detecting loops.	
+What is a relation property: reflexive?	Every element relates to itself. Equality is reflexive.	
+What is a relation property: symmetric?	If a relates to b, then b relates to a. Friendship is symmetric; parenthood is not.	
+What is a relation property: transitive?	If a relates to b and b to c, then a relates to c. "Greater than" is transitive.	
+What is an equivalence relation?	A relation that is reflexive, symmetric, and transitive. It partitions a set into classes.	
+What is a partial order?	A relation that is reflexive, antisymmetric, and transitive. It models "can be compared" hierarchies.	
+What is a total order?	A partial order where every pair is comparable. Numbers under <= form a total order.	
+What is asymptotic notation?	Big-O, big-Theta, and big-Omega describe growth rates. They compare algorithms at scale.	
+What is proof by case analysis?	Split the problem into exhaustive cases and prove each. It is common in discrete math.	
+What is a counterexample?	A single example that disproves a universal claim. It is the fastest way to refute a statement.	
+What is a function's arity?	The number of arguments it takes. It matters for composition and mapping.	
+What is a predicate logic statement?	A logical statement with quantifiers over variables. It is the formal language of proofs.	
+What is a truth assignment?	A mapping of variables to true/false. It evaluates logical expressions.	
+What is satisfiability?	Whether a logical formula can be true for some assignment. SAT is a foundational complexity problem.	

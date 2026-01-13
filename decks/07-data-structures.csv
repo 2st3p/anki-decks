@@ -1,0 +1,62 @@
+What is a data structure?	A way to organize data for efficient access and updates. The right structure can simplify algorithms and improve performance.	
+What is an array?	A contiguous block of memory with indexed access. Arrays provide O(1) access but expensive inserts in the middle.	
+What is a dynamic array?	An array that resizes when full. Appends are amortized O(1) but occasional resizes are expensive.	
+What is a linked list?	Nodes linked by pointers, enabling O(1) inserts if you have the node. Random access is O(n).	
+Singly vs doubly linked list?	Singly lists have next pointers only; doubly lists have next and prev. Doubly lists support reverse traversal at extra memory cost.	
+What is a stack?	A LIFO structure with push and pop. It is used for function calls, parsing, and undo operations.	
+What is a queue?	A FIFO structure with enqueue and dequeue. It models tasks and scheduling.	
+What is a deque?	A double-ended queue allowing push/pop on both ends. It supports flexible queue and stack behavior.	
+What is a priority queue?	A structure that always removes the highest (or lowest) priority element. It is commonly implemented with a heap.	
+What is a hash table?	A key-value store using a hash function to map keys to buckets. It provides average O(1) lookup.	
+What is a hash function?	A function that maps keys to numeric hashes. Good hash functions spread keys evenly to reduce collisions.	
+What is a hash collision?	Two keys map to the same bucket. Collision handling uses chaining or open addressing.	
+What is a load factor?	The ratio of items to buckets in a hash table. High load factors increase collisions.	
+What is a set?	A collection of unique elements, often implemented with a hash table. It supports fast membership checks.	
+What is a map/dictionary?	A key-value collection with fast lookup. It is used for indexing and caches.	
+What is a tree?	A hierarchical structure with nodes and edges. Trees model nested data and fast search.	
+What is a binary tree?	A tree where each node has at most two children. It is the foundation of many tree structures.	
+What is a binary search tree (BST)?	A tree where left nodes are smaller and right nodes are larger. Balanced BSTs allow O(log n) search.	
+What is a balanced tree?	A tree with height kept near log n to ensure good performance. AVL and Red-Black trees are common.	
+What is a heap?	A tree-based structure that maintains min or max order. Heaps enable efficient priority queues.	
+What is a min-heap?	Each node is less than its children; the minimum is at the root. It supports fast extract-min.	
+What is a max-heap?	Each node is greater than its children; the maximum is at the root. It supports fast extract-max.	
+What is a trie?	A prefix tree for storing strings. Tries enable fast prefix searches and autocomplete.	
+What is a graph?	A set of nodes connected by edges. Graphs model networks, dependencies, and relationships.	
+Directed vs undirected graph?	Directed edges have direction; undirected edges connect both ways. The choice affects traversal and algorithms.	
+What is a weighted graph?	Edges have costs or weights. It is used for shortest path and optimization problems.	
+Adjacency list vs matrix?	Lists are memory-efficient for sparse graphs; matrices are fast for dense graphs. Pick based on density.	
+What is a DAG?	A directed acyclic graph. DAGs model dependencies and schedules.	
+What is a tree traversal?	Visiting nodes in a specific order, like pre-order, in-order, or post-order. Traversals are used for processing and search.	
+What is BFS?	Breadth-first search explores neighbors level by level. It finds shortest paths in unweighted graphs.	
+What is DFS?	Depth-first search explores as far as possible before backtracking. It is used for cycles and connectivity.	
+What is a hash set vs tree set?	Hash sets are faster on average; tree sets keep elements sorted. Sorted sets enable range queries.	
+What is a multiset?	A set that allows duplicates. It is useful for counting items.	
+What is a queue implementation?	Queues can be implemented with arrays, linked lists, or deques. Circular buffers are efficient for fixed-size queues.	
+What is a circular buffer?	A fixed-size buffer that wraps around. It supports efficient FIFO without reallocations.	
+What is a skip list?	A probabilistic structure that allows fast search, insert, and delete. It provides O(log n) expected time.	
+What is a bloom filter?	A space-efficient probabilistic set that can have false positives but no false negatives. It is used for fast membership checks.	
+What is a bitset?	A compact array of bits. It is useful for flags and fast set operations.	
+What is a union-find (disjoint set)?	A structure that tracks disjoint groups with union and find. It is used in connectivity and Kruskal's algorithm.	
+What is a segment tree?	A tree for range queries and updates. It supports fast sums, mins, and maxes over intervals.	
+What is a Fenwick tree?	A compact structure for prefix sums. It supports log n updates and queries.	
+What is a hash map complexity?	Average O(1) for insert, delete, and lookup; worst case O(n) with many collisions. Resizing keeps performance stable.	
+What is an array complexity?	O(1) index access, O(n) inserts or deletes in the middle. Appends are O(1) amortized for dynamic arrays.	
+What is a linked list complexity?	O(1) insertion given a node, O(n) search. It is rarely cache-friendly.	
+What is a stack complexity?	O(1) push and pop. It is a simple and predictable structure.	
+What is a queue complexity?	O(1) enqueue and dequeue with the right implementation. Avoid naive arrays with shifting.	
+What is a heap complexity?	O(log n) insert and extract-min/max, O(1) peek. It is ideal for priority scheduling.	
+What is a trie complexity?	O(k) for insert and search where k is string length. It is independent of total keys.	
+What is a graph adjacency list complexity?	O(V+E) memory and traversal time. It scales well for sparse graphs.	
+What is a graph adjacency matrix complexity?	O(V^2) memory and O(1) edge lookup. It is best for dense graphs.	
+When use a tree vs hash?	Use trees for ordered data and range queries; use hashes for fast exact lookups. The choice affects algorithm design.	
+What is a cache-friendly structure?	A structure with contiguous memory access, like arrays. Cache-friendly structures are faster in practice.	
+What is a persistent data structure?	A structure that preserves old versions after updates. It supports time-travel and immutability.	
+What is a rope?	A tree-based string structure for efficient concatenation and slicing. It is used in text editors.	
+What is a B-tree?	A balanced tree optimized for disk I/O. It is the core index structure in many databases.	
+What is a B+ tree?	A B-tree variant where all data is in leaf nodes. It provides fast range scans.	
+What is a heap vs priority queue difference?	A heap is a data structure; a priority queue is an abstract data type. Heaps are a common implementation.	
+What is a graph adjacency list representation?	A map from each node to a list of neighbors. It is efficient for iterating edges.	
+What is a sentinel node?	A dummy node used to simplify edge cases. It reduces null checks in linked lists.	
+What is a ring buffer use case?	Streaming logs or audio where data is fixed-size and overwritten. It avoids reallocations and copying.	
+What is a stable data structure behavior?	Stability means order of equal elements is preserved, such as in stable sorts. It matters for predictable outputs.	
+What is amortized analysis?	It averages expensive operations over a sequence of operations. It explains why dynamic arrays have cheap average append cost.	

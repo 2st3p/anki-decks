@@ -1,0 +1,78 @@
+What is Rust?	A systems programming language focused on safety and performance. It prevents many memory bugs at compile time.	
+What is ownership in Rust?	Each value has a single owner. When the owner goes out of scope, the value is dropped.	
+What is borrowing?	Temporary access to a value without taking ownership. It is enforced by the borrow checker.	
+What is a mutable borrow?	A borrow that allows mutation. Only one mutable borrow can exist at a time.	
+What is an immutable borrow?	A borrow that does not allow mutation. Multiple immutable borrows can coexist.	
+What is the borrow checker?	The compiler component that enforces ownership and borrowing rules. It prevents data races.	
+What is a lifetime?	A scope annotation describing how long references are valid. Most lifetimes are inferred.	
+What is the 'static lifetime?	A reference that lives for the entire program. String literals often have this lifetime.	
+What is a reference?	A pointer to a value without ownership, written `&T` or `&mut T`. References must be valid.	
+What is a dangling reference?	A reference to data that has been dropped. Rust prevents this at compile time.	
+What is a move in Rust?	Transferring ownership of a value. After a move, the old binding cannot be used.	
+What is a copy type?	Types that implement `Copy` are duplicated on assignment. Examples include integers and bools.	
+What is a clone?	An explicit deep copy via the `Clone` trait. It can be expensive.	
+What is a trait?	A collection of methods that a type can implement. Traits enable polymorphism.	
+What is a generic type?	A type parameter that works with many concrete types. Generics improve reuse without runtime cost.	
+What is a trait bound?	A constraint that a generic type must implement a trait. It enables method calls safely.	
+What is a struct?	A custom data type with named fields. Structs are the main way to model data.	
+What is an enum?	A type with multiple variants. Enums are powerful for modeling state.	
+What is pattern matching?	Using `match` to handle all enum variants. It enforces exhaustive handling.	
+What is the Option type?	An enum for optional values: `Some(T)` or `None`. It replaces null.	
+What is the Result type?	An enum for success or error: `Ok(T)` or `Err(E)`. It encourages explicit error handling.	
+What is the ? operator?	A shorthand to propagate errors from `Result`. It reduces boilerplate in error handling.	
+What is ownership of strings?	`String` owns its data; `&str` is a borrowed view. Choose based on lifetime needs.	
+What is a slice?	A view into a contiguous sequence, like `&[T]`. It does not own data.	
+What is a vector?	A growable array type `Vec<T>`. It stores items on the heap.	
+What is a hash map?	A key-value store type `HashMap<K,V>`. It requires keys to be hashable.	
+What is a module?	A namespace for organizing code. Modules control visibility with `pub`.	
+What is a crate?	The Rust compilation unit. Crates can be binaries or libraries.	
+What is Cargo?	Rust's package manager and build tool. It handles dependencies and builds.	
+What is Cargo.toml?	The manifest file for a Rust project. It defines dependencies and metadata.	
+What is a workspace?	A set of related crates managed together. Workspaces share a Cargo.lock.	
+What is borrowing in function parameters?	Passing `&T` avoids moving ownership. It lets the caller keep using the value.	
+What is returning ownership?	Functions can return owned values to transfer ownership to the caller. This is common with builders.	
+What is shadowing?	Reusing a variable name with a new value. It is often used for transformations.	
+What is mutability in Rust?	Variables are immutable by default. Use `mut` to allow changes.	
+What is a closure?	An anonymous function that can capture variables. Rust infers capture by borrow or move.	
+What is a move closure?	A closure that takes ownership of captured values. Use `move` when needed for threads.	
+What is an iterator?	A trait for producing a sequence of values. Iterators are lazy and composable.	
+What is a for loop desugaring?	`for` loops use iterators under the hood. They call `into_iter()` and `next()`.	
+What is ownership in iterators?	Iterating by value moves items; iterating by reference borrows them. Choose `iter()` vs `into_iter()`.	
+What is a trait object?	A runtime-polymorphic type like `dyn Trait`. It uses dynamic dispatch.	
+What is dynamic dispatch?	Choosing method implementations at runtime. It costs a small vtable lookup.	
+What is static dispatch?	Monomorphization generates code per type. It is faster but increases binary size.	
+What is monomorphization?	Generating concrete code for each generic type. It is Rust's zero-cost abstraction model.	
+What is RAII?	Resource Acquisition Is Initialization. Resources are released when values go out of scope.	
+What is Drop?	A trait called when a value is dropped. Use it to release resources safely.	
+What is a smart pointer?	A type that owns data with extra behavior. Examples include `Box`, `Rc`, and `Arc`.	
+What is Box<T>?	A heap-allocated value with single ownership. It is useful for recursive types.	
+What is Rc<T>?	Reference-counted single-threaded ownership. It allows shared ownership without mutation.	
+What is Arc<T>?	Atomic reference-counted ownership for multi-threading. It is `Send` and `Sync`.	
+What is RefCell<T>?	Interior mutability with runtime borrow checks. It allows mutation through shared references.	
+What is interior mutability?	Mutating data even with an immutable reference. It uses types like `RefCell` or `Mutex`.	
+What is a Mutex?	A lock that ensures only one thread accesses data. It is used for safe shared state.	
+What is Send and Sync?	Marker traits for thread safety. `Send` allows transfer across threads; `Sync` allows shared access.	
+What is a data race?	Concurrent mutation without synchronization. Rust prevents it at compile time.	
+What is unsafe Rust?	A mode that allows raw pointers and unchecked operations. Use it sparingly and isolate it.	
+What is a raw pointer?	A low-level pointer like `*const T` or `*mut T`. It can be null and is unsafe to dereference.	
+What is FFI in Rust?	Calling C or other language code. It requires `unsafe` and careful memory handling.	
+What is the standard library?	Core data structures and utilities in `std`. It includes collections, IO, and threading.	
+What is no_std?	Building without the standard library for embedded or OS development. It uses `core` and `alloc`.	
+What is lifetimes elision?	Compiler rules that infer lifetimes. Most functions don't need explicit annotations.	
+What is a lifetime annotation?	A way to tell the compiler how references relate. It is required when inference is ambiguous.	
+What is the ownership rule in structs?	Struct fields are owned unless they are references. Reference fields require lifetime annotations.	
+What is pattern matching with if let?	A concise way to match one pattern. It simplifies handling Option and Result.	
+What is a macro?	A code generation tool like `macro_rules!`. Macros expand before compilation.	
+What is a derive macro?	A macro that automatically implements traits. Example: `#[derive(Debug)]`.	
+What is a build script (build.rs)?	A script run before compilation. It can generate code or link native libs.	
+What is error handling best practice in Rust?	Use `Result` with meaningful error types. Avoid panics in library code.	
+What is panic?	An unrecoverable error that unwinds the stack. Use it for truly exceptional cases.	
+What is the borrow checker error E0502?	A common error for simultaneous mutable and immutable borrows. It indicates conflicting access.	
+What is the "unused must use" warning?	Ignoring a `Result` or `Option` that must be handled. It prevents silent errors.	
+What is formatting with rustfmt?	The standard Rust formatter. It keeps code consistent.	
+What is clippy?	A linter for Rust. It suggests improvements and catches common mistakes.	
+What is Cargo test?	The command to run Rust tests. It supports unit and integration tests.	
+What is module visibility?	Items are private by default. Use `pub` to expose them.	
+What is crate visibility?	`pub(crate)` exposes items within the crate only. It helps maintain encapsulation.	
+What is feature flags in Cargo?	Optional dependencies or code paths enabled at compile time. They help manage optional features.	
+What is a lifetime in async?	Async code often returns `Future` with lifetimes. The compiler ensures references live long enough.	

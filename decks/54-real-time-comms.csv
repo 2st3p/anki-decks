@@ -1,0 +1,67 @@
+What is real-time communication?	Systems that deliver updates with low latency so users can react immediately. Think chat, live dashboards, or collaborative editors.	
+Why not just use normal HTTP requests?	Request/response is pull-based and adds delay. Real-time systems keep a live channel open so updates can be pushed instantly.	
+What is long polling?	The client makes a request that the server holds until it has data or times out. It reduces latency but still has request overhead.	
+What is Server-Sent Events (SSE)?	A one-way streaming channel from server to client over HTTP. Great for live feeds where the client only listens.	
+SSE vs WebSockets?	SSE is server-to-client only and simpler; WebSockets are full duplex for two-way messaging. Choose SSE for broadcasts, WebSockets for interactive apps.	
+What is a WebSocket handshake?	An HTTP request upgraded to the WebSocket protocol using `Upgrade: websocket`. After the handshake, messages flow over a single TCP connection.	
+When should you use WebSockets?	When you need bidirectional, low-latency updates like chat, collaboration, or multiplayer. It keeps stateful connections open.	
+What is a persistent connection?	A connection that stays open across multiple messages. It avoids repeated handshakes and lowers latency.	
+What are ping/pong heartbeats?	Small periodic messages to keep connections alive and detect dead peers. They help clean up stale sessions.	
+What is reconnect with backoff?	Clients retry connections with increasing delays after failures. This avoids thundering herd on recovery.	
+What is session resumption?	Reconnecting while preserving state like last message ID. It lets the client catch up without losing data.	
+What is presence?	A signal of whether a user is online, offline, or idle. It is usually derived from active connections and heartbeats.	
+Why is presence tricky?	Network drops and backgrounding can make a user look offline. You need timeouts and smoothing to avoid flicker.	
+What are typing indicators?	Ephemeral events that signal intent, not state. They should be throttled and expire quickly.	
+What is fanout?	Sending one message to many recipients. It is often handled by a broker or pub/sub system.	
+What is a pub/sub broker?	An intermediary that distributes messages to subscribers. Examples include Redis Pub/Sub, Kafka, or NATS.	
+What are rooms or channels?	Logical groupings of connections for fanout. A chat room maps to a channel for delivery.	
+What is message ordering?	The guarantee about the sequence of messages delivered. Often ordering is per room or per user, not global.	
+At-least-once vs at-most-once delivery?	At-least-once can duplicate messages; at-most-once can drop them. You choose based on reliability needs.	
+What is idempotency in messaging?	Handling duplicate messages safely by using IDs or sequence numbers. This makes retries safe.	
+What are acknowledgments (acks)?	Client responses confirming receipt. Acks allow servers to retry only when needed.	
+What are read receipts?	Signals that a message was seen. They are higher-level than delivery receipts and often user-specific.	
+What is an offline queue?	A client-side buffer that stores outgoing messages until the network returns. It improves reliability on mobile.	
+What are sequence numbers?	Monotonic IDs that order messages and detect gaps. They enable catch-up and replay.	
+Why use server timestamps?	Client clocks can drift. Server timestamps provide consistent ordering across devices.	
+What is conflict resolution?	Rules for merging updates from multiple clients. Common strategies include last-write-wins or CRDTs.	
+What is backpressure?	A signal to slow down producers when consumers cannot keep up. It prevents memory and queue blowups.	
+How do you handle slow consumers?	Drop older messages, send summaries, or close the connection. Otherwise they can degrade the whole system.	
+Why rate-limit real-time events?	Chatty clients can spam the system. Rate limits keep service stable and fair.	
+How do you authenticate a socket?	Pass a token during the handshake (header or query) and validate it server-side. Rotate tokens on reconnect.	
+How do you authorize rooms?	Check permissions before joining or publishing. A valid token does not imply access to every channel.	
+What is multi-tenant isolation?	Ensuring one customer's traffic never reaches another. Usually done with tenant-aware channels and ACLs.	
+What is sticky session routing?	Load balancers pin a client to the same server. It simplifies in-memory session state but reduces flexibility.	
+What is a stateless gateway?	Gateways that rely on shared stores or brokers for state. This improves scaling and failover.	
+How do you scale WebSockets?	Use a fleet of gateways and a shared pub/sub backbone. Avoid in-memory fanout only.	
+Why are load balancers tricky for WebSockets?	Connections are long-lived and reduce load balancer churn. You need connection-aware limits.	
+What is WSS?	WebSockets over TLS. It protects against eavesdropping and is required in most browsers.	
+How do proxies affect WebSockets?	Some proxies block upgrades or time out idle connections. Heartbeats and fallback transports help.	
+Why are mobile networks difficult?	Backgrounding and radio power-saving drop connections. Push notifications often fill the gap.	
+Push notifications vs live sockets?	Push is best for wakeups and offline users; sockets are best for live interactivity. Many apps use both.	
+What is APNs/FCM?	Apple Push Notification service and Firebase Cloud Messaging. They deliver pushes to iOS and Android.	
+What are notification payload limits?	Payload sizes are capped (e.g., ~4 KB on iOS). Keep messages short and fetch details in-app.	
+What is broadcast vs unicast?	Broadcast sends to everyone; unicast targets a single user. Broadcast is cheaper but less personalized.	
+What is presence privacy?	Presence can reveal behavior patterns. You may need opt-outs or coarse states like "last active".	
+Why sample high-frequency updates?	Streaming every keystroke is expensive and noisy. Sampling reduces load with minimal UX impact.	
+How do you model messages?	Use IDs, sender, timestamp, room, and payload. Keep the schema stable for older clients.	
+What is retention policy?	How long messages are stored and replayable. It impacts storage cost and user expectations.	
+How do you handle ordering across servers?	Use per-room sequence numbers or a broker that preserves order per topic. Global ordering is costly.	
+What is multi-region real-time?	Serving users from multiple regions to reduce latency. Requires cross-region replication or routing rules.	
+What is edge presence?	Presence data close to users to reduce latency. It can be approximate to reduce sync cost.	
+How do you test real-time systems?	Use load tests with many simulated clients. Validate reconnects, ordering, and backpressure.	
+What metrics matter most?	Connection counts, message rates, p95 latency, error rates, and reconnect storms. Watch queue depth.	
+What is a thundering herd?	When many clients reconnect at once after an outage. Exponential backoff and jitter reduce spikes.	
+Common security risks?	Message injection, unauthorized channel access, and token leakage. Enforce auth on every publish.	
+Why version event schemas?	Clients update at different times. Versioned payloads prevent breakage during rollout.	
+What is a fallback transport?	An alternate method like long polling if WebSockets fail. It preserves functionality behind strict firewalls.	
+How do you handle duplicate messages?	Deduplicate using message IDs on the client or server. This is essential with retries.	
+What is message compaction?	Sending only the latest state instead of every update. Useful for presence or live counts.	
+Why keep payloads small?	Larger messages increase latency and bandwidth costs. Send minimal data and fetch details on demand.	
+What is optimistic UI in real time?	The client shows the update immediately and reconciles later. It makes interactions feel instant.	
+What is a delivery guarantee per channel?	Different channels can use different guarantees. Chat may be at-least-once; typing indicators can be best-effort.	
+How do you handle schema evolution?	Add fields in a backward-compatible way and keep defaults. Avoid removing fields until old clients are gone.	
+Why track user device IDs?	Users often have multiple devices. Routing messages by device ID improves targeting and delivery.	
+What is idle timeout?	Closing connections after inactivity to save resources. Heartbeats can extend the session if needed.	
+What is a presence timeout?	The grace period before marking a user offline. It balances accuracy with network jitter.	
+How do you avoid double delivery?	Use server-side dedupe and client-side idempotency. At-least-once delivery requires both.	
+What is a replay window?	A time range or sequence range for catching up after reconnect. It limits storage and bandwidth.	

@@ -1,0 +1,52 @@
+What is a backend?	The server-side logic that handles requests, data storage, and business rules. It powers APIs and web apps.	
+What is an API?	A defined interface for clients to request data or actions. Good APIs are stable, clear, and well-documented.	
+What is routing?	Mapping URLs and methods to handler functions. It defines how requests are processed.	
+What is a controller/handler?	The code that processes a request and produces a response. It often validates input and calls business logic.	
+What is middleware?	Code that runs before or after request handlers. It is used for logging, auth, and parsing.	
+What is request parsing?	Reading JSON, form data, or files from a request. Parsing errors should return 400 responses.	
+What is input validation?	Ensuring request data matches expected types and constraints. It prevents errors and security bugs.	
+What is authentication in backend?	Verifying the identity of the user or service. Common methods include sessions and tokens.	
+What is authorization in backend?	Checking permissions for the requested action. It prevents users from accessing forbidden resources.	
+What is session-based auth?	The server stores session state and uses a session ID cookie. It is simple but stateful.	
+What is token-based auth?	The client sends a token (often a JWT) on each request. It is stateless and scales well.	
+What is JWT?	A signed token that carries claims. It should be short-lived and verified on every request.	
+What is password hashing?	Storing passwords with slow hash functions and salt. It protects user credentials if the DB is leaked.	
+What is rate limiting?	Restricting requests per user or IP to prevent abuse. It protects services from overload.	
+What is request logging?	Recording incoming requests and responses. Logs aid debugging and analytics.	
+What is structured logging?	Logging in key-value format for easy search. It improves observability.	
+What is error handling in APIs?	Returning meaningful status codes and error messages. Consistency improves client reliability.	
+What is RESTful design?	Modeling resources with URLs and standard HTTP methods. It improves predictability for clients.	
+What is a resource?	A named entity exposed by an API. Example: /users or /orders/123.	
+What is pagination?	Splitting large result sets into pages. It prevents huge responses and timeouts.	
+What is filtering?	Allowing clients to specify conditions with query parameters. It reduces data transfer and client work.	
+What is sorting?	Returning results in a chosen order. Sorting should be explicit and indexed when possible.	
+What is versioning?	Managing changes without breaking clients. It can be done via URL or headers.	
+What is idempotency?	Repeating a request yields the same effect. It is essential for safe retries.	
+What is a request body?	Data sent by the client, often JSON. It must be parsed and validated.	
+What is a response body?	Data returned to the client. Consistent schemas help clients parse reliably.	
+What is content negotiation?	Clients request formats via Accept headers. Servers respond with JSON, XML, or other formats.	
+What is file upload handling?	Accepting files through multipart forms or direct object storage. It requires size limits and validation.	
+What is streaming?	Sending or receiving data in chunks. It handles large responses and reduces memory usage.	
+What is CORS?	A browser security policy for cross-origin requests. Servers must send proper headers to allow access.	
+What is CSRF protection?	Defenses against cross-site request forgery. Common protections are SameSite cookies and CSRF tokens.	
+What is XSS protection?	Preventing injected scripts in responses. Use escaping and CSP headers.	
+What is input sanitization?	Removing or escaping dangerous input. It reduces injection risks but should not replace validation.	
+What is a database connection pool?	A set of reusable DB connections. It improves performance and limits resource usage.	
+What is a migration?	A schema change applied to the database. Migrations keep code and data in sync.	
+What is caching in APIs?	Storing frequent responses or data. It improves latency and reduces DB load.	
+What is a cache key?	A unique identifier for cached data. Poor keys cause collisions or stale results.	
+What is a timeout?	A limit on request processing time. Timeouts prevent stuck requests and resource leaks.	
+What is a retry policy?	Rules for retrying failed requests. Retries must be safe and bounded.	
+What is a background job?	Work processed asynchronously outside the request cycle. It keeps APIs fast for users.	
+What is a job queue?	A system that stores tasks for background workers. It improves reliability and throughput.	
+What is a webhook?	An HTTP callback triggered by events. It lets systems integrate in near real time.	
+What is a health check endpoint?	A route that indicates service health. It is used by load balancers and orchestrators.	
+What is a rate limit header?	Headers that tell clients about remaining quota. They help clients behave responsibly.	
+What is a 3-tier architecture?	Separation of presentation, application, and data layers. It improves modularity and scaling.	
+What is a monolith?	A single deployable app with all features. It is simpler early but can become hard to scale.	
+What is a microservice?	A small service focused on a single capability. It improves independence but adds operational complexity.	
+What is a service boundary?	The defined responsibilities of a service. Clear boundaries reduce coupling.	
+What is a DTO?	Data Transfer Object for moving data between layers. It decouples internal models from API contracts.	
+What is a status code best practice?	Use accurate codes and consistent error payloads. It helps clients handle errors correctly.	
+What is a dependency injection?	Providing dependencies from the outside. It improves testability and modularity.	
+What is logging correlation id?	A unique id for each request. It ties logs across services for debugging.	

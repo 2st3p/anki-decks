@@ -1,0 +1,52 @@
+What is horizontal scaling?	Adding more machines to handle load. It improves capacity and fault tolerance.	
+What is vertical scaling?	Adding more resources to a single machine. It is simpler but has hard limits.	
+What is load balancing?	Distributing traffic across servers to avoid overload. It increases availability and throughput.	
+What is a reverse proxy?	A server that sits in front of backends and routes requests. It can handle TLS and caching.	
+What is caching?	Storing results to avoid repeated computation. Caches improve latency but require invalidation strategies.	
+What is cache invalidation?	Removing or updating stale cache entries. It is a hard problem and needs clear rules.	
+What is write-through cache?	Writes go to cache and backing store together. It keeps cache consistent but adds write latency.	
+What is write-back cache?	Writes go to cache first and persist later. It improves speed but risks data loss.	
+What is cache-aside?	The application loads from cache and falls back to storage on miss. It is the most common cache pattern.	
+What is rate limiting?	Limiting request volume to protect systems. Common algorithms include token bucket and leaky bucket.	
+What is throttling?	Slowing down traffic under high load. It protects system stability and fairness.	
+What is backpressure?	Signaling producers to slow down when consumers are overloaded. It prevents cascading failures.	
+What is a queue?	A buffer that decouples producers and consumers. Queues smooth traffic and enable retries.	
+What is a dead letter queue?	A queue for messages that cannot be processed. It prevents repeated failures and enables inspection.	
+What is idempotency?	Repeating an operation yields the same result. It is critical for retries and safety.	
+What is a circuit breaker?	A pattern that stops calls to failing services. It protects the system and allows recovery.	
+What is a bulkhead?	Isolating resources so failures do not spread. It prevents one component from taking down others.	
+What is a retry policy?	Rules for retrying failed requests, often with exponential backoff. Proper retries reduce load spikes.	
+What is exponential backoff?	Increasing wait time between retries. It prevents retry storms during outages.	
+What is jitter in backoff?	Randomizing retry delay to avoid synchronized retries. It improves stability under load.	
+What is a timeout?	A limit on how long to wait for a response. It prevents resources from hanging indefinitely.	
+What is a fallback?	An alternate response when a dependency fails. It maintains availability at reduced functionality.	
+What is a read replica?	A copy of data used for reads. It improves read throughput but can serve stale data.	
+What is sharding?	Partitioning data across nodes by key. It improves scale but complicates queries.	
+What is consistent hashing?	A sharding technique that reduces data movement when nodes change. It improves resilience.	
+What is a fanout pattern?	One request triggers many downstream requests. It can increase tail latency and cost.	
+What is aggregation?	Combining data from multiple services into one response. It reduces client complexity.	
+What is CQRS?	Separating read and write models. It can optimize performance but adds complexity.	
+What is event sourcing?	Storing changes as a sequence of events. It enables auditing and replay but requires careful design.	
+What is a log-based system?	A system that writes changes to an append-only log. It provides ordering and durability.	
+What is a saga pattern?	A series of local transactions with compensating actions. It handles distributed workflows without 2PC.	
+What is data partitioning strategy?	The rule that assigns data to shards. A good strategy avoids hotspots and skew.	
+What is a hotspot?	A shard or node that gets disproportionate traffic. It becomes a bottleneck in a distributed system.	
+What is eventual consistency?	Replicas converge over time rather than immediately. It boosts availability but requires tolerance for stale reads.	
+What is strong consistency?	Reads reflect the most recent write. It simplifies reasoning but adds latency and coordination.	
+What is a write amplification?	Extra writes caused by replication or indexing. It affects storage performance and cost.	
+What is read amplification?	Reading more data than needed for a query. It can slow performance and increase IO.	
+What is a sidecar?	A helper process or container alongside the main service. It handles cross-cutting concerns like logging.	
+What is a service mesh?	Infrastructure for service-to-service communication. It adds observability, security, and traffic control.	
+What is a blue-green deployment?	Running two environments and switching traffic. It reduces risk during releases.	
+What is a canary deployment?	Rolling out to a small subset first. It detects issues before full rollout.	
+What is a feature flag?	A toggle to enable or disable behavior at runtime. It supports safe releases and experiments.	
+What is data migration strategy?	A controlled plan for schema or storage changes. It must maintain compatibility across versions.	
+What is schema versioning?	Managing changes to data formats over time. It prevents breaking older clients.	
+What is a cache stampede?	Many clients miss cache simultaneously and overwhelm the backend. Solutions include request coalescing.	
+What is request coalescing?	Collapsing identical requests into one backend call. It reduces load and duplicate work.	
+What is rate limiting by key?	Applying limits per user or token. It ensures fairness and reduces abuse.	
+What is statelessness?	Each request contains all needed context. Stateless services scale and recover more easily.	
+What is stateful service?	A service that stores local state between requests. It is harder to scale and fail over.	
+What is the cache hierarchy?	Multiple cache layers (client, CDN, server, database). Each layer trades freshness for speed.	
+What is content-based routing?	Routing requests based on payload or headers. It enables specialized handlers.	
+What is a request id?	A unique identifier carried across services. It enables traceability and debugging.	

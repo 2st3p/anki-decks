@@ -1,7 +1,7 @@
 # 01 Computing Mental Models
 
 - Front: What is a bit? | Back: The smallest unit of information, 0 or 1, matching two stable hardware states. All data reduces to bits, so errors often show up as flipped bits.
-- Front: What is a byte? | Back: 8 bits; most memory and storage are counted in bytes. ASCII "A" is 1 byte, while many emojis are 4 bytes in UTF-8, so text size can jump fast.
+- Front: What is a byte? | Back: 8 bits; most memory and storage are counted in bytes. ASCII "A" is 1 byte, while many common emojis take 4 bytes per code point in UTF-8 (and some emoji sequences use multiple code points), so text size can jump fast.
 - Front: What is a nibble? | Back: 4 bits; one hex digit maps to one nibble. It is common in debugging, color codes, and byte-level views.
 - Front: What is a word? | Back: The CPU's natural data size (often 32 or 64 bits). It affects pointer size, alignment, and how much data can be processed at once.
 - Front: Binary vs decimal? | Back: Decimal is base-10, binary is base-2; computers use binary because hardware reliably toggles between two states. Converting between them is a common source of mistakes.
@@ -12,10 +12,10 @@
 - Front: What is LF vs CRLF? | Back: Newline encodings: LF is \n (Unix), CRLF is \r\n (Windows). Mixed line endings cause diffs and tool confusion.
 - Front: Signed vs unsigned integers? | Back: Signed numbers can represent negatives; unsigned cannot. For the same bit width, unsigned has a larger positive range.
 - Front: What is two's complement? | Back: The standard signed-integer encoding where negatives are stored by inverting bits and adding 1. This lets the CPU use the same adder hardware for addition and subtraction.
-- Front: What is integer overflow? | Back: A value exceeds the representable range for its bit width. Some languages wrap (C), others throw errors (Python), and the difference matters for safety.
+- Front: What is integer overflow? | Back: A value exceeds the representable range for its bit width. Some languages wrap (e.g., Java int, unsigned in C), others raise (Python), and in C/C++ signed overflow is undefined behavior.
 - Front: What is floating point? | Back: An approximate real-number representation using sign, exponent, and mantissa (IEEE 754). It provides a huge range but not exact decimals.
 - Front: Why do floats have rounding error? | Back: Many decimal values cannot be exactly represented in binary. Example: 0.1 + 0.2 yields a tiny error instead of exactly 0.3.
-- Front: What are NaN and Infinity? | Back: Special floating-point values: NaN means invalid math, Infinity means overflow or division by zero. NaN propagates, and NaN is not equal to itself.
+- Front: What are NaN and Infinity? | Back: Special floating-point values: NaN means invalid math; Infinity can come from overflow or dividing a nonzero by 0. NaN propagates, and NaN is not equal to itself.
 - Front: What is endianness? | Back: The byte order for multi-byte values in memory. Little-endian is common on PCs; network protocols often use big-endian.
 - Front: Data vs metadata? | Back: Data is the content; metadata describes it (size, type, timestamps). Metadata is critical for search, indexing, and file systems.
 - Front: Text file vs binary file? | Back: Text files store encoded characters and line endings; binary files store arbitrary bytes. Opening a binary file as text can corrupt data.
@@ -74,11 +74,11 @@
 - Front: What is DNS? | Back: The system that translates domain names to IP addresses. DNS is cached at many layers to reduce lookup latency.
 - Front: TCP vs UDP? | Back: TCP is reliable, ordered, and connection-oriented; UDP is faster but best-effort. Choose based on need for reliability and latency.
 - Front: What is the TCP handshake? | Back: SYN, SYN-ACK, ACK establishes a connection before data flows. It adds latency but enables reliable delivery.
-- Front: What is TLS? | Back: A protocol that encrypts and authenticates connections. HTTPS is HTTP over TLS, preventing eavesdropping and tampering.
+- Front: What is TLS? | Back: A protocol that encrypts and authenticates connections, typically using certificates for identity. HTTPS is HTTP over TLS, preventing eavesdropping and tampering.
 - Front: What is the client-server model? | Back: Clients request services or data; servers respond to many clients. It is the default architecture for web and APIs.
 - Front: What is an HTTP request/response? | Back: A request has method, URL, headers, and optional body; a response has a status code, headers, and body. Example: 200 OK, 404 Not Found.
 - Front: What does stateless HTTP mean? | Back: Each request is independent and carries all needed context. State is kept in cookies or tokens rather than on the connection.
-- Front: Cookie vs session? | Back: Cookies live on the client; sessions live on the server and are keyed by a cookie ID. Sessions are more secure but require server-side storage.
+- Front: Cookie vs session? | Back: Cookies live on the client; sessions live on the server and are keyed by a cookie ID. Sessions reduce what you store client-side but require server-side storage (often a shared session store).
 - Front: What is caching? | Back: Storing results to reuse later, reducing latency and load. Effective caching needs invalidation strategies like TTLs or ETags.
 - Front: What is a CDN? | Back: A network of edge servers that cache content close to users. It improves latency and reduces load on origin servers.
 - Front: What is a load balancer? | Back: Distributes traffic across multiple servers to scale and improve availability. It can also do health checks, retries, and TLS termination.

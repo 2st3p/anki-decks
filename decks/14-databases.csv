@@ -1,0 +1,66 @@
+What is a database?	A system for storing and querying data reliably. It provides durability, concurrency control, and indexing.	
+What is a relational database?	A database organized into tables with rows and columns. Relations and keys model structured data.	
+What is a table?	A collection of rows with a defined schema. Each column has a type and constraints.	
+What is a row?	A record representing one entity. Rows are identified by primary keys.	
+What is a column?	A field in a table with a specific data type. Columns define what attributes each row can store.	
+What is a primary key?	A unique identifier for each row. It ensures entity identity and enables efficient lookups.	
+What is a foreign key?	A column that references a primary key in another table. It enforces referential integrity.	
+What is normalization?	Designing schemas to reduce redundancy. It improves consistency but can require more joins.	
+What is denormalization?	Introducing redundancy for performance. It speeds reads at the cost of more complex writes.	
+What is an index?	A data structure that speeds up queries. Indexes trade storage and write cost for fast lookups.	
+What is a B-tree index?	A balanced tree optimized for disk access. It supports range queries efficiently.	
+What is a hash index?	An index for exact matches using hash tables. It is fast but not good for range scans.	
+What is a composite index?	An index on multiple columns. Column order matters for query optimization.	
+What is a covering index?	An index that includes all columns needed for a query. It avoids extra table reads.	
+What is a query plan?	The execution strategy chosen by the database. It affects performance dramatically.	
+What is EXPLAIN?	A command that shows how a query will be executed. It is essential for tuning.	
+What is a full table scan?	Reading every row to answer a query. It is slow for large tables.	
+What is a join?	Combining rows from multiple tables based on a key. Joins are central to relational data modeling.	
+What is an inner join?	Returns rows that match in both tables. Non-matching rows are excluded.	
+What is a left join?	Returns all rows from the left table and matches from the right. Missing matches are null.	
+What is a right join?	The symmetric version of left join. It returns all rows from the right table.	
+What is a full outer join?	Returns all rows from both tables with nulls where there is no match. Not supported by all DBs.	
+What is a cross join?	A Cartesian product of two tables. It can explode in size if used carelessly.	
+What is a transaction?	A group of operations that execute as a single unit. Transactions guarantee data integrity.	
+What is ACID?	Atomicity, Consistency, Isolation, Durability. These properties define reliable transactions.	
+What is isolation?	Ensuring transactions do not interfere with each other. Higher isolation reduces anomalies but may reduce concurrency.	
+What is read committed?	A transaction only reads committed data. It prevents dirty reads but not non-repeatable reads.	
+What is repeatable read?	A transaction sees the same rows on repeated reads. It prevents non-repeatable reads.	
+What is serializable?	The strongest isolation, equivalent to transactions running one at a time. It avoids anomalies but can be slow.	
+What is a dirty read?	Reading uncommitted data from another transaction. It can lead to incorrect decisions.	
+What is a non-repeatable read?	A row changes between two reads in the same transaction. It can cause inconsistencies.	
+What is a phantom read?	New rows appear between two queries in the same transaction. It matters for range queries.	
+What is locking?	Mechanisms that prevent conflicting operations. Locks ensure isolation but can cause contention.	
+What is a deadlock?	Two transactions wait on each other forever. Databases detect and break deadlocks by aborting one.	
+What is MVCC?	Multi-version concurrency control keeps multiple versions of data. It enables high concurrency with consistent reads.	
+What is a write-ahead log (WAL)?	A log of changes written before data pages. WAL enables durability and crash recovery.	
+What is a checkpoint?	A point where dirty pages are flushed to disk. It speeds recovery after crashes.	
+What is replication?	Copying data to multiple nodes for availability and scale. It can be synchronous or asynchronous.	
+What is sharding?	Partitioning data across multiple nodes. It improves scale but complicates queries.	
+What is a partition?	A subset of a table stored separately. It can improve query performance and maintenance.	
+What is a view?	A virtual table defined by a query. It simplifies queries and hides complexity.	
+What is a materialized view?	A view that stores results on disk. It speeds reads but needs refresh.	
+What is a stored procedure?	Logic stored in the database. It can reduce latency but increases coupling.	
+What is a schema migration?	A controlled change to the database schema. Migrations keep code and schema in sync.	
+What is a unique constraint?	A rule that enforces uniqueness on a column or set of columns. It prevents duplicate data.	
+What is a NULL?	A special marker for missing or unknown data. NULL comparisons require IS NULL, not =.	
+What is SQL?	Structured Query Language for querying and modifying relational data. It is declarative rather than procedural.	
+What is SELECT?	The SQL statement to read data. It can include filters, joins, and aggregates.	
+What is WHERE?	A clause that filters rows. Filtering early reduces work and improves performance.	
+What is GROUP BY?	Aggregates rows into groups for summary statistics. It is used with COUNT, SUM, AVG.	
+What is HAVING?	Filters groups after aggregation. It is like WHERE for grouped results.	
+What is ORDER BY?	Sorts results by one or more columns. Sorting can be expensive without indexes.	
+What is a subquery?	A query nested inside another query. It can express complex logic but may hurt performance.	
+What is a transaction isolation anomaly?	Unexpected behavior like dirty reads or phantoms. Isolation levels trade performance for correctness.	
+What is a query optimizer?	The component that chooses execution plans. Good indexing helps the optimizer make fast choices.	
+What is a NoSQL database?	A non-relational database designed for scale and flexibility. Types include document, key-value, wide-column, and graph.	
+What is a document database?	Stores JSON-like documents with flexible schemas. It is good for nested data and evolving structures.	
+What is a key-value store?	Stores values by key with simple operations. It is fast and used for caching.	
+What is a wide-column store?	Stores data by column families, optimized for large-scale analytics. It is used for time-series and big data.	
+What is a graph database?	Stores nodes and edges with rich relationships. It is useful for social graphs and recommendations.	
+What is consistency in databases?	Ensuring data is correct and follows constraints. In distributed systems, consistency has tradeoffs.	
+What is a read replica?	A copy of the database for read scaling. Replication lag can cause stale reads.	
+What is write amplification?	Extra writes caused by indexing or logging. It affects storage performance and wear.	
+What is a primary vs secondary index?	Primary index is on the primary key; secondary indexes are on other columns. Secondary indexes add read speed but write cost.	
+What is a cursor?	A pointer used to iterate over query results. Cursors help with streaming large result sets.	
+What is a transaction rollback?	Reverting changes when a transaction fails. It preserves consistency.	

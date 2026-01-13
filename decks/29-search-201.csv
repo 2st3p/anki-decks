@@ -1,0 +1,50 @@
+What is query intent?	The underlying goal of a user's search. Understanding intent improves ranking and UX.	
+What is navigational query?	A query seeking a specific site or page. Exact matches and brand signals matter most.	
+What is informational query?	A query seeking knowledge. Results should be comprehensive and authoritative.	
+What is transactional query?	A query aiming to take action, like buy or download. Results should prioritize actionability.	
+What is query rewriting?	Automatically modifying queries for better results. It can correct typos and expand synonyms.	
+What is query expansion?	Adding related terms to improve recall. It must be controlled to avoid drift.	
+What is term weighting?	Assigning importance to terms in scoring. BM25 uses term frequency and document length.	
+What is BM25 tuning?	Adjusting parameters like k1 and b to fit corpus behavior. Tuning can improve relevance.	
+What is field weighting?	Boosting matches in certain fields like title. It reflects field importance to relevance.	
+What is document length normalization?	Adjusting scores so long documents are not unfairly favored. BM25 handles this.	
+What is a ranking model?	A function or ML model that scores documents. It can be linear, tree-based, or neural.	
+What is learning to rank (LTR)?	ML methods that learn ranking from labeled data. It uses features and relevance judgments.	
+What is pointwise LTR?	Predicting relevance for each document independently. It is simple but ignores ordering.	
+What is pairwise LTR?	Learning to order pairs of documents. It focuses on relative preferences.	
+What is listwise LTR?	Optimizing ranking of the full list. It aligns with metrics like NDCG.	
+What is NDCG?	Normalized Discounted Cumulative Gain, a ranking metric that rewards placing relevant results high. It is common for search evaluation.	
+What is MAP?	Mean Average Precision, averaging precision across relevant positions. It emphasizes overall ranking quality.	
+What is MRR?	Mean Reciprocal Rank, focusing on the first relevant result. It is useful for navigational queries.	
+What is precision at K?	Precision among the top K results. It aligns with what users typically see.	
+What is recall at K?	The fraction of relevant results in the top K. It is important for multi-relevant queries.	
+What is a relevance judgment scale?	Labels like not relevant, relevant, highly relevant. Graded relevance supports NDCG.	
+What is inter-annotator agreement?	How consistent human judgments are. Low agreement indicates unclear guidelines.	
+What is query set bias?	Evaluation results depend on the chosen query set. Use representative samples.	
+What is offline vs online evaluation?	Offline uses labels; online uses user behavior. Both are needed for confidence.	
+What is an A/B test in search?	Comparing two ranking versions on real user traffic. It measures impact on clicks and engagement.	
+What is click model?	A model that corrects for position bias in clicks. It estimates true relevance from behavior.	
+What is position bias?	Users click higher results more often. It can mislead naive metrics.	
+What is dwell time?	Time spent after clicking a result. It can signal satisfaction or dissatisfaction.	
+What is query understanding?	Parsing and interpreting queries for entities, intent, and structure. It improves matching and ranking.	
+What is entity recognition?	Identifying named entities in queries, like people or places. It enables better results and knowledge panels.	
+What is query segmentation?	Splitting multi-word queries into meaningful phrases. It improves phrase matching and relevance.	
+What is synonym expansion risk?	Expanding too aggressively can reduce precision. Synonyms should be context-aware.	
+What is a query suggestion system?	Predicting likely completions or alternate queries. It relies on logs and popularity.	
+What is a spelling correction model?	Suggesting corrected queries based on edit distance and language models. It improves recall for typos.	
+What is a feature store for search?	A system for managing ranking features. It ensures consistency across training and serving.	
+What is ranking feature drift?	Features change in distribution over time. Drift can degrade model performance.	
+What is model monitoring in search?	Tracking model quality and metrics in production. It detects regressions and bias.	
+What is a reranker?	A second-stage model that reorders top candidates. It improves relevance with more expensive features.	
+What is candidate generation strategy?	A fast retrieval stage that balances recall and speed. It sets the ceiling for ranking quality.	
+What is hybrid retrieval?	Combining lexical and semantic retrieval. It improves coverage for varied queries.	
+What is a relevance feedback loop?	Using user behavior to improve ranking. It can be explicit (ratings) or implicit (clicks).	
+What is a null query?	A query with no matching results. Handling it requires suggestions or fallback content.	
+What is a tail query?	A rare query with little historical data. Models must generalize well to handle tails.	
+What is a head query?	A very common query with lots of data. It often benefits from caching and manual tuning.	
+What is freshness boost?	Increasing ranking for recent content. It is important for news and trending topics.	
+What is personalization in search?	Tailoring results to the user. It can improve relevance but needs privacy safeguards.	
+What is fairness in ranking?	Ensuring no unfair bias in result ordering. It requires monitoring and policy decisions.	
+What is evaluation leakage?	Using test data in training. It inflates metrics and misleads decisions.	
+What is an offline relevance dataset?	Labeled queries and documents for evaluation. It should be diverse and current.	
+What is query log analysis?	Studying historical queries and clicks to spot gaps. It guides synonym tuning and content coverage.	

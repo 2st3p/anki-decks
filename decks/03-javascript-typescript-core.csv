@@ -1,0 +1,73 @@
+What is JavaScript?	A dynamic, interpreted language used in browsers and servers. It powers the web's interactive behavior and many backend services.	
+What is TypeScript?	A superset of JavaScript that adds static typing and compile-time checks. It compiles to plain JavaScript for execution.	
+What is a JS engine?	The runtime that parses and executes JavaScript (e.g., V8). It handles JIT compilation and garbage collection.	
+Why is JS single-threaded?	The language model uses one main thread for execution. Concurrency is achieved with events and async APIs instead of multiple threads.	
+What is the call stack?	The stack of active function calls. Deep recursion can overflow it, and long tasks block the stack.	
+What is the heap in JS?	The memory area where objects and functions are allocated. Garbage collection manages it automatically.	
+What is the event loop?	The mechanism that runs queued callbacks when the call stack is empty. It enables asynchronous behavior without threads.	
+What are microtasks vs macrotasks?	Microtasks (Promise handlers) run before macrotasks (timers). This affects ordering and UI responsiveness.	
+What is a task queue?	A queue of pending callbacks like setTimeout or I/O events. The event loop pulls tasks when the stack is clear.	
+What is a closure?	A function that captures variables from its outer scope. Closures enable encapsulation and callbacks with state.	
+var vs let vs const?	var is function-scoped and hoisted; let and const are block-scoped. const prevents reassignment, not mutation.	
+What is hoisting?	Declarations are moved to the top of their scope at compile time. Accessing let/const before declaration triggers TDZ errors.	
+What is the temporal dead zone (TDZ)?	The time between entering scope and variable declaration where access is invalid. It prevents using let/const before initialization.	
+What are JavaScript primitive types?	string, number, boolean, null, undefined, symbol, bigint. Primitives are immutable and compared by value.	
+Why is typeof null "object"?	It is a historical bug in JavaScript. You must check null explicitly to avoid surprises.	
+What is NaN?	"Not a Number" is a numeric value representing invalid math. NaN is not equal to itself, so use Number.isNaN.	
+What is undefined vs null?	undefined means a value was not set; null is an explicit empty value. Use null when you intentionally mean "no value".	
+== vs ===?	== allows type coercion; === requires type and value match. Use === to avoid surprising comparisons.	
+What is truthy/falsy?	Values like 0, "", null, undefined, NaN are falsy; others are truthy. This matters in conditionals.	
+What is type coercion?	Automatic conversion between types, like "5" * 2 -> 10. Coercion is powerful but can produce confusing results.	
+What is a template literal?	A string using backticks with interpolation like `${x}`. It supports multi-line strings and clearer formatting.	
+What is a string immutability?	Strings cannot be changed in place; operations create new strings. This affects performance in tight loops.	
+What is an array in JS?	An ordered list with numeric indices and dynamic size. Arrays have rich methods like map, filter, reduce.	
+What does map do?	It transforms each element and returns a new array. It is useful for pure, readable transformations.	
+What does filter do?	It keeps elements that satisfy a predicate. It is useful for creating subsets without mutation.	
+What does reduce do?	It folds an array into a single value with an accumulator. It can express sums, counts, and grouped data.	
+What is an object?	A key-value collection used for structured data. Object keys are strings or symbols.	
+What is a prototype?	The object another object inherits from. Prototype chains provide shared methods and inheritance.	
+What is prototype inheritance?	Objects inherit properties through the prototype chain. This differs from class-based inheritance but achieves reuse.	
+What is `this`?	A dynamic reference set by how a function is called. It can be confusing; arrow functions capture lexical this.	
+Arrow function vs function?	Arrow functions do not have their own `this` or `arguments`. They are often used for callbacks.	
+What is a module?	A file with its own scope that exports and imports values. Modules organize code and manage dependencies.	
+CommonJS vs ES Modules?	CommonJS uses require/module.exports; ES Modules use import/export. Node supports both with different rules.	
+What is JSON?	A text format for structured data based on objects and arrays. JSON.parse and JSON.stringify convert between text and objects.	
+What is a Promise?	An object representing a future value. It has states: pending, fulfilled, rejected.	
+Why use async/await?	It makes promise-based code read like synchronous code. It improves readability and error handling.	
+What is a callback?	A function passed to be called later. Too many nested callbacks lead to "callback hell".	
+What is the event loop impact on UI?	Long tasks block rendering and input. Breaking work into smaller tasks keeps the UI responsive.	
+What is a timer (setTimeout)?	A scheduling function that queues a callback after a delay. The delay is a minimum, not a guarantee.	
+What is a race in async code?	The result depends on timing of async operations. You must coordinate with Promise.all or explicit ordering.	
+How does error handling work with Promises?	Use .catch or try/catch with async/await. Unhandled rejections can crash processes.	
+What is an exception?	A runtime error that unwinds the call stack until caught. Use try/catch to recover or add context.	
+What is strict mode?	A safer subset of JavaScript with stricter rules. It prevents silent errors like implicit globals.	
+What is the global object?	In browsers it is window; in Node it is global. Avoid relying on globals to keep code testable.	
+What is a symbol?	A unique primitive used as object keys. Symbols avoid key collisions in shared objects.	
+What is BigInt?	A numeric type for integers beyond Number range. It cannot mix directly with Number without conversion.	
+What is destructuring?	A syntax to unpack arrays or objects into variables. It reduces boilerplate for extracting fields.	
+What is spread/rest?	Spread expands arrays or objects; rest gathers remaining items. It is used for copying and variadic functions.	
+What is immutability in JS?	Many APIs return new objects instead of mutating existing ones. This makes state changes easier to track.	
+What is deep vs shallow copy?	Shallow copies share nested references; deep copies clone nested data. Bugs happen when you assume a deep copy.	
+What is a class in JS?	Syntactic sugar over prototypes for constructor and methods. It does not change the underlying prototype model.	
+What is a getter/setter?	Methods that run when a property is accessed or assigned. They can enforce invariants but should be predictable.	
+What is a map vs object?	Map preserves insertion order and allows non-string keys. Objects are simpler but have prototype pitfalls.	
+What is a Set?	A collection of unique values. It is handy for deduping and fast membership checks.	
+What is a WeakMap/WeakSet?	Collections that do not prevent garbage collection of keys. They are useful for private data and caches.	
+What is a bundle?	A combined file of JS and dependencies for the browser. Bundlers reduce load time and handle modules.	
+What is transpilation?	Converting code to a different version of JS for compatibility. TypeScript and Babel are common tools.	
+What does tsconfig.json do?	It configures the TypeScript compiler. Options control strictness, target JS version, and module output.	
+What is type inference in TS?	The compiler deduces types from usage. This reduces annotations while keeping safety.	
+What is a type annotation?	An explicit type like `let x: number`. It documents intent and catches mismatches.	
+Interface vs type alias?	Interfaces are extendable and mergeable; type aliases are more flexible for unions and intersections.	
+What is a union type?	A type that can be one of several options, like `string | number`. It models real-world variability.	
+What is an intersection type?	A type that combines multiple requirements, like A & B. It is useful for mixing capabilities.	
+What is type narrowing?	Refining a union type based on checks like `typeof` or `in`. It gives safe access to specific members.	
+What is `any` in TS?	A type that disables type checking. It is an escape hatch but should be avoided.	
+What is `unknown` in TS?	A safe top type that requires checks before use. It is better than `any` for external data.	
+What is `never` in TS?	A type for values that never occur. It is used to ensure exhaustive checks in switches.	
+What are generics?	Types with parameters, like `Array<T>`. They enable reusable, type-safe abstractions.	
+What is a type guard?	A function or check that narrows types at runtime. It improves safety when dealing with unknown data.	
+What is structural typing?	Types are compatible based on shape, not explicit inheritance. This is a core TypeScript concept.	
+What is DOM?	The Document Object Model is the tree of elements in a web page. JS interacts with it to manipulate UI.	
+What is event bubbling?	Events propagate up the DOM tree from the target. It enables event delegation patterns.	
+What is a memory leak in JS?	Objects stay referenced and cannot be collected. Global references and forgotten event handlers are common causes.	

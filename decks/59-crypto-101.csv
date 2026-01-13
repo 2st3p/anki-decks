@@ -1,0 +1,64 @@
+What is cryptography?	Techniques for securing information and communication. It covers confidentiality, integrity, and authenticity.	
+What is symmetric encryption?	The same key encrypts and decrypts. It is fast and used for bulk data.	
+What is asymmetric encryption?	Uses a public/private key pair. It enables secure key exchange and signatures.	
+What is a hash function?	A one-way function that maps data to a fixed-size digest. Good hashes are fast and collision-resistant.	
+What is a collision?	Two different inputs produce the same hash. Strong hashes make collisions extremely unlikely.	
+What is preimage resistance?	It should be infeasible to recover input from a hash. This protects data integrity.	
+What is a digital signature?	A cryptographic proof that a message was signed by a private key. It ensures authenticity and integrity.	
+What is a MAC?	A message authentication code using a shared secret. It proves message integrity between two parties.	
+What is key exchange?	A method to agree on a shared secret over an insecure channel. Diffie-Hellman is a classic example.	
+What is Diffie-Hellman?	A protocol for securely deriving a shared secret. It relies on hard math problems like discrete log.	
+What is RSA?	An asymmetric encryption and signature scheme. It is slower and less common than ECC in modern systems.	
+What is elliptic curve cryptography (ECC)?	A family of asymmetric algorithms using elliptic curves. It offers strong security with smaller keys.	
+What is AES?	A widely used symmetric cipher. It is fast and hardware-accelerated on many devices.	
+What is a nonce?	A number used once to ensure uniqueness. Nonces prevent replay attacks in encryption.	
+What is an IV?	An initialization vector that randomizes encryption. It should be unique and sometimes random.	
+What is TLS?	Transport Layer Security encrypts network traffic. It uses certificates and key exchange under the hood.	
+What is a certificate?	A signed document that binds a public key to an identity. Browsers use it to trust websites.	
+What is a CA?	A certificate authority that signs certificates. Trust in CAs is the foundation of HTTPS.	
+What is a man-in-the-middle attack?	An attacker intercepts and alters communications. TLS mitigates this by verifying identities.	
+What is randomness in crypto?	High-quality randomness is required for keys and nonces. Weak randomness breaks security.	
+What is key length?	The size of a key in bits. Longer keys are harder to brute-force.	
+What is brute force?	Trying every possible key until one works. Strong key sizes make this impractical.	
+What is key management?	Securely generating, storing, rotating, and revoking keys. It is often harder than the crypto itself.	
+What is a hardware security module (HSM)?	A device that stores keys securely and performs cryptographic operations. It reduces key exposure.	
+What is public key infrastructure (PKI)?	The system of certificates, CAs, and policies used to manage keys. PKI enables secure identity at scale.	
+What is salting?	Adding random data to passwords before hashing. It prevents rainbow table attacks.	
+What is key stretching?	Making password hashing slower with algorithms like bcrypt or Argon2. It reduces brute force success.	
+What is an HMAC?	A keyed hash for integrity and authentication. It is widely used in APIs and protocols.	
+What is a secure hash for passwords?	Use Argon2, bcrypt, or scrypt. Do not use fast hashes like SHA-256 alone.	
+What is symmetric encryption used for in practice?	Encrypting files, databases, and network payloads. It is usually paired with asymmetric key exchange.	
+What is asymmetric encryption used for?	Exchanging keys and verifying identities. It is too slow for large data.	
+What is signing vs encryption?	Signing proves who sent a message; encryption hides its contents. You often use both.	
+What is integrity?	Assurance that data was not altered. Hashes and signatures provide integrity.	
+What is authenticity?	Assurance that data came from who it claims. Signatures and MACs provide authenticity.	
+What is confidentiality?	Keeping data secret from unauthorized parties. Encryption provides confidentiality.	
+What is a replay attack?	Re-sending a valid message to cause harm. Nonces and timestamps mitigate it.	
+What is key rotation?	Periodically replacing keys to limit damage if compromised. It requires careful rollout.	
+What is forward secrecy?	Past sessions stay secure even if long-term keys are exposed. TLS with ephemeral keys provides this.	
+What is a cipher mode?	A method for applying a block cipher, like CBC or GCM. GCM provides authenticated encryption.	
+What is authenticated encryption?	Encryption that also guarantees integrity, like AES-GCM. It prevents tampering and padding attacks.	
+What is padding?	Adding bytes so data fits a block size. Incorrect padding handling can cause vulnerabilities.	
+What is a side-channel attack?	Extracting secrets from timing or power usage. Constant-time implementations reduce risk.	
+What is constant-time code?	Code that runs in the same time regardless of inputs. It helps prevent timing attacks.	
+What is key derivation?	Deriving multiple keys from a single secret using KDFs. It avoids reusing raw keys.	
+What is a KDF?	A key derivation function like HKDF. It expands or strengthens key material.	
+What is base64?	An encoding for binary data, not encryption. It is often used to transmit keys safely.	
+What is a checksum?	A simple integrity check, not cryptographic. It detects random errors, not attacks.	
+What is threat modeling in crypto?	Defining attackers and goals before choosing algorithms. It prevents over- or under-engineering.	
+What is "don't roll your own crypto"?	Use vetted libraries and protocols. Custom crypto implementations are easy to break.	
+What is key escrow?	A third party holds a copy of a key. It can aid recovery but creates trust risks.	
+What is secure storage on a device?	Use Keychain or secure enclaves where available. Avoid storing secrets in plain files.	
+What is a secure enclave?	Hardware that isolates key operations. It reduces exposure to software attacks.	
+What is an API signature?	A signed request (often HMAC) that proves the sender knows a secret. It prevents tampering and replay.	
+What is time-based validation?	Using timestamps to prevent replay. The server rejects requests outside a time window.	
+What is a nonce reuse problem?	Reusing a nonce can break encryption security. Always generate unique nonces.	
+Why are random number generators critical?	Weak RNGs create predictable keys. Use cryptographic RNGs provided by the OS.	
+What is key compromise?	When a secret key leaks. Incident response should include rotation and revocation.	
+What is a cryptographic primitive?	A basic building block like a hash or cipher. Protocols combine primitives to solve real problems.	
+What is a protocol?	A defined sequence of cryptographic steps. Correct protocols are as important as strong primitives.	
+What is an attack surface in crypto?	All places secrets can leak, including logs and crash dumps. Reduce exposure by design.	
+What is secure key storage on servers?	Use HSMs or key management services. Avoid environment variables or code-based secrets.	
+What is key revocation?	Invalidating a key or certificate after compromise. It requires distribution of revocation status.	
+What is certificate pinning risk?	It can break connectivity if certificates rotate. It must be managed carefully.	
+What is perfect forward secrecy in TLS?	Using ephemeral keys so captured traffic stays safe later. It is a modern TLS default.	

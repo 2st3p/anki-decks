@@ -1,0 +1,50 @@
+What is RAG architecture?	A pipeline that retrieves documents and feeds them to the model. It reduces hallucinations and improves accuracy.	
+What is chunking in RAG?	Splitting documents into passages for retrieval. Chunk size affects recall and context fit.	
+What is overlap in chunking?	Repeating text across chunks to preserve context. It improves recall but increases index size.	
+What is an embedding model choice?	The model used to create vectors for retrieval. Domain-specific embeddings often improve relevance.	
+What is vector search recall?	How often the right chunks are retrieved. Low recall limits final answer quality.	
+What is a reranker?	A model that reorders retrieved chunks by relevance. It improves RAG accuracy.	
+What is hybrid retrieval in RAG?	Combining lexical and vector search. It improves both precision and recall.	
+What is query rewriting for RAG?	Reformulating queries to improve retrieval. It can be done by a small model or rules.	
+What is grounding in RAG responses?	Tying answers to retrieved sources. It increases trust and reduces hallucinations.	
+What is citation generation?	Linking outputs to source documents. It improves transparency and debugging.	
+What is a context budget?	A limit on how many tokens can be passed to the model. It forces careful selection of evidence.	
+What is a retrieval filter?	Restricting search by metadata like date or source. It improves relevance for structured constraints.	
+What is a knowledge base update strategy?	Keeping documents fresh and reindexing when content changes. Stale data hurts accuracy.	
+What is hallucination detection?	Identifying unsupported statements. Methods include retrieval checks and consistency scoring.	
+What is fine-tuning?	Training a model on task-specific data. It changes the model weights for improved performance.	
+What is instruction tuning vs fine-tuning?	Instruction tuning focuses on task following; fine-tuning can be domain adaptation. Both improve usefulness.	
+What is LoRA?	Low-Rank Adaptation, a parameter-efficient fine-tuning method. It reduces cost and memory.	
+What is full fine-tuning risk?	It can overfit or degrade general ability. It requires strong evaluation and data quality.	
+What is data curation for fine-tuning?	Selecting high-quality, representative examples. Poor data produces poor behavior.	
+What is alignment in LLMs?	Training models to follow human intent and safety rules. It reduces harmful outputs.	
+What is RLHF in practice?	Using human preference data to train a reward model. It steers model behavior.	
+What is DPO?	Direct Preference Optimization, a simpler alternative to RLHF. It optimizes for preferred outputs directly.	
+What is evaluation for LLMs?	Measuring quality across tasks, safety, and truthfulness. Eval should include both automated and human checks.	
+What is a benchmark limitation?	Benchmarks can be gamed and may not match real tasks. Use task-specific evaluations too.	
+What is prompt evaluation?	Systematic testing of prompt variants. It improves reliability without model changes.	
+What is hallucination rate?	The frequency of unsupported outputs. It should be measured and tracked.	
+What is a red team test?	Adversarial testing for unsafe outputs. It strengthens safety controls.	
+What is a guardrail in LLM apps?	Rules or filters that enforce safe behavior. Guardrails combine prompts, filters, and policies.	
+What is tool grounding?	Using external tools to verify facts. It improves correctness in factual tasks.	
+What is retrieval failure mode?	The model answers without relevant evidence. Good UX should surface uncertainty.	
+What is model routing?	Choosing among models based on task complexity. It balances cost and quality.	
+What is batching in inference?	Running multiple requests together. It improves throughput but can add latency.	
+What is prompt injection defense?	Sanitizing inputs and separating system instructions. It reduces prompt hijacking risk.	
+What is data privacy risk in LLMs?	Sensitive data could be leaked in outputs. Use redaction and data controls.	
+What is evaluation leakage?	Using test data in training or prompts. It inflates metrics and misleads decisions.	
+What is context window planning?	Deciding what information to include. Good planning improves accuracy and reduces cost.	
+What is chain-of-thought leakage?	Exposing internal reasoning can leak sensitive info. Some systems avoid showing full reasoning.	
+What is output formatting enforcement?	Using schemas or parsers to ensure valid output. It improves integration reliability.	
+What is self-consistency?	Sampling multiple outputs and selecting the most consistent. It can improve accuracy for reasoning tasks.	
+What is retrieval evaluation?	Measuring recall and precision of retrieved chunks. It reveals bottlenecks in RAG.	
+What is a retriever vs reader?	Retriever finds documents; reader or generator produces the answer. Both must be tuned.	
+What is a context cache?	Reusing retrieved context across similar queries. It reduces cost and latency.	
+What is fine-tune deployment risk?	Behavior changes may break downstream systems. Versioning and tests are required.	
+What is a model card?	Documentation of model behavior, limits, and intended use. It supports responsible deployment.	
+What is safety alignment tradeoff?	Stronger safety can reduce usefulness. Find a balance for your domain.	
+What is retrieval freshness?	How up-to-date the indexed data is. Freshness gaps cause stale answers even with perfect retrieval.	
+What is eval harness?	A repeatable testing setup for prompts, models, and data. It prevents regressions during iteration.	
+What is prompt caching?	Reusing responses for identical prompts. It reduces cost and improves latency for repeats.	
+What is LLM observability?	Tracking latency, cost, and quality metrics in production. It helps catch drift and failures early.	
+What is fallback strategy in LLM apps?	A safe alternative when the model fails, like keyword search or a template. It preserves UX during outages.	

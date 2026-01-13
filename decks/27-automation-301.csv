@@ -1,0 +1,50 @@
+What is an event-driven system?	A system where actions are triggered by events instead of schedules. It reduces latency and scales well.	
+What is a workflow engine?	A system that orchestrates multi-step processes with retries and state. Examples include Temporal and Airflow.	
+What is a DAG?	A directed acyclic graph of tasks with dependencies. It defines execution order in workflows.	
+What is orchestration vs choreography?	Orchestration has a central controller; choreography uses distributed event reactions. Orchestration gives visibility, choreography reduces coupling.	
+What is a state machine?	A model of states and transitions. Workflow engines use state machines to track progress.	
+What is a long-running workflow?	A process that spans minutes to days. It needs durable state and retries across restarts.	
+What is durable execution?	The system persists workflow state so it can resume after failure. It improves reliability.	
+What is exactly-once workflow execution?	Ensuring steps run once in effect despite retries. It relies on idempotency and durable state.	
+What is compensation logic?	Undo actions when a later step fails. It is the basis of saga workflows.	
+What is a saga orchestration?	Coordinating a series of steps with compensations. It handles distributed transactions safely.	
+What is a timeout in workflows?	Limits how long a step can run. Timeouts prevent stuck workflows.	
+What is a heartbeat in workflows?	Periodic signals from a worker to show progress. Missing heartbeats can trigger retries.	
+What is a retry policy in workflows?	Rules for retrying steps with backoff and limits. It balances reliability and load.	
+What is a circuit breaker in workflows?	Stop calling a failing dependency and surface errors. It protects downstream systems.	
+What is idempotent activity?	A step that can be repeated without side effects. It is critical for retries.	
+What is a workflow versioning strategy?	Changing workflows without breaking running instances. Versioning ensures compatibility over time.	
+What is event sourcing in automation?	Storing state changes as events. It enables auditability and replay.	
+What is an event bus?	A system for publishing and subscribing to events. It decouples producers and consumers.	
+What is schema registry for events?	A system that manages event schema versions. It prevents breaking changes.	
+What is backpressure in event streams?	Slowing producers when consumers cannot keep up. It prevents overload and data loss.	
+What is a dead letter topic?	A place for events that failed processing. It enables manual review and replay.	
+What is replayability?	The ability to reprocess historical events. It supports debugging and new consumers.	
+What is an idempotency key?	A unique identifier for a workflow or task. It prevents duplicates across retries.	
+What is a worker leasing pattern?	Assigning tasks with time-bound leases. It prevents stuck work and allows reassignment.	
+What is a distributed scheduler?	A system that schedules tasks across a cluster. It handles failover and load balancing.	
+What is a workflow visibility API?	Queries to inspect running and completed workflows. It improves debugging and ops.	
+What is a task queue partitioning?	Splitting work across queues for scale. It prevents hotspots and bottlenecks.	
+What is priority scheduling in workflows?	Processing urgent tasks first. It improves responsiveness for critical tasks.	
+What is a deterministic workflow?	Workflow logic that produces the same results on replay. It is required for durable execution engines.	
+What is a side effect in a workflow?	An external action like sending an email. Side effects must be idempotent or isolated.	
+What is workflow observability?	Logs, metrics, and traces for workflow steps. It helps diagnose failures and delays.	
+What is SLA-aware automation?	Automation that tracks deadlines and escalations. It is critical for time-sensitive processes.	
+What is an approval step?	A human-in-the-loop stage in an automated workflow. It balances automation with control.	
+What is data lineage in automation?	Tracking how data moves and transforms. It supports auditability and debugging.	
+What is a control plane?	The system that manages workflow execution. It coordinates workers and state.	
+What is a data plane?	The workers that execute tasks. It scales independently of the control plane.	
+What is graceful degradation in automation?	Continuing partial workflows when dependencies fail. It keeps critical tasks running.	
+What is a compensation backlog?	A queue of rollback actions waiting to run. It ensures cleanup after failures.	
+What is a backfill in event systems?	Reprocessing old events for new logic. It requires idempotent handling.	
+What is a workflow testing strategy?	Unit tests for activities and integration tests for full workflows. It catches errors early.	
+What is a sandbox workflow environment?	A safe environment to test automation. It prevents real side effects.	
+What is a throttling policy in workflows?	Limits concurrency to protect dependencies. It prevents overload during spikes.	
+What is a reliability budget for automation?	A target failure rate or error budget. It guides tradeoffs between speed and safety.	
+What is at-least-once delivery in workflows?	Events or tasks may be delivered more than once. Workflows must be idempotent to avoid duplicates.	
+What is an activity timeout vs workflow timeout?	Activity timeout limits a single step; workflow timeout caps the whole process. Separating them prevents runaway workflows.	
+What is workflow state snapshotting?	Periodically persisting state to durable storage. It speeds recovery and reduces replay cost.	
+What is event ordering guarantee?	The promise about sequence of events, often per key or topic. Ordering simplifies stateful processing.	
+What is concurrency control in workflows?	Limiting parallel steps with semaphores or quotas. It prevents resource starvation and race conditions.	
+What is a retry storm?	Many retries firing at once after an outage. Jitter and backoff reduce the blast.	
+What is workflow migration?	Moving running workflows to new code or infrastructure. It requires compatibility and careful versioning.	

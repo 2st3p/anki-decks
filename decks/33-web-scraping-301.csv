@@ -1,0 +1,50 @@
+What is a distributed crawler?	A crawler running across many machines with shared queues and coordination. It enables large-scale crawling.	
+What is crawl scheduling?	Deciding when to revisit pages. It balances freshness with resource limits.	
+What is a crawl frontier?	The queue of URLs to visit. It requires prioritization and deduping.	
+What is URL deduplication at scale?	Preventing the same URL from being fetched multiple times. It requires hashing and canonicalization.	
+What is canonical URL normalization?	Standardizing URLs by removing fragments and sorting parameters. It reduces duplicates.	
+What is politeness per domain?	Enforcing request limits per host. It prevents overload and blocks.	
+What is adaptive crawl rate?	Adjusting crawl speed based on server response. It reduces errors and bans.	
+What is multi-tenant crawling?	Sharing crawler infrastructure across clients or projects. It requires fairness and isolation.	
+What is a crawl budget?	The maximum requests allowed for a site or timeframe. It controls scale and cost.	
+What is URL scoring?	Ranking URLs by expected value. It optimizes crawler focus on important pages.	
+What is link extraction?	Parsing pages to discover new URLs. It expands crawl coverage.	
+What is a sitemap strategy?	Using sitemaps as a high-quality source of URLs. It improves crawl efficiency.	
+What is content prioritization?	Focusing on pages with high value or freshness. It reduces wasted work.	
+What is a crawl loop?	Repeatedly crawling similar pages due to link traps. It wastes resources and must be avoided.	
+What is a trap detection?	Identifying infinite URL patterns. Use heuristics like URL depth limits.	
+What is a distributed queue?	A queue shared by many workers. It must support high throughput and reliability.	
+What is a partitioned queue?	Splitting queues by domain or priority. It improves fairness and scaling.	
+What is a lease-based task assignment?	Workers take tasks with time-bound leases. It prevents lost tasks on worker failure.	
+What is a fetcher?	The component that downloads pages. It handles retries, timeouts, and headers.	
+What is a parser stage?	The component that extracts data from HTML. It should be isolated for reliability.	
+What is a pipeline stage failure?	Errors in parsing or storage can block progress. Use retries and dead-letter handling.	
+What is a dead-letter queue in crawling?	A place for failed URLs. It allows later analysis and reprocessing.	
+What is crawl freshness metric?	How recently pages were last fetched. It drives scheduling and product quality.	
+What is incremental indexing?	Updating indexes as new pages are crawled. It keeps search results current.	
+What is content hashing at scale?	Hashing page content to detect changes. It reduces unnecessary processing.	
+What is storage pipeline?	The flow from fetch to parse to store. It must handle high volume and schema changes.	
+What is raw storage vs processed storage?	Raw keeps original HTML; processed stores extracted fields. Keeping both enables reprocessing.	
+What is data lineage in scraping?	Tracking source URLs, timestamps, and extraction versions. It supports auditing and debugging.	
+What is schema evolution in scraping?	Changing fields as site structures change. Versioned schemas prevent breaking downstream systems.	
+What is backpressure in pipelines?	Slowing upstream stages when downstream is overloaded. It prevents queue explosions.	
+What is retry classification?	Retrying only transient errors. Permanent errors should be skipped to save resources.	
+What is multi-region crawling?	Crawling from different regions to reduce latency and access region-specific content.	
+What is content dedupe across domains?	Identifying the same content under different URLs. It reduces duplicates in storage and search.	
+What is crawler observability?	Metrics for fetch rate, errors, and queue depth. It is essential for large-scale reliability.	
+What is per-domain budgeting?	Allocating crawl resources by domain. It prevents popular domains from starving others.	
+What is throttling by response code?	Slowing down when 429 or 503 responses appear. It improves success rates.	
+What is a fetch timeout?	Max time to wait for a response. It prevents slow servers from blocking workers.	
+What is a robots cache?	Caching robots.txt per domain. It reduces repeated fetches and respects policies.	
+What is link graph storage?	Storing relationships between pages. It supports ranking and site analysis.	
+What is duplicate content filtering?	Removing identical or near-identical pages. It improves index quality.	
+What is crawl prioritization by recency?	Favoring recently updated pages. It improves freshness for dynamic content.	
+What is content extraction versioning?	Tracking which extraction rules were used. It helps compare outputs over time.	
+What is load testing for crawlers?	Simulating high crawl volume to identify bottlenecks. It prevents outages at scale.	
+What is capacity planning for crawling?	Estimating compute and storage needs. It avoids running out of resources mid-crawl.	
+What is a crawl audit?	Reviewing what was fetched, missed, or blocked. It guides improvements and compliance.	
+What is change frequency estimation?	Predicting how often pages update. It helps schedule recrawls efficiently.	
+What is host-level concurrency control?	Limiting parallel requests per host. It enforces politeness and reduces bans.	
+What is URL canonicalization at scale?	Consistent normalization across workers. It prevents duplicate scheduling and storage.	
+What is near-duplicate detection?	Using hashes like SimHash to detect similar pages. It reduces storage and index noise.	
+What is recrawl prioritization by value?	Revisiting high-impact pages more often. It maximizes freshness for important content.	

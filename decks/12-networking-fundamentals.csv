@@ -1,0 +1,60 @@
+What is a network?	A set of devices connected to exchange data. Networks enable communication and resource sharing.	
+What is the OSI model?	A 7-layer conceptual model: physical, data link, network, transport, session, presentation, application. It helps reason about protocols.	
+What is the TCP/IP model?	A practical 4-layer model: link, internet, transport, application. Most internet protocols map to this model.	
+What is an IP address?	A numeric identifier for a device on a network. IPv4 is 32 bits, IPv6 is 128 bits.	
+What is a subnet?	A logical division of an IP network. Subnets control routing and broadcast domains.	
+What is CIDR notation?	A compact way to express subnet masks, like 192.168.1.0/24. It defines the size of a network.	
+What is a router?	A device that forwards packets between networks. It chooses paths based on routing tables.	
+What is a switch?	A device that connects devices within a LAN. It forwards frames based on MAC addresses.	
+What is a MAC address?	A hardware identifier for network interfaces. It operates at the data link layer.	
+What is ARP?	Address Resolution Protocol maps IP addresses to MAC addresses on a local network. It is used before sending frames.	
+What is DNS?	The system that resolves domain names to IP addresses. DNS is cached at many layers for speed.	
+What is a port?	A logical endpoint for a service on a host. Ports allow multiple services on one IP.	
+What is a socket?	An endpoint for network communication defined by IP and port. Sockets can be TCP or UDP.	
+What is TCP?	A reliable, ordered, connection-oriented protocol. It handles retransmission and congestion control.	
+What is UDP?	An unreliable, connectionless protocol. It is faster for real-time or loss-tolerant use cases.	
+What is the TCP handshake?	SYN, SYN-ACK, ACK establishes a connection. It confirms both sides are reachable.	
+What is TCP teardown?	FIN and ACK packets close a connection gracefully. Proper teardown avoids resource leaks.	
+What is packet loss?	When packets fail to reach their destination. It increases latency due to retransmissions.	
+What is latency?	The time it takes for data to travel from sender to receiver. It affects user experience and system responsiveness.	
+What is throughput?	The amount of data transmitted per second. It is limited by bandwidth, latency, and protocol overhead.	
+What is bandwidth?	The maximum data rate of a link. It is the capacity, not the actual throughput.	
+What is jitter?	Variability in latency over time. High jitter hurts real-time audio and video.	
+What is MTU?	Maximum Transmission Unit, the largest packet size on a link. MTU mismatches can cause fragmentation issues.	
+What is fragmentation?	Splitting packets to fit MTU limits. It adds overhead and can reduce performance.	
+What is congestion control?	TCP algorithms that prevent network overload. It adjusts sending rate based on feedback.	
+What is the slow start?	TCP starts with a small window and grows quickly. It probes available capacity safely.	
+What is a NAT?	Network Address Translation maps private IPs to a public IP. It conserves IPv4 space and adds isolation.	
+What is a firewall?	A device or software that filters traffic based on rules. It protects networks from unwanted access.	
+What is a load balancer?	Distributes traffic across servers to improve reliability and scale. It can operate at L4 or L7.	
+What is L4 vs L7 load balancing?	L4 uses transport-level info like IP/port; L7 uses application data like HTTP headers.	
+What is HTTP?	A text-based application protocol for web communication. It is stateless and request-response.	
+What is HTTPS?	HTTP over TLS, providing encryption and authentication. It prevents eavesdropping and tampering.	
+What is TLS?	Transport Layer Security, the protocol that secures connections. It uses certificates and key exchange.	
+What is a certificate?	A signed document binding a public key to a domain. It enables trust in TLS connections.	
+What is a CA?	A Certificate Authority that issues and signs certificates. Browsers trust a set of CAs.	
+What is a DNS TTL?	The time a DNS record can be cached. Lower TTLs allow faster changes but increase DNS load.	
+What is a proxy?	An intermediary that forwards requests. Proxies can add caching, security, or access control.	
+What is a reverse proxy?	A proxy in front of servers that handles inbound traffic. It can terminate TLS and load balance.	
+What is a CDN?	A distributed network of edge servers that cache content. It improves latency and reduces origin load.	
+What is keep-alive?	Reusing a TCP connection for multiple HTTP requests. It reduces handshake overhead.	
+What is HTTP/2?	A newer HTTP version with multiplexing and header compression. It improves performance on modern browsers.	
+What is HTTP/3?	HTTP over QUIC, built on UDP. It reduces handshake latency and improves performance on lossy networks.	
+What is QUIC?	A transport protocol over UDP that provides encryption and multiplexing. It powers HTTP/3.	
+What is a socket timeout?	A limit on how long a connection can wait. Timeouts prevent hung requests.	
+What is a retransmission?	Resending lost packets to ensure reliable delivery. TCP handles this automatically.	
+What is a three-way handshake for UDP?	UDP has no handshake; it is connectionless. Applications must handle ordering and reliability if needed.	
+What is a private IP range?	IP ranges reserved for local networks, like 192.168.x.x. These are not routable on the public internet.	
+What is a public IP?	An address routable on the internet. Public IPs are typically provided by ISPs or cloud providers.	
+What is a VPN?	A secure tunnel between networks over the internet. VPNs provide privacy and access to private networks.	
+What is a VLAN?	A virtual LAN that segments a physical network. It separates traffic for security and management.	
+What is a routing table?	A list of routes that determine where packets go. Routers use it to forward traffic.	
+What is ICMP?	A protocol used for network diagnostics, like ping. It reports errors and reachability.	
+What is ping?	A tool that uses ICMP to check reachability and latency. It is a basic connectivity test.	
+What is traceroute?	A tool that shows the path packets take through the network. It helps diagnose routing issues.	
+What is DNS caching?	Storing DNS results to reduce lookup time. It can cause stale records if TTL is long.	
+What is a port scan?	Probing ports to discover open services. It is used for diagnostics and security testing.	
+What is an ephemeral port?	A temporary client-side port used for outgoing connections. Servers listen on well-known ports.	
+What is NAT traversal?	Techniques to allow inbound connections through NAT, like STUN or TURN. It is used in real-time apps.	
+What is packet capture?	Recording network traffic for analysis. Tools like tcpdump or Wireshark are used for debugging.	
+What is MTTR vs MTBF?	Mean time to recovery vs mean time between failures. They measure reliability and support planning.	

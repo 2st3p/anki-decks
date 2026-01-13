@@ -1,0 +1,52 @@
+What is a read-heavy workload?	Many more reads than writes. It benefits from caching and read replicas.	
+What is a write-heavy workload?	Many writes relative to reads. It needs careful indexing and write optimization.	
+What is cache aside pattern?	The app reads from cache and falls back to DB on miss. It is simple and widely used.	
+What is write-through caching?	Writes go to cache and DB together. It keeps cache consistent but adds latency.	
+What is write-behind caching?	Writes are buffered in cache and flushed later. It improves speed but risks data loss.	
+What is cache invalidation strategy?	Rules to remove stale data, like TTL or explicit invalidation. Bad invalidation causes stale results.	
+What is cache stampede?	Many requests miss cache simultaneously and overload the DB. Use locking or request coalescing.	
+What is request coalescing?	Combine identical concurrent requests into one. It reduces backend load on cache misses.	
+What is a distributed cache?	A cache shared across multiple servers. It improves consistency but adds network overhead.	
+What is a cache key design?	Choosing keys that uniquely represent a response. Poor keys cause collisions or incorrect hits.	
+What is pagination strategy?	Offset-based is simple; cursor-based scales better and avoids duplicates under writes. Cursor is preferred at scale.	
+What is cursor pagination?	Using a stable cursor (like id or timestamp) to fetch next items. It avoids large offsets and improves performance.	
+What is search integration?	Using a search index for full-text or relevance queries. It offloads complex queries from the DB.	
+What is a search index?	A structure optimized for text search and ranking. It is updated separately from the primary DB.	
+What is eventual consistency in search?	Search results may lag behind DB writes. Sync delays must be handled in UI and UX.	
+What is background processing?	Work handled outside request-response flow. It improves latency and reliability for heavy tasks.	
+What is a job queue?	A buffer of tasks for workers. It allows retries and scaling of background work.	
+What is a worker?	A process that consumes jobs from a queue. Workers handle tasks asynchronously.	
+What is retry strategy for jobs?	Controlled retries with backoff. It avoids repeated failures and overload.	
+What is a dead letter queue?	A queue for failed jobs that exceed retry limits. It supports manual inspection.	
+What is idempotency for jobs?	A job can be run multiple times safely. It prevents duplicate side effects.	
+What is outbox pattern?	Write events to a DB table and publish later. It keeps DB changes and events consistent.	
+What is transactional messaging?	Guaranteeing that DB updates and message publishing stay in sync. It prevents lost events.	
+What is a distributed lock?	A lock shared across instances. It prevents duplicate work but must handle failure.	
+What is rate limiting by endpoint?	Different limits per API route. It protects expensive endpoints.	
+What is an API gateway?	A front door for APIs handling auth, routing, and throttling. It centralizes cross-cutting concerns.	
+What is circuit breaker usage?	Preventing calls to failing dependencies. It improves system stability during outages.	
+What is bulkhead isolation?	Separating resources per dependency. It prevents one service from exhausting all resources.	
+What is timeout tuning?	Setting timeouts based on expected latency. Too short causes errors, too long causes resource waste.	
+What is database indexing strategy?	Index fields used in filters and joins. Over-indexing slows writes and uses memory.	
+What is query optimization?	Improving SQL with better indexes and plan choices. Use EXPLAIN to verify.	
+What is N+1 query problem?	Many small queries instead of one join. It hurts performance and is common in ORMs.	
+What is batching?	Grouping multiple operations into one request. It improves efficiency and reduces overhead.	
+What is bulk API?	Endpoints that accept multiple items per request. They reduce round trips and server load.	
+What is connection pooling?	Reusing DB connections. It reduces connection overhead and improves performance.	
+What is connection leak?	Failing to return a connection to the pool. It can exhaust resources and cause outages.	
+What is graceful shutdown?	Stopping new requests and finishing in-flight work. It prevents dropped requests during deploys.	
+What is zero-downtime deploy?	Rolling updates without service interruption. It requires careful health checks and load balancing.	
+What is versioned API rollout?	Introducing new endpoints or versions without breaking clients. It supports gradual migration.	
+What is schema evolution?	Changing data models while maintaining backward compatibility. It avoids breaking older clients.	
+What is data validation pipeline?	Validating input at the edge and inside services. It reduces bad data and failure chains.	
+What is a service contract?	Clear expectations for inputs, outputs, and errors. It prevents integration surprises.	
+What is SLA-driven design?	Designing based on latency and availability targets. It influences caching and redundancy choices.	
+What is observability instrumentation?	Adding logs, metrics, and traces around critical paths. It improves debugging and performance tuning.	
+What is request hedging?	Sending duplicate requests to reduce tail latency. It increases load and must be limited.	
+What is read-your-writes consistency?	The user sees their own updates immediately. It often requires sticky sessions or primary reads.	
+What is sticky session?	Routing a user to the same backend instance. It helps with in-memory session state but reduces flexibility.	
+What is stateful vs stateless backend?	Stateless services are easier to scale; stateful services require sticky sessions or shared storage.	
+What is API caching?	Caching full responses or common queries. It improves latency for repeated requests.	
+What is schema validation?	Checking requests and responses against a schema. It improves reliability and documentation.	
+What is a webhook retry policy?	Retrying outbound webhooks with backoff and idempotency. It handles transient failures.	
+What is a data pipeline?	A system that moves and transforms data between services. It needs monitoring and backpressure controls.	

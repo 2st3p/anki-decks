@@ -1,0 +1,55 @@
+What is a vector?	An ordered list of numbers representing magnitude and direction. Vectors represent features or embeddings.	
+What is a matrix?	A 2D array of numbers. Matrices represent transformations and datasets.	
+What is a scalar?	A single number. Scalars scale vectors and matrices.	
+What is vector addition?	Adding corresponding elements of two vectors. It combines directions and magnitudes.	
+What is scalar multiplication?	Multiplying a vector by a scalar. It scales the vector's magnitude.	
+What is a dot product?	Sum of element-wise products of two vectors. It measures alignment and similarity.	
+What is cosine similarity?	Dot product of normalized vectors. It measures angle regardless of magnitude.	
+What is a matrix multiplication?	Combining rows and columns to produce a new matrix. It represents composition of linear transformations.	
+What is matrix-vector multiplication?	Applying a linear transformation to a vector. It is the basis of linear models.	
+What is the identity matrix?	A matrix that leaves vectors unchanged when multiplied. It acts like 1 for matrices.	
+What is a transpose?	Flipping a matrix over its diagonal. It swaps rows and columns.	
+What is a symmetric matrix?	A matrix equal to its transpose. Symmetric matrices have real eigenvalues.	
+What is a diagonal matrix?	A matrix with non-zero entries only on the diagonal. It simplifies computations.	
+What is a determinant?	A scalar value representing volume scaling and invertibility. Zero determinant means non-invertible.	
+What is a matrix inverse?	A matrix that undoes another matrix. Inverses exist only for square, full-rank matrices.	
+What is rank?	The number of linearly independent rows or columns. Rank indicates the dimension of the space spanned.	
+What is linear independence?	No vector in the set can be written as a combination of others. It indicates unique directions.	
+What is a basis?	A set of linearly independent vectors that span a space. Bases define coordinate systems.	
+What is span?	The set of all linear combinations of vectors. It defines a subspace.	
+What is a subspace?	A subset of a vector space closed under addition and scalar multiplication. It represents constrained spaces.	
+What is projection?	Mapping a vector onto a subspace. It is used in least squares and PCA.	
+What is orthogonality?	Two vectors are orthogonal if their dot product is zero. Orthogonal vectors represent independent directions.	
+What is orthonormal?	Vectors that are orthogonal and unit length. Orthonormal bases simplify calculations.	
+What is eigenvector and eigenvalue?	Eigenvectors are directions unchanged by a matrix; eigenvalues scale them. They reveal important structure.	
+What is eigen decomposition?	Representing a matrix using its eigenvalues and eigenvectors. It applies to symmetric matrices.	
+What is SVD?	Singular Value Decomposition factors a matrix into U, Sigma, V^T. It works for any matrix and is used for compression.	
+What is PCA?	Principal Component Analysis reduces dimensionality by finding directions of max variance. It uses eigenvectors or SVD.	
+What is a norm?	A measure of vector length, like L2 norm. Norms quantify size or error.	
+What is L1 vs L2 norm?	L1 sums absolute values; L2 uses square root of sum of squares. L1 encourages sparsity.	
+What is a unit vector?	A vector of length 1. It represents direction without magnitude.	
+What is a matrix trace?	Sum of diagonal elements. It relates to eigenvalues and linear algebra identities.	
+What is a diagonalization?	Transforming a matrix into diagonal form via eigenvectors. It simplifies powers and exponentials.	
+What is a positive definite matrix?	A symmetric matrix with positive eigenvalues. It defines a valid quadratic form.	
+What is a quadratic form?	An expression like x^T A x. It appears in optimization and loss functions.	
+What is a gradient?	A vector of partial derivatives. It points in the direction of steepest increase.	
+What is a Jacobian?	A matrix of partial derivatives for vector-valued functions. It generalizes gradients.	
+What is a Hessian?	A matrix of second derivatives. It describes curvature and is used in optimization.	
+What is a linear system?	A set of linear equations, often written Ax = b. Solving it is core to regression and optimization.	
+What is Gaussian elimination?	A method to solve linear systems by row operations. It is a standard algorithm.	
+What is numerical stability?	Sensitivity to rounding errors. Stable algorithms are important for large-scale ML.	
+What is conditioning?	How small changes in input affect output. Poorly conditioned matrices cause unstable solutions.	
+What is a sparse matrix?	A matrix with many zeros. Sparse representations save memory and compute.	
+What is a dense matrix?	A matrix with few zeros. Dense operations are often faster on small matrices.	
+What is matrix factorization?	Decomposing a matrix into simpler matrices. It is used for recommendation and compression.	
+What is low-rank approximation?	Approximating a matrix using fewer dimensions. It reduces noise and storage.	
+What is a kernel trick?	Using inner products in high-dimensional space without explicit mapping. It enables nonlinear models.	
+What is a Gram matrix?	A matrix of dot products between vectors. It is used in kernel methods.	
+What is a vector space?	A set of vectors closed under addition and scalar multiplication. It defines the algebraic structure used in ML.	
+What is an affine transformation?	A linear transformation plus a translation. It is common in neural network layers.	
+What is a matrix norm?	A measure of matrix size. It is used in optimization and regularization.	
+What is regularization with L2?	Adding a penalty proportional to squared weights. It shrinks weights and reduces overfitting.	
+What is regularization with L1?	Adding a penalty proportional to absolute weights. It promotes sparsity in models.	
+What is a one-hot vector?	A vector with a single 1 and the rest 0. It encodes categorical values.	
+What is an embedding matrix?	A matrix that maps tokens to vectors. It is learned in NLP and recommendation models.	
+What is a projection matrix?	A matrix that maps vectors onto a subspace. It is used in least squares and PCA.	

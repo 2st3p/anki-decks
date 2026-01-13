@@ -1,0 +1,68 @@
+What is a time series?	A sequence of data points over time. Prices, returns, and volumes are time series.	
+What is a return?	The change in price over a period, often as a percentage. Returns are more stable than raw prices.	
+What is a log return?	The log of price ratios, `ln(Pt / Pt-1)`. It is additive over time and common in finance.	
+What is volatility?	A measure of variability in returns. Higher volatility means more uncertainty.	
+What is realized volatility?	Volatility computed from historical returns. It reflects past movement.	
+What is implied volatility?	Volatility implied by option prices. It reflects market expectations.	
+What is a moving average?	The average price over a rolling window. It smooths noise and highlights trends.	
+What is an exponential moving average (EMA)?	A moving average that weights recent prices more. It responds faster to changes.	
+What is a momentum signal?	A signal that assumes trends continue. Example: buy if price is above its moving average.	
+What is mean reversion?	The idea that prices revert to a long-term average. It powers contrarian strategies.	
+What is stationarity?	A time series with stable statistical properties over time. Many models assume stationarity.	
+What is normalization?	Scaling data to comparable ranges. It helps with model stability.	
+What is z-score?	A standardized measure of how far a value is from the mean. It's used for mean-reversion signals.	
+What is correlation?	A measure of co-movement between two series. Correlation does not imply causation.	
+What is covariance?	A measure of how two variables vary together. It underpins correlation and portfolio risk.	
+What is beta?	Sensitivity of a stock's returns to the market. Higher beta means more market risk.	
+What is regression?	A statistical method to model relationships. Linear regression is a common baseline.	
+What is multicollinearity?	When features are highly correlated. It can make regression coefficients unstable.	
+What is overfitting?	A model fits noise instead of signal. It performs well on training data but poorly on new data.	
+What is underfitting?	A model is too simple to capture patterns. It performs poorly on both training and testing data.	
+What is cross-validation?	Splitting data into train/test folds. It estimates out-of-sample performance.	
+What is a training set?	Data used to fit model parameters. It should be separated from evaluation data.	
+What is a test set?	Data used only to evaluate performance. It should not influence model choices.	
+What is a feature?	A numeric input to a model, like volume or volatility. Good features capture predictive signals.	
+What is feature leakage?	Using data that would not be available in real time. It leads to overly optimistic results.	
+What is look-ahead bias?	Accidentally using future data in a model. It invalidates backtest results.	
+What is survivorship bias?	Using only assets that still exist. It overstates performance.	
+What is transaction cost modeling?	Estimating fees and slippage in backtests. It makes results more realistic.	
+What is a performance metric?	A measure like Sharpe ratio or max drawdown. Use multiple metrics to assess risk.	
+What is Sharpe ratio?	Excess return per unit of volatility. Higher Sharpe suggests better risk-adjusted returns.	
+What is drawdown?	The peak-to-trough decline in a portfolio. It measures pain during losses.	
+What is maximum drawdown?	The largest historical drawdown. It is a key risk indicator.	
+What is skew?	A measure of asymmetry in returns. Negative skew implies more extreme losses.	
+What is kurtosis?	A measure of tail heaviness in returns. High kurtosis means more extreme events.	
+What is a fat tail?	More extreme outcomes than a normal distribution predicts. Finance often has fat tails.	
+What is a signal-to-noise ratio?	The strength of a signal relative to randomness. Low SNR makes predictions hard.	
+What is a baseline strategy?	A simple reference like buy-and-hold. It helps evaluate if a model adds value.	
+What is a factor?	A characteristic like value, momentum, or size. Factor models explain returns.	
+What is factor exposure?	The degree a portfolio is sensitive to a factor. It helps attribute performance.	
+What is risk premia?	Expected return for bearing a specific risk. Factors often represent risk premia.	
+What is portfolio diversification?	Holding assets that are not perfectly correlated. It reduces overall risk.	
+What is covariance matrix?	A matrix of covariances between assets. It is used in portfolio optimization.	
+What is portfolio optimization?	Choosing weights to maximize return for a given risk. Mean-variance is a classic approach.	
+What is the efficient frontier?	Portfolios with the best return for each risk level. It is derived from optimization.	
+What is risk parity?	Allocating weights so each asset contributes equally to risk. It reduces concentration.	
+What is position sizing?	Choosing how large each trade should be. It controls risk and volatility.	
+What is Kelly criterion?	A formula for optimal bet size given edge and odds. It can be aggressive in practice.	
+What is a stop-loss?	An order to exit when losses exceed a threshold. It limits downside but can cause whipsaws.	
+What is a take-profit?	An order to exit after a gain. It locks in wins but can cap upside.	
+What is rebalancing?	Returning a portfolio to target weights. It can control risk and harvest mean reversion.	
+What is turnover?	How frequently positions change. Higher turnover increases costs.	
+What is a trading horizon?	The intended holding period. It affects strategy design and data frequency.	
+What is market regime?	A period with distinct behavior like high volatility. Models should adapt to regime shifts.	
+What is regime detection?	Identifying changes in market behavior. It can improve strategy robustness.	
+What is an outlier?	A data point far from the rest. Outliers can distort models if not handled carefully.	
+What is data snooping?	Testing many ideas and picking the best by chance. It inflates false positives.	
+What is p-hacking?	Manipulating analysis until results look significant. It reduces reliability.	
+What is a confidence interval?	A range of likely values for a parameter. It quantifies estimation uncertainty.	
+What is statistical significance?	The likelihood an observed effect is not due to chance. It is not the same as practical value.	
+What is a null hypothesis?	The default assumption of no effect. Tests aim to reject it with evidence.	
+What is autocorrelation?	Correlation of a series with itself over time. It can indicate predictability.	
+What is heteroskedasticity?	Changing variance over time. Many financial series show this behavior.	
+What is GARCH?	A model for time-varying volatility. It captures volatility clustering.	
+What is a rolling window?	Using a moving time window for calculations. It adapts metrics to recent data.	
+What is data cleaning?	Handling missing values and errors. Bad data can dominate results.	
+What is a backtest in production?	Re-running strategies on the latest data to detect drift. It helps validate ongoing performance.	
+What is model risk?	The risk that the model is wrong or misused. It needs monitoring and guardrails.	
+What is a performance attribution?	Breaking returns into sources like factors or sectors. It explains why results occurred.	

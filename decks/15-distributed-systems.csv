@@ -1,0 +1,60 @@
+What is a distributed system?	A system with multiple nodes that coordinate to appear as one. It improves scale and availability but adds complexity.	
+What is a network partition?	A split where nodes cannot reach each other. Partitions force tradeoffs between consistency and availability.	
+What is the CAP theorem?	A system cannot provide Consistency, Availability, and Partition tolerance simultaneously. Under partition, you must choose between C and A.	
+What is consistency?	All nodes see the same data at the same time. Strong consistency simplifies reasoning but can reduce availability.	
+What is eventual consistency?	Updates propagate over time and converge. It improves availability but can show stale data temporarily.	
+What is linearizability?	Operations appear to happen in a single global order. It is a strong consistency model.	
+What is a quorum?	A minimum number of nodes required for a read or write. Quorums balance availability and consistency.	
+What is replication?	Keeping multiple copies of data for redundancy. Replication improves availability but adds synchronization work.	
+Leader-follower replication?	One leader handles writes and followers replicate. It simplifies consistency but adds write bottlenecks.	
+What is multi-leader replication?	Multiple nodes accept writes. It improves availability but increases conflict resolution complexity.	
+What is conflict resolution?	Reconciling divergent updates after replication. Techniques include last-write-wins or application-defined merges.	
+What is consensus?	Agreement among nodes on a single value. It is essential for leader election and replicated logs.	
+What is Raft?	A consensus algorithm designed for understandability. It uses leader election and log replication.	
+What is Paxos?	A family of consensus algorithms. It is more complex but foundational in distributed systems.	
+What is leader election?	Choosing one node to coordinate actions. It prevents split-brain and conflicting writes.	
+What is a replicated log?	A sequence of operations agreed by consensus. It ensures all nodes apply changes in order.	
+What is sharding?	Splitting data across nodes by key. It scales storage and throughput but complicates queries.	
+What is partitioning strategy?	The rule that decides which shard holds a key. Good strategies avoid hotspots and rebalancing pain.	
+What is consistent hashing?	A hashing scheme that minimizes data movement when nodes change. It improves scalability and resilience.	
+What is a distributed transaction?	A transaction across multiple nodes. It requires coordination to maintain atomicity.	
+What is two-phase commit (2PC)?	A protocol for distributed transactions with prepare and commit phases. It can block if a coordinator fails.	
+What is saga pattern?	A sequence of local transactions with compensating actions. It avoids 2PC at the cost of eventual consistency.	
+What is idempotency?	Repeating an operation yields the same result. It is critical for safe retries.	
+What is a retry storm?	Many clients retry at once, overwhelming a system. Exponential backoff reduces this risk.	
+What is backpressure?	A mechanism to slow producers when consumers are overloaded. It prevents system collapse.	
+What is load shedding?	Dropping work to keep a system responsive under heavy load. It is a last-resort protection.	
+What is a timeout?	A limit on how long to wait for a response. Timeouts prevent resources from being tied up indefinitely.	
+What is a circuit breaker?	A pattern that stops requests to failing services. It gives systems time to recover.	
+What is service discovery?	Finding service instances dynamically. It is needed when services scale or move.	
+What is a heartbeat?	A periodic signal to indicate liveness. Missing heartbeats trigger failover.	
+What is failover?	Switching to a backup node after failure. It improves availability but must be coordinated.	
+What is split-brain?	Two nodes believe they are leader. It can corrupt data; consensus prevents it.	
+What is data locality?	Keeping data close to where it is used. Locality reduces latency and cost.	
+What is geo-replication?	Replicating data across regions. It improves resilience but increases latency and consistency challenges.	
+What is clock drift?	Differences in system clocks across nodes. It complicates ordering and consistency.	
+What is an NTP?	Network Time Protocol synchronizes clocks. It reduces but does not eliminate drift.	
+What is a logical clock?	A counter that orders events without real time. It helps track causality.	
+What is vector clock?	A structure that captures partial order of events across nodes. It detects concurrency and conflicts.	
+What is a distributed lock?	A lock coordinated across nodes, often via consensus or leases. It protects shared resources but must handle failures.	
+What is a lease?	A time-bound lock. It avoids deadlocks but requires clock assumptions.	
+What is an RPC?	Remote Procedure Call to invoke code on another machine. It hides network complexity but can obscure failure modes.	
+What is a message queue?	A system that buffers messages between producers and consumers. It decouples and smooths load.	
+What is at-least-once delivery?	Messages are delivered one or more times. Consumers must be idempotent.	
+What is at-most-once delivery?	Messages are delivered zero or one time. It avoids duplicates but can lose data.	
+What is exactly-once delivery?	Messages are delivered once in effect. It is hard to implement in distributed systems.	
+What is eventual consistency tradeoff?	It improves availability and performance but exposes stale reads. Applications must tolerate or reconcile.	
+What is strong consistency tradeoff?	It simplifies reasoning but adds latency and reduces availability under partitions.	
+What is read repair?	Fixing stale replicas during reads. It improves consistency over time.	
+What is anti-entropy?	Background synchronization between replicas. It reduces divergence but uses bandwidth.	
+What is a gossip protocol?	Nodes periodically exchange state with peers. It scales well for membership and health.	
+What is a checksum?	A hash used to detect data corruption. It verifies integrity across networks and disks.	
+What is a distributed cache?	A cache spread across nodes, often with sharding and replication. It reduces database load.	
+What is a write-through cache?	Writes go to cache and backing store together. It simplifies consistency but adds latency.	
+What is a write-back cache?	Writes go to cache first and are flushed later. It improves speed but risks data loss.	
+What is a consistent read?	A read that reflects a defined point in time. It depends on the system's consistency model.	
+What is a data skew?	Uneven distribution of load or data across nodes. It creates hotspots and bottlenecks.	
+What is a hot shard?	A partition that receives disproportionate traffic. It limits scalability unless mitigated.	
+What is a fanout?	Sending a request to many downstream services. It can cause cascading latency and failures.	
+What is tail amplification?	Latency increases because the slowest of many parallel calls dominates. Fanout makes tail latency worse.	
+What is eventual convergence?	The guarantee that replicas will become consistent if no new updates occur. It underpins eventual consistency.	
