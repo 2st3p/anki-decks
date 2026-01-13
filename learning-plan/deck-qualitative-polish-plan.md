@@ -70,12 +70,28 @@ Use these as “rewrite moves” when a card feels too shallow:
    - Confirm prompts are answerable from memory, and backs have the right amount of “handholding”.
 
 ## Quick Commands (for sampling)
-- Sample 15 random cards from one deck (shows line numbers):
-  - `python3 - <<'PY'\nimport random\nfrom pathlib import Path\np = Path('decks/09-complexity-performance.csv')\nlines = [ln for ln in p.read_text(encoding='utf-8').splitlines() if ln.strip()]\nidxs = sorted(random.sample(range(len(lines)), k=15))\nfor i in idxs:\n    front, back, _ = lines[i].split('\\t')\n    print(f'[{p.name}:{i+1}] {front} || {back}')\nPY`
-- Regenerate one topic deck:
-  - `python3 generate_learning_plan_decks.py --only 09`
-- Run pre-import QA (all topics):
-  - `python3 verify_learning_plan_decks.py`
+Sample 15 random cards from one deck (shows line numbers):
+
+```bash
+python3 - <<'PY'
+import random
+from pathlib import Path
+
+p = Path("decks/09-complexity-performance.csv")
+lines = [ln for ln in p.read_text(encoding="utf-8").splitlines() if ln.strip()]
+
+idxs = sorted(random.sample(range(len(lines)), k=15))
+for i in idxs:
+    front, back, _ = lines[i].split("\t")
+    print(f"[{p.name}:{i+1}] {front} || {back}")
+PY
+```
+
+Regenerate one topic deck:
+- `python3 generate_learning_plan_decks.py --only 09`
+
+Run pre-import QA (all topics):
+- `python3 verify_learning_plan_decks.py`
 
 ## Suggested Priority Order (value per minute)
 1) **Foundations** (`01–10`): sets the tone for everything later.
